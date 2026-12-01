@@ -33,6 +33,7 @@ function classifyPosting(p, info) {
   else if (/계약직|기간제/.test(et + " " + title) && !hasRegular && !convertible) reasons.push("기간제·계약직(전환 조건 없음)");
   if (/경력/.test(et) && !/신입|무관/.test(et)) reasons.push("경력직 전용");
   var eduTxt = String(p.requiredQualifications || "") + " " + title;
+  if (/전문학사|초대졸/.test(req) && /(?:^|[^전문])학사\s*(?:학위\s*)?이상\s*(?:소지자(?:는)?\s*)?지원\s*불가/.test(req) && !/부문별|각\s*부문|직무별\s*상이/.test(title + " " + req)) reasons.push("학사 이상 지원 불가");
   if (/전문학사|초대졸|고졸|전문대|2~3년제/.test(eduTxt) && !/학사|대졸|석사|박사|대학원/.test(eduTxt.replace(/전문학사|초대졸|전문대졸?/g, "")) && !/부문|연구소/.test(title)) reasons.push("전문학사 이하 학력 모집");
 
   var pool = /상시|인재\s*풀|Talent\s*Pool/i.test(title + " " + jf + " " + et + " " + noteTxt);
