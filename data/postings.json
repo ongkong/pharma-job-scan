@@ -5873,10 +5873,11 @@
       "source": "secondary",
       "sourceLabel": "잡코리아",
       "status": "confirmed",
-      "note": "잡코리아 상세 검색 결과에서 신입 지원 가능, 마감일을 확인. Recruiter 상세 URL은 WebFetch 접근 제한으로 원문 JD·근무지는 확인 필요.",
+      "note": "지원 적합 부문 미확인. 확인된 RA는 경력 5년 이상, CNS 마케팅 PM은 경력 3년 이상. 공고 전체의 신입·경력 표기로 부문별 신입 지원을 판단할 수 없음.",
       "reused": false,
       "firstSeen": "2026-12-01",
-      "isNew": true
+      "isNew": false,
+      "excluded": "no-verified-fit"
     },
     {
       "company": "한미약품",
