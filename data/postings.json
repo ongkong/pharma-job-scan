@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-25",
+  "lastUpdated": "2026-12-01",
   "unreachable": [],
   "postings": [
     {
@@ -4908,23 +4908,23 @@
       "title": "[신입] SK바이오텍 Peptide 공정개발 연구원(R&D) 신입사원 모집",
       "url": "https://www.skcareers.com/Recruit/Detail/R262507",
       "jobFunction": "Tech R&D - 연구개발",
-      "employmentType": "신입 / 정규직",
+      "employmentType": "신입 · 정규직",
       "location": "대전",
       "requiredQualifications": "석사 이상(화학·생화학·약학·생명과학 및 관련 전공), 유관 경력 1년 미만, 영어 업무 수행 가능자",
-      "preferredQualifications": "박사 학위, Peptide/Oligonucleotide 정제 연구 경력, 대전·세종·충청 지역인재",
-      "jobDescription": "Peptide 합성·정제 연구, 상업 생산을 위한 scale-up study, 영문 연구 보고서 작성.",
+      "preferredQualifications": "박사 학위 보유자, 대전·세종·충청 지역인재",
+      "jobDescription": "Peptide 합성·정제 연구와 상업 생산을 위한 scale-up study를 수행합니다. Prep HPLC, TFF, 동결건조 등을 활용하고 영문 연구보고서를 작성합니다.",
       "postedDate": "2026-11-13",
       "deadline": "2026-12-07",
       "processSchedule": {
         "documentAnnouncement": null,
-        "interviewDate": null,
+        "interviewDate": "1차/2차 면접",
         "finalAnnouncement": null
       },
       "source": "official",
       "sourceLabel": "SK Careers 공식 홈페이지",
       "status": "confirmed",
-      "note": "공식 상세페이지 확인. 전형은 서류전형→SKCT→1·2차 면접→검진→처우협의→최종합격.",
-      "reused": true,
+      "note": "SK Careers 상세페이지에서 접수기간 2026-11-13~2026-12-07 23:59, 신입·정규직 및 상세 자격요건을 직접 확인.",
+      "reused": false,
       "id": "scan-20261115-aHR0cHM6Ly93d3cuc2",
       "firstSeen": "2026-11-15",
       "isNew": false
@@ -5014,7 +5014,7 @@
       "note": "사람인 상세페이지에서 신입 지원 가능, 인천 연수구, 접수기간 2026-11-17~11-25를 확인함. 상세 직무별 자격요건은 공고 내 이미지/세부내용 접근 제한으로 추가 확인 필요.",
       "reused": false,
       "id": "셀트리온제약-셀트리온제약-신입-경력-수시채용",
-      "isNew": true
+      "isNew": false
     },
     {
       "company": "SK플라즈마",
@@ -5060,7 +5060,7 @@
       "note": "2026-11-20 기준 진행중 확인. 기존 2026-10-26 공고와 별개의 신규 URL·마감일 공고이며, 사람인 상세페이지에서 신입·졸업예정자 가능 및 11/29 마감을 직접 확인함.",
       "reused": false,
       "id": "sk케미칼-sk케미칼-청주공장-의약품-생산-공정관리-신입-전환형-인턴-",
-      "isNew": true
+      "isNew": false
     },
     {
       "company": "보령",
@@ -5081,7 +5081,7 @@
       "note": "상세페이지에서 신입, 근무지, 자격요건, 업무, 마감일을 직접 확인.",
       "reused": false,
       "id": "보령-생산품질부문-예산캠퍼스-미생물-품질관리-채용",
-      "isNew": true
+      "isNew": false
     },
     {
       "company": "보령",
@@ -5102,7 +5102,7 @@
       "note": "경력 무관 공고로 신입 지원 가능. 상세페이지에서 전형·근무조건을 확인.",
       "reused": false,
       "id": "보령-예산공장-생산본부-고형제2팀-채용",
-      "isNew": true
+      "isNew": false
     },
     {
       "company": "보령",
@@ -5123,7 +5123,7 @@
       "note": "공식 채용 목록에서 신입 공개채용 및 진행 중 상태 확인.",
       "reused": false,
       "id": "보령-보령-2027년-상반기-영업-mr-신입사원-공개채용",
-      "isNew": true
+      "isNew": false
     },
     {
       "company": "일동제약",
@@ -5144,7 +5144,7 @@
       "note": "공식 채용 페이지에서 4일 남음 상태와 마감일을 확인.",
       "reused": false,
       "id": "일동제약-2026년-설비관리-계약직-포지션-채용-신입-경력-",
-      "isNew": true
+      "isNew": false
     },
     {
       "company": "SD바이오센서",
@@ -5165,7 +5165,7 @@
       "note": "공식 공고를 검색 결과로 확인했으며 상세 원문은 채용사이트에서 직접 열람 시도.",
       "reused": false,
       "id": "sd바이오센서-11월-신입경력-수원-cgms-센서-개발자-채용",
-      "isNew": true
+      "isNew": false
     },
     {
       "company": "동아에스티",
@@ -5186,7 +5186,7 @@
       "note": "공식 페이지 검색이 제한되어 잡코리아 상세 공고에서 신입·경력 및 마감일을 확인.",
       "reused": false,
       "id": "동아에스티-동아st-2026년-하반기-수시채용",
-      "isNew": true,
+      "isNew": false,
       "excluded": "associate-only"
     },
     {
@@ -5229,7 +5229,7 @@
       "status": "confirmed",
       "note": "2026-11-22 Claude 더블체크로 추가. 사람인 목록 기준. 상세 JD·전형일정 미수집, 지원 전 공고 원문 확인 필요.",
       "firstSeen": "2026-11-22",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -5251,7 +5251,7 @@
       "status": "confirmed",
       "note": "2026-11-22 Claude 더블체크로 추가. 사람인 목록 기준. 상세 JD·전형일정 미수집, 지원 전 공고 원문 확인 필요.",
       "firstSeen": "2026-11-22",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -5273,7 +5273,7 @@
       "status": "confirmed",
       "note": "2026-11-22 Claude 더블체크로 추가. 사람인 목록 기준. 상세 JD·전형일정 미수집, 지원 전 공고 원문 확인 필요.",
       "firstSeen": "2026-11-22",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -5295,7 +5295,7 @@
       "status": "confirmed",
       "note": "2026-11-22 Claude 더블체크로 추가. 사람인 목록 기준. 상세 JD·전형일정 미수집, 지원 전 공고 원문 확인 필요.",
       "firstSeen": "2026-11-22",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -5317,7 +5317,7 @@
       "status": "confirmed",
       "note": "2026-11-22 Claude 더블체크로 추가. 사람인 목록 기준. 상세 JD·전형일정 미수집, 지원 전 공고 원문 확인 필요.",
       "firstSeen": "2026-11-22",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -5339,7 +5339,7 @@
       "status": "confirmed",
       "note": "2026-11-22 Claude 더블체크로 추가. 사람인 목록 기준. 상세 JD·전형일정 미수집, 지원 전 공고 원문 확인 필요.",
       "firstSeen": "2026-11-22",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -5361,7 +5361,7 @@
       "status": "confirmed",
       "note": "2026-11-22 Claude 더블체크로 추가. 사람인 목록 기준. 상세 JD·전형일정 미수집, 지원 전 공고 원문 확인 필요.",
       "firstSeen": "2026-11-22",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -5383,7 +5383,7 @@
       "status": "confirmed",
       "note": "2026-11-22 Claude 더블체크로 추가. 사람인 목록 기준. 상세 JD·전형일정 미수집, 지원 전 공고 원문 확인 필요.",
       "firstSeen": "2026-11-22",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -5405,7 +5405,7 @@
       "status": "confirmed",
       "note": "2026-11-22 Claude 더블체크로 추가. 사람인 목록 기준. 상세 JD·전형일정 미수집, 지원 전 공고 원문 확인 필요.",
       "firstSeen": "2026-11-22",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -5427,7 +5427,7 @@
       "status": "confirmed",
       "note": "2026-11-22 Claude 더블체크로 추가. 사람인 목록 기준. 상세 JD·전형일정 미수집, 지원 전 공고 원문 확인 필요.",
       "firstSeen": "2026-11-22",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -5449,7 +5449,7 @@
       "status": "confirmed",
       "note": "2026-11-22 Claude 더블체크로 추가. 사람인 목록 기준. 상세 JD·전형일정 미수집, 지원 전 공고 원문 확인 필요.",
       "firstSeen": "2026-11-22",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -5471,7 +5471,7 @@
       "status": "confirmed",
       "note": "2026-11-22 Claude 더블체크로 추가. 사람인 목록 기준. 상세 JD·전형일정 미수집, 지원 전 공고 원문 확인 필요.",
       "firstSeen": "2026-11-22",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -5493,7 +5493,7 @@
       "status": "confirmed",
       "note": "2026-11-22 Claude 더블체크로 추가. 사람인 목록 기준. 상세 JD·전형일정 미수집, 지원 전 공고 원문 확인 필요.",
       "firstSeen": "2026-11-22",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -5515,7 +5515,7 @@
       "status": "confirmed",
       "note": "2026-11-22 Claude 더블체크로 추가. 사람인 목록 기준. 상세 JD·전형일정 미수집, 지원 전 공고 원문 확인 필요.",
       "firstSeen": "2026-11-22",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -5537,7 +5537,7 @@
       "status": "confirmed",
       "note": "2026-11-22 Claude가 공식 채용사이트 목록에서 확인. 분야별 상이, 상세 직무·자격 미수집(원문 확인 필요). 같은 목록의 총무/자산관리 계약직은 기존 등록분.",
       "firstSeen": "2026-11-22",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -5559,7 +5559,7 @@
       "status": "confirmed",
       "note": "2026-11-22 Claude가 SK Careers 목록에서 확인해 추가. 상세 자격 미수집.",
       "firstSeen": "2026-11-22",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -5632,7 +5632,7 @@
       "reused": false,
       "id": "셀트리온-셀트리온 2026년 분야별 신입/경력 수시채용 - AI/AX-2026-11-30",
       "firstSeen": "2026-11-25",
-      "isNew": true
+      "isNew": false
     },
     {
       "company": "셀트리온제약",
@@ -5654,7 +5654,7 @@
       "reused": false,
       "id": "셀트리온제약-㈜셀트리온제약 신입/경력 수시채용-2026-11-25",
       "firstSeen": "2026-11-25",
-      "isNew": true
+      "isNew": false
     },
     {
       "company": "롯데바이오로직스",
@@ -5676,7 +5676,7 @@
       "reused": false,
       "id": "롯데바이오로직스-2026년 11월 롯데바이오로직스 계약직 채용-2026-12-03",
       "firstSeen": "2026-11-25",
-      "isNew": true
+      "isNew": false
     },
     {
       "company": "대웅제약",
@@ -5698,7 +5698,7 @@
       "reused": false,
       "id": "대웅제약-[대웅제약] 나보타관리팀 원자재 및 제품관리 입출고 담당 신입-2026-12-02",
       "firstSeen": "2026-11-25",
-      "isNew": true
+      "isNew": false
     },
     {
       "company": "대웅제약",
@@ -5720,6 +5720,274 @@
       "reused": false,
       "id": "대웅제약-[대웅제약] 나보타사업본부 나보타연구2팀 계약직-2026-11-30",
       "firstSeen": "2026-11-25",
+      "isNew": false
+    },
+    {
+      "company": "셀트리온",
+      "title": "셀트리온 분야별 신입/경력 수시채용",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55660988&view_type=list",
+      "jobFunction": "정보보안·AI연구원·임상DM·R&D 등 분야별 모집",
+      "employmentType": "신입/경력 · 정규직 외",
+      "location": "인천 연수구",
+      "requiredQualifications": "신입 지원 가능, 대학교(4년) 이상(사람인 목록 기준); 세부 직무별 자격요건은 공고의 분야별 안내에 따름",
+      "preferredQualifications": null,
+      "jobDescription": "정보보안, AI 연구원, 임상 데이터 관리(DM), R&D 등 분야별 직무를 통합 모집하는 수시채용 공고.",
+      "postedDate": "2026-11-27",
+      "deadline": "2026-12-07",
+      "processSchedule": null,
+      "source": "secondary",
+      "sourceLabel": "사람인",
+      "status": "confirmed",
+      "note": "셀트리온 공식 채용 링크와 사람인 기업 채용 페이지에서 진행중으로 교차 확인. 사람인 상세 relay 페이지는 본문이 완전 렌더링되지 않아 세부 직무별 JD·전형일정은 확인하지 못함.",
+      "reused": false,
+      "firstSeen": "2026-12-01",
+      "isNew": true
+    },
+    {
+      "company": "셀트리온제약",
+      "title": "㈜셀트리온제약 신입/경력 수시채용",
+      "url": "https://www.saramin.co.kr/zf_user/search?searchType=connect&search_done=y&searchword=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8",
+      "jobFunction": "CRA/CRC/CRM/연구원/인증심사원 외 분야별 모집",
+      "employmentType": "신입/경력 · 정규직/계약직",
+      "location": "충북 청주시",
+      "requiredQualifications": "신입 지원 가능, 학력무관(사람인 목록 기준); 세부 직무별 자격요건은 분야별 상이",
+      "preferredQualifications": null,
+      "jobDescription": "셀트리온제약의 임상·연구·인증 및 관련 분야를 신입/경력으로 수시 모집하는 통합 공고.",
+      "postedDate": "2026-11-27",
+      "deadline": "2026-12-07",
+      "processSchedule": null,
+      "source": "secondary",
+      "sourceLabel": "사람인",
+      "status": "confirmed",
+      "note": "사람인 검색 결과에서 2026-11-27 수정 및 2026-12-07 마감으로 확인. 공고 상세는 홈페이지 지원으로 연결되며 세부 직무별 원문은 목록에 노출된 범위만 확인.",
+      "reused": false,
+      "firstSeen": "2026-12-01",
+      "isNew": true
+    },
+    {
+      "company": "롯데바이오로직스",
+      "title": "2026년 11월 롯데바이오로직스 계약직 채용",
+      "url": "https://recruit.lotte.co.kr/apply/announcement/detail/22008523",
+      "jobFunction": "Sampler·청정환경 샘플링 및 미생물 품질관리 지원",
+      "employmentType": "인턴·계약직 (신입·경력)",
+      "location": "인천 연수구 인천신항대로 450 (롯데바이오로직스 송도캠퍼스)",
+      "requiredQualifications": "해외여행 및 건강상 결격사유가 없는 자; Sampler 직무는 고졸 이상 및 영어 독해·작문 우수자; 계약업체 검토·지원 직무는 학사 이상",
+      "preferredQualifications": "GMP 경력 보유자; 영어 커뮤니케이션 우수자; 국가보훈대상자 및 장애인 우대",
+      "jobDescription": "청정 용수·공기·가스 및 청정실 환경 모니터링 샘플링, 미생물 품질관리 검체 취급과 부유입자·부유균 샘플링 장비 운용. 일부 모집직무는 계약업체 검토·지원 업무를 수행한다.",
+      "postedDate": "2026-11-24",
+      "deadline": "2026-12-03",
+      "processSchedule": {
+        "documentAnnouncement": null,
+        "interviewDate": "2026년 12월 중 (서류전형 합격자 개별통보)",
+        "finalAnnouncement": null
+      },
+      "source": "official",
+      "sourceLabel": "공식 홈페이지(롯데그룹채용)",
+      "status": "confirmed",
+      "note": "롯데그룹 채용 공식 상세페이지에서 2026-11-24 10:00~2026-12-03 23:00 접수중임을 확인. 공고 분류는 인턴이며 고용형태는 1년 계약직.",
+      "reused": false,
+      "firstSeen": "2026-12-01",
+      "isNew": true
+    },
+    {
+      "company": "롯데바이오로직스",
+      "title": "2026년 11월 롯데바이오로직스 QC Analysis 계약직 채용",
+      "url": "https://recruit.lotte.co.kr/apply/announcement/detail/22022777",
+      "jobFunction": "Quality Control Analysis (Microbiology·Chemistry)",
+      "employmentType": "인턴·계약직 (신입·경력)",
+      "location": "인천 연수구 인천신항대로 450 (롯데바이오로직스)",
+      "requiredQualifications": "학사 학위 이상; 화학·미생물·생명과학 등 유관 전공; 2026년 12월 3주차 입사 가능자",
+      "preferredQualifications": "GMP 업무 관련 경력사항; 야간근무 가능자; 국가보훈대상자 및 장애인 우대",
+      "jobDescription": "미생물 QC 시험 지원·수행, EM/UT 모니터링, 배지·시약·소모품 관리 및 시험실 정리. 또는 이화학 QC에서 IPC/DS/RM 시험과 Utility 모니터링, 분석장비·실험물품 및 시약 관리 업무를 수행한다.",
+      "postedDate": "2026-11-27",
+      "deadline": "2026-12-03",
+      "processSchedule": {
+        "documentAnnouncement": null,
+        "interviewDate": "2026년 12월 2주차 중",
+        "finalAnnouncement": null
+      },
+      "source": "official",
+      "sourceLabel": "공식 홈페이지(롯데그룹채용)",
+      "status": "confirmed",
+      "note": "롯데그룹 채용 공식 상세페이지에서 2026-11-27 09:00~2026-12-03 23:00 접수중임을 확인. 공고 분류는 인턴, 고용형태는 1년 계약직이며 학사 이상 신입 지원 가능.",
+      "reused": false,
+      "firstSeen": "2026-12-01",
+      "isNew": true
+    },
+    {
+      "company": "유한양행",
+      "title": "접수중 (주)유한양행 상시채용(인재DB)",
+      "url": "https://yuhan.recruiter.co.kr/career/jobs/128553",
+      "jobFunction": "직무별 상시 인재DB",
+      "employmentType": "상시",
+      "location": null,
+      "requiredQualifications": "직무별 상이",
+      "preferredQualifications": null,
+      "jobDescription": "유한양행의 직무별 상시채용 인재DB 등록 공고.",
+      "postedDate": "2026-09-17",
+      "deadline": null,
+      "processSchedule": null,
+      "source": "official",
+      "sourceLabel": "공식 홈페이지",
+      "status": "confirmed",
+      "note": "공식 채용목록에서 접수중·상시채용으로 확인. 상세 URL은 읽을 수 있는 본문이 없는 SPA여서 직무별 세부 요건은 확인 필요.",
+      "reused": false,
+      "firstSeen": "2026-12-01",
+      "isNew": true
+    },
+    {
+      "company": "GC녹십자",
+      "title": "[신입/경력] 제조 책임 약사 수시 채용 (Eumseong Plant)",
+      "url": "https://recruit.gccorp.com/kor/recruit/list#row-0",
+      "jobFunction": "생산·공정",
+      "employmentType": "신입/경력·정규직",
+      "location": "충북 음성군",
+      "requiredQualifications": "약사 면허 등 직무별 상이",
+      "preferredQualifications": null,
+      "jobDescription": "음성공장 제조 책임 약사 채용. 제조·공정 관련 업무로 게시된 수시채용 공고.",
+      "postedDate": "2025-12-18",
+      "deadline": "2026-12-31",
+      "processSchedule": null,
+      "source": "official",
+      "sourceLabel": "공식 홈페이지",
+      "status": "confirmed",
+      "note": "GC그룹 공식 채용목록의 진행공고에서 확인. 상세 공고 본문은 목록 SPA로 직접 열리지 않아 직무별 세부 자격은 확인 필요.",
+      "reused": false,
+      "firstSeen": "2026-12-01",
+      "isNew": true
+    },
+    {
+      "company": "종근당",
+      "title": "접수중 종근당 수시채용",
+      "url": "https://ckd.recruiter.co.kr/career/jobs/135780",
+      "jobFunction": "각 부문별 수시채용",
+      "employmentType": "신입/경력·정규직",
+      "location": null,
+      "requiredQualifications": "대졸 이상; 신입은 기졸업자 및 2027년 2월 졸업예정자 지원 가능",
+      "preferredQualifications": "국가유공자·장애인, 영어능통자, 유관업무 경험자(인턴·알바), 석사학위 수여자, 관련 자격증 보유자 우대",
+      "jobDescription": "종근당 각 부문 수시채용. 제약·보건·바이오 분야 공고로 확인되며 세부 직무는 공고 페이지에서 부문별로 확인해야 함.",
+      "postedDate": "2026-11-27",
+      "deadline": "2026-12-13 23:50",
+      "processSchedule": null,
+      "source": "secondary",
+      "sourceLabel": "잡코리아",
+      "status": "confirmed",
+      "note": "잡코리아 상세 검색 결과에서 신입 지원 가능, 마감일을 확인. Recruiter 상세 URL은 WebFetch 접근 제한으로 원문 JD·근무지는 확인 필요.",
+      "reused": false,
+      "firstSeen": "2026-12-01",
+      "isNew": true
+    },
+    {
+      "company": "한미약품",
+      "title": "[한미그룹] 2026년 12월 수시채용 [각 부문별]",
+      "url": "https://hanmi.recruiter.co.kr/career/jobs/135879",
+      "jobFunction": "각 부문별 채용",
+      "employmentType": "수시·신입/경력",
+      "location": null,
+      "requiredQualifications": "부문별 상이",
+      "preferredQualifications": null,
+      "jobDescription": "한미그룹 각 부문별 수시채용 통합공고. 이공계·제약 관련 직무 포함 여부는 상세 부문 확인 필요.",
+      "postedDate": "2026-11-30",
+      "deadline": "2026-12-13 23:59",
+      "processSchedule": null,
+      "source": "official",
+      "sourceLabel": "공식 홈페이지",
+      "status": "confirmed",
+      "note": "한미 Recruiter 공식 목록에서 확인. 상세페이지는 WebFetch 접근 제한으로 부문별 자격·근무지 원문 확인 필요.",
+      "reused": false,
+      "firstSeen": "2026-12-01",
+      "isNew": true
+    },
+    {
+      "company": "대웅제약",
+      "title": "[대웅제약] 나보타생산2팀 무균제제/생물학제제 완제 의약품 생산 신입 (~12/2)",
+      "url": "https://career.daewoong.co.kr/job-posting/1b62ef77551b1003961dfb5b945d0000",
+      "jobFunction": "완제의약품 생산·GMP",
+      "employmentType": "신입·인턴 3개월 후 정규직 전환 검토",
+      "location": "향남",
+      "requiredQualifications": "전문학사 학위 보유자(학사 이상 지원 불가); 생명공학·화학공학·제약공학·기계공학 계열 졸업자 및 졸업예정자; GMP·Validation 이해; MS Office 중급 이상",
+      "preferredQualifications": "무균주사제·생물학적제제 완제 생산 경력, cGMP/EU GMP 제조소 경험, 생물·화학·안전계열 자격증, 제약/GMP 교육 이수",
+      "jobDescription": "생물학적·무균제제 완제품 생산, 충전라인·동결건조기·멸균기 적격성 평가, GMP 문서 관리와 무균공정 검증을 담당한다. GMP 실사 준비 및 설비 유지보수도 수행한다.",
+      "postedDate": "2026-11-18",
+      "deadline": "2026-12-02",
+      "processSchedule": {
+        "documentAnnouncement": null,
+        "interviewDate": "1차면접, 2차면접",
+        "finalAnnouncement": null
+      },
+      "source": "official",
+      "sourceLabel": "대웅 공식 Career",
+      "status": "confirmed",
+      "note": "상세페이지 직접 확인. 공고 본문은 채용유형을 경력으로 표기하지만 제목·자격요건에 신입을 명시하고, 신입은 인턴 3개월 후 정규직 전환 여부를 평가한다고 안내함. 학사 이상 지원 불가 조건은 원문 그대로 기록.",
+      "reused": false,
+      "firstSeen": "2026-12-01",
+      "isNew": true
+    },
+    {
+      "company": "대웅바이오",
+      "title": "[2026 하반기 그룹 신입 채용] 생산 부문 - 대웅바이오",
+      "url": "https://office.invione.com/jobs/recruitment/open/detail/182720",
+      "jobFunction": "생산·공정관리",
+      "employmentType": "신입·인턴십",
+      "location": null,
+      "requiredQualifications": "4년제 대학 졸업자(2027년 1월부터 출근 가능자); 해외여행 결격사유 없음; 남성 병역 필 또는 면제",
+      "preferredQualifications": "약학·화학·화학공학·생명과학·생명공학·미생물학·제약공학 등 관련 전공",
+      "jobDescription": "의약품 생산 현장 운영, 원액 정제공정과 무균의약품 제조, GMP 유지·관리, 공정 데이터와 AI를 활용한 개선 업무.",
+      "postedDate": "2026-10-19",
+      "deadline": "2026-11-08",
+      "processSchedule": {
+        "documentAnnouncement": null,
+        "interviewDate": "2026년 12월 중",
+        "finalAnnouncement": "인턴십 종료 후"
+      },
+      "source": "secondary",
+      "sourceLabel": "인비원",
+      "status": "closed_or_missing",
+      "note": "공식 대웅 채용 페이지와 인비원 상세에서 확인했으나 2026-12-01 기준 마감일이 지난 그룹 신입 공고. 원자료 보존 목적의 배치 기록.",
+      "reused": false,
+      "firstSeen": "2026-12-01",
+      "isNew": true
+    },
+    {
+      "company": "광동제약",
+      "title": "생산(식품·한방) 및 공무(의약기술) 생산직 신입 및 경력직원 채용",
+      "url": "https://m.catch.co.kr/Comp/RecruitInfo/350524",
+      "jobFunction": "생산·공무(의약기술)",
+      "employmentType": "신입/경력",
+      "location": null,
+      "requiredQualifications": "직무별 상이",
+      "preferredQualifications": null,
+      "jobDescription": "식품·한방 생산 및 의약기술 공무 관련 생산직 채용.",
+      "postedDate": "2026-11-27",
+      "deadline": null,
+      "processSchedule": null,
+      "source": "secondary",
+      "sourceLabel": "캐치",
+      "status": "confirmed",
+      "note": "캐치 기업 채용 페이지에서 진행중으로 확인. 상세 공고의 정확한 마감일·근무지는 페이지에 명시적으로 노출되지 않아 확인 필요.",
+      "reused": false,
+      "firstSeen": "2026-12-01",
+      "isNew": true
+    },
+    {
+      "company": "한독",
+      "title": "[한독] 신입 및 경력 직무별 수시채용",
+      "url": "https://recruit.dailypharm.com/Mo/index.php",
+      "jobFunction": "직무별 수시채용",
+      "employmentType": "수시·신입/경력",
+      "location": "서울",
+      "requiredQualifications": "직무별 상이",
+      "preferredQualifications": null,
+      "jobDescription": "한독의 신입 및 경력 직무별 수시채용 공고.",
+      "postedDate": null,
+      "deadline": "2026-12-02",
+      "processSchedule": null,
+      "source": "secondary",
+      "sourceLabel": "팜리쿠르트",
+      "status": "confirmed",
+      "note": "팜리쿠르트 목록에서 D-1 진행중으로 확인. 공고 상세 직무와 자격요건은 목록에 충분히 노출되지 않음.",
+      "reused": false,
+      "firstSeen": "2026-12-01",
       "isNew": true
     }
   ],
