@@ -465,6 +465,13 @@ function CompanyGroup(props) {
 }
 
 const FAVORITES_KEY = "pharma-job-scan.favorites.v1";
+const SCREEN_REJECTIONS_KEY = "pharma-job-scan.screen-rejections.v1";
+const canMarkScreenRejection = a => Boolean(a.id) && ["결과 대기", "지원완료"].includes(a.status);
+function readScreenRejections() {
+  const values = JSON.parse(localStorage.getItem(SCREEN_REJECTIONS_KEY) || "[]");
+  if (!Array.isArray(values) || values.some(value => typeof value !== "string")) throw Error("invalid rejection records");
+  return new Set(values);
+}
 const favoriteKey = p => JSON.stringify([p.company, p.id, p.title]);
 function readFavorites() {
   const raw = localStorage.getItem(FAVORITES_KEY);
@@ -524,7 +531,12 @@ function ApplicationsPanel(props) {
         ),
         h("div", { style: { display: "flex", gap: "6px", alignItems: "center", flexWrap: "wrap" } },
           h("span", { className: "tag st-" + a.status.replace(/\s+/g, "-") }, label),
-          a.deadline && daysUntil(a.deadline, today) >= 0 ? h("span", { className: "tag" + (daysUntil(a.deadline, today) <= 3 ? " hl" : ""), title: a.deadline + (a.deadlineTime ? " " + a.deadlineTime : "") }, "마감 " + dd(a.deadline) + (a.deadlineTime ? " " + a.deadlineTime : "")) : null
+          a.deadline && daysUntil(a.deadline, today) >= 0 ? h("span", { className: "tag" + (daysUntil(a.deadline, today) <= 3 ? " hl" : ""), title: a.deadline + (a.deadlineTime ? " " + a.deadlineTime : "") }, "마감 " + dd(a.deadline) + (a.deadlineTime ? " " + a.deadlineTime : "")) : null,
+          (a.localScreenRejection || canMarkScreenRejection(a)) ? h("button", {
+            type:"button", className:"apps-toggle",
+            "aria-label":a.company + " " + (a.role || "") + (a.localScreenRejection ? " 서류 탈락 기록 취소" : " 서류 탈락 기록"),
+            onClick:() => props.onScreenRejection(a.id, !a.localScreenRejection)
+          }, a.localScreenRejection ? "되돌리기" : "서류 탈락 처리") : null
         ),
         h("div", { className: "app-sub" },
           ev ? h("div", null, "다음 일정: " + fmtEv(ev)) : null,
@@ -541,6 +553,7 @@ function ApplicationsPanel(props) {
     h("div", { className:"apps-head" },
       h("button", { type:"button", className:"apps-toggle", "aria-expanded":showHidden, onClick:() => setShowHidden(!showHidden) },
         showHidden ? "결과 대기만 보기" : "작성중·관심·불합격 포함 전체 보기")),
+    h("p", { className:"note" }, "직접 기록한 서류 탈락은 이 브라우저에 저장됩니다."),
     showHidden ? h("h3", { className:"app-list-heading" }, "지원 이력 " + submitted.length + "건 · 최신순") : null,
     visible.length ? visible.slice().sort(newestFirst).map(renderRow) : h("div", { className:"empty" }, showHidden ? "지원 이력이 없습니다." : "결과를 기다리는 지원 건이 없습니다."),
     showHidden && drafts.length ? h("div", null, h("h3", { className:"app-list-heading" }, "지원 전 · 관심 / 작성중 등"), drafts.sort(newestFirst).map(renderRow)) : null
@@ -550,7 +563,14 @@ function ApplicationsPanel(props) {
 function App() {
   const data = window.__JOB_DATA__ || { lastUpdated: null, unreachable: [], postings: [] };
   const companyInfo = window.__COMPANY_INFO__ || {};
-  const appsData = window.__APPLICATIONS__ || { applications: [] };
+  const [screenRejections, setScreenRejections] = React.useState(() => {
+    try { return readScreenRejections(); } catch { return new Set(); }
+  });
+  const appsData = { applications: (window.__APPLICATIONS__?.applications || []).map(a =>
+    canMarkScreenRejection(a) && screenRejections.has(a.id)
+      ? { ...a, status:"불합격", memo:"서류 탈락", nextEvents:[], localScreenRejection:true }
+      : a
+  ) };
   const [today, setToday] = React.useState(koreaDate);
   React.useEffect(() => {
     const refresh = () => setToday(koreaDate());
@@ -568,6 +588,14 @@ function App() {
   const appByPosting = new Map();
   ((appsData && appsData.applications) || []).forEach(a => { if (a.postingId) appByPosting.set(a.postingId, a); });
   const [toast, setToast] = React.useState("");
+  const onScreenRejection = (id, rejected) => {
+    try {
+      const next = readScreenRejections();
+      if (rejected) next.add(id); else next.delete(id);
+      localStorage.setItem(SCREEN_REJECTIONS_KEY, JSON.stringify([...next]));
+      setScreenRejections(next);
+    } catch { setToast("지원 결과를 저장하지 못했습니다. 브라우저의 사이트 데이터 설정을 확인하세요."); }
+  };
   const [view, setView] = React.useState("전체");
   const [favorites, setFavorites] = React.useState(() => {
     try { return readFavorites(); } catch { return new Set(); }
@@ -691,7 +719,7 @@ function App() {
       )
     ),
     h("div", { className:"personal-panels" },
-      h(ApplicationsPanel, { apps: appsData, today }),
+      h(ApplicationsPanel, { apps: appsData, today, onScreenRejection }),
       h(FavoritesPanel, { postings:data.postings || [], active, favorites, onFav, today })),
     h("div", { className: "quick-views", role: "group", "aria-label": "공고 보기" },
       ["전체", "지금 추천", "내 관심"].map(name => h("button", { type: "button", key: name, "aria-pressed": view === name, onClick: () => setView(name) }, name))),
