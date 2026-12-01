@@ -466,6 +466,14 @@ function CompanyGroup(props) {
 
 const FAVORITES_KEY = "pharma-job-scan.favorites.v1";
 const SCREEN_REJECTIONS_KEY = "pharma-job-scan.screen-rejections.v1";
+const LOCAL_APPLICATIONS_KEY = "pharma-job-scan.applications.v1";
+function readLocalApplications() {
+  const rows = JSON.parse(localStorage.getItem(LOCAL_APPLICATIONS_KEY) || "[]");
+  if (!Array.isArray(rows) || rows.some(a => !a || typeof a.id !== "string" || typeof a.company !== "string")) throw Error("invalid applications");
+  return rows;
+}
+const matchesApplication = (a, p) => (p.id != null && a.postingId === p.id) ||
+  (a.company === p.company && a.role === p.title);
 const canMarkScreenRejection = a => Boolean(a.id) && ["결과 대기", "지원완료"].includes(a.status);
 function readScreenRejections() {
   const values = JSON.parse(localStorage.getItem(SCREEN_REJECTIONS_KEY) || "[]");
@@ -482,7 +490,7 @@ function readFavorites() {
 }
 function koreaDate() { return new Date(Date.now() + 9 * 3600000).toISOString().slice(0,10); }
 
-function FavoritesPanel({ postings, active, favorites, onFav, today }) {
+function FavoritesPanel({ postings, active, favorites, onFav, today, applications, onApply }) {
   const [choice, setChoice] = React.useState("");
   const options = active.filter(p => !favorites.has(favoriteKey(p))).sort(byDeadline);
   const ended = p => p.status === "closed_or_missing" || daysUntil(p.deadline, today) < 0;
@@ -502,7 +510,11 @@ function FavoritesPanel({ postings, active, favorites, onFav, today }) {
       h("div", null, h("strong", null, p.company), h("br"),
         p.url ? h("a", { href:p.url, target:"_blank", rel:"noopener noreferrer", className:"title-link" }, p.title) : p.title,
         h(FavoriteDeadline, { posting:p, today })),
-      h("button", { type:"button", className:"fav-btn", "aria-label":p.title + " 관심 해제", onClick:() => onFav(p) }, "해제"))));
+      h("div", null,
+        applications.some(a => matchesApplication(a, p) && !["관심", "작성중", "제외"].includes(a.status))
+          ? h("span", { className:"tag" }, "지원 기록 있음")
+          : h("button", { type:"button", className:"fav-btn", onClick:() => onApply(p) }, "지원 완료"),
+        h("button", { type:"button", className:"fav-btn", "aria-label":p.title + " 관심 해제", onClick:() => onFav(p) }, "해제")))));
 }
 
 function ApplicationsPanel(props) {
@@ -566,7 +578,16 @@ function App() {
   const [screenRejections, setScreenRejections] = React.useState(() => {
     try { return readScreenRejections(); } catch { return new Set(); }
   });
-  const appsData = { applications: (window.__APPLICATIONS__?.applications || []).map(a =>
+  const [localApplications, setLocalApplications] = React.useState(() => {
+    try { return readLocalApplications(); } catch { return []; }
+  });
+  const sharedApplications = window.__APPLICATIONS__?.applications || [];
+  const appsData = { applications: [
+    ...sharedApplications.filter(a => !["관심", "작성중", "제외"].includes(a.status) ||
+      !localApplications.some(local => matchesApplication(a, { id:local.postingId, company:local.company, title:local.role }))),
+    ...localApplications.filter(local => !sharedApplications.some(a =>
+      !["관심", "작성중", "제외"].includes(a.status) && matchesApplication(a, { id:local.postingId, company:local.company, title:local.role })))
+  ].map(a =>
     canMarkScreenRejection(a) && screenRejections.has(a.id)
       ? { ...a, status:"불합격", memo:"서류 탈락", nextEvents:[], localScreenRejection:true }
       : a
@@ -588,6 +609,17 @@ function App() {
   const appByPosting = new Map();
   ((appsData && appsData.applications) || []).forEach(a => { if (a.postingId) appByPosting.set(a.postingId, a); });
   const [toast, setToast] = React.useState("");
+  const onApply = p => {
+    try {
+      const next = readLocalApplications();
+      if (next.some(a => matchesApplication(a, p))) return;
+      next.push({ id:"local:" + favoriteKey(p), postingId:p.id ?? null, company:p.company, role:p.title,
+        status:"지원완료", appliedDate:koreaDate(), deadline:p.deadline || null });
+      localStorage.setItem(LOCAL_APPLICATIONS_KEY, JSON.stringify(next));
+      setLocalApplications(next);
+      setToast("내 지원 현황의 결과 대기에 추가했습니다.");
+    } catch { setToast("지원을 저장하지 못했습니다. 브라우저의 사이트 데이터 설정을 확인하세요."); }
+  };
   const onScreenRejection = (id, rejected) => {
     try {
       const next = readScreenRejections();
@@ -720,7 +752,7 @@ function App() {
     ),
     h("div", { className:"personal-panels" },
       h(ApplicationsPanel, { apps: appsData, today, onScreenRejection }),
-      h(FavoritesPanel, { postings:data.postings || [], active, favorites, onFav, today })),
+      h(FavoritesPanel, { postings:data.postings || [], active, favorites, onFav, today, applications:appsData.applications, onApply })),
     h("div", { className: "quick-views", role: "group", "aria-label": "공고 보기" },
       ["전체", "지금 추천", "내 관심"].map(name => h("button", { type: "button", key: name, "aria-pressed": view === name, onClick: () => setView(name) }, name))),
     view === "지금 추천" ? h("p", { className:"note" }, "신입 지원 가능 표시 · 바이오 핵심 직무 · 추정 초봉 4천만원 이상. 졸업 시점과 전공 요건은 원문에서 확인하세요.") : null,
