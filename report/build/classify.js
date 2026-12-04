@@ -17,7 +17,7 @@ function classifyPosting(p, info) {
   var isCore = CORE.test(job);
   var MIXED = /생산|품질|연구|개발|바이오|\bQC\b|\bQA\b/i;
 
-  if (p.excluded) {
+  if (p.excluded && !["fixed-term", "low-salary"].includes(p.excluded)) {
     var map = { "non-science": "영업·마케팅·경영지원 등 제외 직무", "small-company": "중소기업", "low-salary": "초봉 4천만원 미만", "associate-only": "전문학사 이하 모집(학사 이상은 경력만)" };
     reasons.push(map[p.excluded] || "제외 표시");
   }
@@ -26,11 +26,9 @@ function classifyPosting(p, info) {
   if (/파트타임|파트타이머|아르바이트|단순생산|생산보조|보조직|포장지원|이물검사/.test(job + " " + et)) reasons.push("보조직·파트타임");
   var convertible = /전환|채용\s*연계/.test(et + " " + title + " " + desc + " " + noteTxt) && !/전환\s*(불가|없)/.test(et + " " + noteTxt);
   var isIntern = /인턴/.test(et + " " + title);
-  var hasRegular = /정규직/.test(et);
   var emp = "regular";
-  if (/체험형/.test(et + " " + title)) reasons.push("체험형 인턴(기간제)");
-  else if (isIntern && !hasRegular) emp = convertible ? "conv_intern" : "intern_unknown";
-  else if (/계약직|기간제/.test(et + " " + title) && !hasRegular && !convertible) reasons.push("기간제·계약직(전환 조건 없음)");
+  if (isIntern) emp = convertible ? "conv_intern" : (/체험형/.test(et + " " + title) ? "experience_intern" : "intern_unknown");
+  else if (/계약직|기간제/.test(et + " " + title) && !/정규직/.test(et)) emp = "fixed_term";
   if (/경력/.test(et) && !/신입|무관/.test(et)) reasons.push("경력직 전용");
   var eduTxt = String(p.requiredQualifications || "") + " " + title;
   if (/전문학사|초대졸/.test(req) && /(?:^|[^전문])학사\s*(?:학위\s*)?이상\s*(?:소지자(?:는)?\s*)?지원\s*불가/.test(req) && !/부문별|각\s*부문|직무별\s*상이/.test(title + " " + req)) reasons.push("학사 이상 지원 불가");
@@ -38,7 +36,7 @@ function classifyPosting(p, info) {
 
   var pool = /상시|인재\s*풀|Talent\s*Pool/i.test(title + " " + jf + " " + et + " " + noteTxt);
 
-  var salaryNum = startingSalaryAmount(info);
+  var salaryNum = Number.isFinite(p.annualSalaryManwon) ? p.annualSalaryManwon : startingSalaryAmount(info);
   if (salaryNum !== null && salaryNum < 4000) reasons.push("초봉 4천만원 미만(" + salaryNum + "만원 추정)");
 
   var track = "adjacent";

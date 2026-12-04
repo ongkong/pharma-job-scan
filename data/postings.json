@@ -6209,7 +6209,7 @@
       "title": "2026년 유한양행 인턴 사원 채용",
       "url": "https://yuhan.recruiter.co.kr/career/jobs/136182",
       "jobFunction": "생산·QA·EHS·제품분석·제품제제·RA 등 인턴",
-      "employmentType": "인턴·신입(2개월 후 정규직 전환 평가)",
+      "employmentType": "신입 · 정규직 전환형 인턴(2개월 평가 후 전환 여부 결정)",
       "location": "서울 동작구, 충북 청주 오창·오송, 경기 수원",
       "requiredQualifications": "부문별 상이. 생산·물류·EHS는 전문학사 이상, QA는 학사 이상 및 약사면허 필수, 제품분석·제품제제는 석사 이상 관련 전공, RA는 학사 이상 관련 전공",
       "preferredQualifications": "영어 능통, 관련 실무 경험, 산업안전·환경·지게차 등 관련 자격증(부문별)",
@@ -6224,11 +6224,10 @@
       "source": "official",
       "sourceLabel": "유한양행 공식 채용사이트",
       "status": "confirmed",
-      "note": "제품분석·제품제제는 석사 학위 소지자 명시, 2027년 2월 졸업예정자 가능 여부 미확인. QA는 약사 면허 필수. RA·CDMO PM 등은 별도 자격과 직무 적합성 확인 필요.",
+      "note": "제품분석·제품제제는 석사 학위 소지자 요건으로 2027년 2월 졸업예정자 지원 가능 미확인. QA는 약사 면허 필수. CDMO PM은 학사 이상·전공 무관·영어 능통 필수. RA는 학사 이상 관련 전공이며 약사 면허는 우대.",
       "reused": false,
       "firstSeen": "2026-12-04",
-      "isNew": true,
-      "excluded": "no-verified-fit"
+      "isNew": true
     },
     {
       "company": "대웅제약",
@@ -6320,10 +6319,10 @@
       "source": "secondary",
       "sourceLabel": "사람인",
       "status": "confirmed",
-      "excluded": "fixed-term",
       "note": "6개월 계약직, 월 267만원, 정규직 전환 미확인. 현행 사람인 기업 목록의 12월 14일 마감 기준.",
       "firstSeen": "2026-12-04",
-      "isNew": false
+      "isNew": false,
+      "annualSalaryManwon": 3204
     },
     {
       "id": "saramin-55739544",
@@ -6337,10 +6336,10 @@
       "source": "secondary",
       "sourceLabel": "사람인",
       "status": "confirmed",
-      "excluded": "fixed-term",
       "note": "6개월 계약직, 월 267만원, 정규직 전환 미확인. ",
       "firstSeen": "2026-12-04",
-      "isNew": false
+      "isNew": false,
+      "annualSalaryManwon": 3204
     },
     {
       "id": "saramin-55719870",
@@ -6354,7 +6353,6 @@
       "source": "secondary",
       "sourceLabel": "사람인",
       "status": "confirmed",
-      "excluded": "fixed-term",
       "note": "기업 채용 목록 기준. 기간제 계약직이며 정규직 전환 미확인.",
       "firstSeen": "2026-12-04",
       "isNew": false

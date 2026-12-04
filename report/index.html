@@ -6733,7 +6733,7 @@ function(a,b,c){if(!Vd(b))throw Error(m(200));return Wd(null,a,b,!1,c)};Q.unmoun
       "title": "2026년 유한양행 인턴 사원 채용",
       "url": "https://yuhan.recruiter.co.kr/career/jobs/136182",
       "jobFunction": "생산·QA·EHS·제품분석·제품제제·RA 등 인턴",
-      "employmentType": "인턴·신입(2개월 후 정규직 전환 평가)",
+      "employmentType": "신입 · 정규직 전환형 인턴(2개월 평가 후 전환 여부 결정)",
       "location": "서울 동작구, 충북 청주 오창·오송, 경기 수원",
       "requiredQualifications": "부문별 상이. 생산·물류·EHS는 전문학사 이상, QA는 학사 이상 및 약사면허 필수, 제품분석·제품제제는 석사 이상 관련 전공, RA는 학사 이상 관련 전공",
       "preferredQualifications": "영어 능통, 관련 실무 경험, 산업안전·환경·지게차 등 관련 자격증(부문별)",
@@ -6748,11 +6748,10 @@ function(a,b,c){if(!Vd(b))throw Error(m(200));return Wd(null,a,b,!1,c)};Q.unmoun
       "source": "official",
       "sourceLabel": "유한양행 공식 채용사이트",
       "status": "confirmed",
-      "note": "제품분석·제품제제는 석사 학위 소지자 명시, 2027년 2월 졸업예정자 가능 여부 미확인. QA는 약사 면허 필수. RA·CDMO PM 등은 별도 자격과 직무 적합성 확인 필요.",
+      "note": "제품분석·제품제제는 석사 학위 소지자 요건으로 2027년 2월 졸업예정자 지원 가능 미확인. QA는 약사 면허 필수. CDMO PM은 학사 이상·전공 무관·영어 능통 필수. RA는 학사 이상 관련 전공이며 약사 면허는 우대.",
       "reused": false,
       "firstSeen": "2026-12-04",
-      "isNew": true,
-      "excluded": "no-verified-fit"
+      "isNew": true
     },
     {
       "company": "대웅제약",
@@ -6844,10 +6843,10 @@ function(a,b,c){if(!Vd(b))throw Error(m(200));return Wd(null,a,b,!1,c)};Q.unmoun
       "source": "secondary",
       "sourceLabel": "사람인",
       "status": "confirmed",
-      "excluded": "fixed-term",
       "note": "6개월 계약직, 월 267만원, 정규직 전환 미확인. 현행 사람인 기업 목록의 12월 14일 마감 기준.",
       "firstSeen": "2026-12-04",
-      "isNew": false
+      "isNew": false,
+      "annualSalaryManwon": 3204
     },
     {
       "id": "saramin-55739544",
@@ -6861,10 +6860,10 @@ function(a,b,c){if(!Vd(b))throw Error(m(200));return Wd(null,a,b,!1,c)};Q.unmoun
       "source": "secondary",
       "sourceLabel": "사람인",
       "status": "confirmed",
-      "excluded": "fixed-term",
       "note": "6개월 계약직, 월 267만원, 정규직 전환 미확인. ",
       "firstSeen": "2026-12-04",
-      "isNew": false
+      "isNew": false,
+      "annualSalaryManwon": 3204
     },
     {
       "id": "saramin-55719870",
@@ -6878,7 +6877,6 @@ function(a,b,c){if(!Vd(b))throw Error(m(200));return Wd(null,a,b,!1,c)};Q.unmoun
       "source": "secondary",
       "sourceLabel": "사람인",
       "status": "confirmed",
-      "excluded": "fixed-term",
       "note": "기업 채용 목록 기준. 기간제 계약직이며 정규직 전환 미확인.",
       "firstSeen": "2026-12-04",
       "isNew": false
@@ -8009,7 +8007,7 @@ function classifyPosting(p, info) {
   var isCore = CORE.test(job);
   var MIXED = /생산|품질|연구|개발|바이오|\bQC\b|\bQA\b/i;
 
-  if (p.excluded) {
+  if (p.excluded && !["fixed-term", "low-salary"].includes(p.excluded)) {
     var map = { "non-science": "영업·마케팅·경영지원 등 제외 직무", "small-company": "중소기업", "low-salary": "초봉 4천만원 미만", "associate-only": "전문학사 이하 모집(학사 이상은 경력만)" };
     reasons.push(map[p.excluded] || "제외 표시");
   }
@@ -8018,11 +8016,9 @@ function classifyPosting(p, info) {
   if (/파트타임|파트타이머|아르바이트|단순생산|생산보조|보조직|포장지원|이물검사/.test(job + " " + et)) reasons.push("보조직·파트타임");
   var convertible = /전환|채용\s*연계/.test(et + " " + title + " " + desc + " " + noteTxt) && !/전환\s*(불가|없)/.test(et + " " + noteTxt);
   var isIntern = /인턴/.test(et + " " + title);
-  var hasRegular = /정규직/.test(et);
   var emp = "regular";
-  if (/체험형/.test(et + " " + title)) reasons.push("체험형 인턴(기간제)");
-  else if (isIntern && !hasRegular) emp = convertible ? "conv_intern" : "intern_unknown";
-  else if (/계약직|기간제/.test(et + " " + title) && !hasRegular && !convertible) reasons.push("기간제·계약직(전환 조건 없음)");
+  if (isIntern) emp = convertible ? "conv_intern" : (/체험형/.test(et + " " + title) ? "experience_intern" : "intern_unknown");
+  else if (/계약직|기간제/.test(et + " " + title) && !/정규직/.test(et)) emp = "fixed_term";
   if (/경력/.test(et) && !/신입|무관/.test(et)) reasons.push("경력직 전용");
   var eduTxt = String(p.requiredQualifications || "") + " " + title;
   if (/전문학사|초대졸/.test(req) && /(?:^|[^전문])학사\s*(?:학위\s*)?이상\s*(?:소지자(?:는)?\s*)?지원\s*불가/.test(req) && !/부문별|각\s*부문|직무별\s*상이/.test(title + " " + req)) reasons.push("학사 이상 지원 불가");
@@ -8030,7 +8026,7 @@ function classifyPosting(p, info) {
 
   var pool = /상시|인재\s*풀|Talent\s*Pool/i.test(title + " " + jf + " " + et + " " + noteTxt);
 
-  var salaryNum = startingSalaryAmount(info);
+  var salaryNum = Number.isFinite(p.annualSalaryManwon) ? p.annualSalaryManwon : startingSalaryAmount(info);
   if (salaryNum !== null && salaryNum < 4000) reasons.push("초봉 4천만원 미만(" + salaryNum + "만원 추정)");
 
   var track = "adjacent";
@@ -8176,6 +8172,8 @@ function PostingRow(props) {
           h("span", { className: "tag" + (props.cls.master === "석사 필수" ? " hl" : "") }, props.cls.master === "표기 없음" ? "학력 석사 표기 없음" : props.cls.master),
           h("span", { className: "tag" + (props.cls.newgrad === "확인 필요" ? " hl" : "") }, "신입 " + props.cls.newgrad),
           props.cls.emp === "conv_intern" ? h("span", { className: "tag" }, "정규직 전환형 인턴") : null,
+          props.cls.emp === "experience_intern" ? h("span", { className: "tag" }, "체험형 인턴") : null,
+          props.cls.emp === "fixed_term" ? h("span", { className: "tag" }, "계약직") : null,
           props.cls.emp === "intern_unknown" ? h("span", { className: "tag hl" }, "인턴(전환 여부 확인 필요)") : null,
           h("span", { className: "tag" + (props.cls.salaryNum === null ? " hl" : "") }, props.cls.salaryNum === null ? "연봉 미확인" : "초봉 약 " + props.cls.salaryNum.toLocaleString() + "만원(추정)"),
           props.app

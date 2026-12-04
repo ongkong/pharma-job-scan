@@ -383,6 +383,8 @@ function PostingRow(props) {
           h("span", { className: "tag" + (props.cls.master === "석사 필수" ? " hl" : "") }, props.cls.master === "표기 없음" ? "학력 석사 표기 없음" : props.cls.master),
           h("span", { className: "tag" + (props.cls.newgrad === "확인 필요" ? " hl" : "") }, "신입 " + props.cls.newgrad),
           props.cls.emp === "conv_intern" ? h("span", { className: "tag" }, "정규직 전환형 인턴") : null,
+          props.cls.emp === "experience_intern" ? h("span", { className: "tag" }, "체험형 인턴") : null,
+          props.cls.emp === "fixed_term" ? h("span", { className: "tag" }, "계약직") : null,
           props.cls.emp === "intern_unknown" ? h("span", { className: "tag hl" }, "인턴(전환 여부 확인 필요)") : null,
           h("span", { className: "tag" + (props.cls.salaryNum === null ? " hl" : "") }, props.cls.salaryNum === null ? "연봉 미확인" : "초봉 약 " + props.cls.salaryNum.toLocaleString() + "만원(추정)"),
           props.app
