@@ -182,12 +182,12 @@
       "id": "dongkuk-bio-research",
       "company": "동국제약",
       "role": "바이오연구",
-      "status": "결과 대기",
+      "status": "불합격",
       "appliedDate": "2026-11-11",
       "deadline": null,
       "nextEvents": [],
       "postingId": "saramin-55458152",
-      "memo": "",
+      "memo": "서류 탈락",
       "recordDate": "2026-11-11",
       "recordNumber": 13
     },
@@ -195,7 +195,7 @@
       "id": "hanmi-process-dev",
       "company": "한미약품",
       "role": "평택제조센터 · 공정개발",
-      "status": "결과 대기",
+      "status": "불합격",
       "appliedDate": null,
       "deadline": "2026-11-15",
       "deadlineTime": "23:59",
@@ -207,7 +207,7 @@
         }
       ],
       "postingId": "saramin-55493495",
-      "memo": "",
+      "memo": "서류 탈락",
       "recordDate": "2026-11-15",
       "recordNumber": 14
     },
@@ -235,8 +235,8 @@
       "role": "",
       "recordDate": "2026-11-25",
       "recordNumber": 16,
-      "status": "결과 대기",
-      "memo": ""
+      "status": "불합격",
+      "memo": "서류 탈락"
     },
     {
       "id": "sbl-process-support",
@@ -263,6 +263,58 @@
       "memo": "서류 결과 대기",
       "recordDate": "2026-12-07",
       "recordNumber": 17
+    },
+    {
+      "id": "lotte-qc-analysis-202611",
+      "company": "롯데바이오로직스",
+      "role": "2026년 11월 롯데바이오로직스 QC Analysis 계약직 채용",
+      "status": "결과 대기",
+      "appliedDate": "2026-12-01",
+      "deadline": null,
+      "nextEvents": [],
+      "postingId": null,
+      "memo": "",
+      "recordDate": "2026-12-01",
+      "recordNumber": 18
+    },
+    {
+      "id": "sdbiosensor-mdx-dev-202611",
+      "company": "SD바이오센서",
+      "role": "[수원] 분자진단 개발 연구원 채용",
+      "status": "결과 대기",
+      "appliedDate": "2026-12-04",
+      "deadline": null,
+      "nextEvents": [],
+      "postingId": "jobkorea-50379354",
+      "memo": "",
+      "recordDate": "2026-12-04",
+      "recordNumber": 19
+    },
+    {
+      "id": "kwangdong-production-20261207",
+      "company": "광동제약",
+      "role": "생산(식품·한방) 및 공무(의약기술) 생산직 신입 및 경력직원 채용",
+      "status": "결과 대기",
+      "appliedDate": "2026-12-07",
+      "deadline": null,
+      "nextEvents": [],
+      "postingId": null,
+      "memo": "",
+      "recordDate": "2026-12-07",
+      "recordNumber": 20
+    },
+    {
+      "id": "skbiotek-analysis-rnd-20261207",
+      "company": "SK바이오텍",
+      "role": "[신입] SK바이오텍 Small Molecule&Peptide 분석 연구원(R&D) 신입사원 모집",
+      "status": "결과 대기",
+      "appliedDate": "2026-12-07",
+      "deadline": null,
+      "nextEvents": [],
+      "postingId": "official-skcareers-R262551",
+      "memo": "",
+      "recordDate": "2026-12-07",
+      "recordNumber": 21
     }
   ]
 }
