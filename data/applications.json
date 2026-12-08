@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-25",
+  "lastUpdated": "2026-12-08",
   "statuses": [
     "관심",
     "작성중",
@@ -249,6 +249,20 @@
       "nextEvents": [],
       "postingId": null,
       "memo": ""
+    },
+    {
+      "id": "celltrionph-validation-20261207",
+      "company": "셀트리온제약",
+      "role": "밸리데이션 분야 신입 (청주공장)",
+      "status": "지원완료",
+      "appliedDate": "2026-12-07",
+      "deadline": "2026-12-13",
+      "deadlineTime": "23:59",
+      "nextEvents": [],
+      "postingId": null,
+      "memo": "서류 결과 대기",
+      "recordDate": "2026-12-07",
+      "recordNumber": 17
     }
   ]
 }
