@@ -8487,8 +8487,12 @@ function ApplicationsPanel(props) {
     h("summary", { className:"panel-title" }, "내 지원 현황", h("span", { className:"apps-count" + (waiting.length ? " st-결과-대기" : "") }, "결과 대기 " + waiting.length + "건")),
     h("div", { className:"apps-head" },
       h("button", { type:"button", className:"apps-toggle", "aria-expanded":showHidden, onClick:() => setShowHidden(!showHidden) },
-        showHidden ? "결과 대기만 보기" : "작성중·관심·불합격 포함 전체 보기")),
-    h("p", { className:"note" }, "직접 기록한 서류 탈락은 이 브라우저에 저장됩니다."),
+        showHidden ? "결과 대기만 보기" : "작성중·관심·불합격 포함 전체 보기"),
+      props.localCount ? h("button", { type:"button", className:"apps-toggle", onClick:props.onExport },
+        "이 브라우저 기록 복사 (" + props.localCount + "건)") : null),
+    h("p", { className:"note" }, props.localCount
+      ? "페이지에서 누른 지원 완료·서류 탈락은 이 브라우저에만 저장됩니다. 위 버튼으로 복사해 채팅에 붙여넣으면 공용 기록으로 옮겨집니다."
+      : "채팅에서 지원·탈락을 알려주면 공용 기록에 반영됩니다. 페이지에서 직접 누른 기록은 이 브라우저에만 저장됩니다."),
     showHidden ? h("h3", { className:"app-list-heading" }, "지원 이력 " + submitted.length + "건 · 최신순") : null,
     visible.length ? visible.slice().sort(newestFirst).map(renderRow) : h("div", { className:"empty" }, showHidden ? "지원 이력이 없습니다." : "결과를 기다리는 지원 건이 없습니다."),
     showHidden && drafts.length ? h("div", null, h("h3", { className:"app-list-heading" }, "지원 전 · 관심 / 작성중 등"), drafts.sort(newestFirst).map(renderRow)) : null
@@ -8550,6 +8554,20 @@ function App() {
       localStorage.setItem(SCREEN_REJECTIONS_KEY, JSON.stringify([...next]));
       setScreenRejections(next);
     } catch { setToast("지원 결과를 저장하지 못했습니다. 브라우저의 사이트 데이터 설정을 확인하세요."); }
+  };
+  const localCount = localApplications.length + [...screenRejections].length;
+  const onExport = () => {
+    const payload = JSON.stringify({
+      type:"pharma-job-scan local applications", exportedAt:koreaDate(),
+      localApplications, screenRejections:[...screenRejections].map(id => {
+        const a = sharedApplications.find(x => x.id === id) || localApplications.find(x => x.id === id);
+        return { id, company:a ? a.company : null, role:a ? a.role : null };
+      })
+    }, null, 1);
+    const done = () => setToast("복사했습니다. 채팅에 붙여넣어 주세요.");
+    const fallback = () => { window.prompt("아래 내용을 복사해 채팅에 붙여넣어 주세요.", payload); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(payload).then(done, fallback);
+    else fallback();
   };
   const [view, setView] = React.useState("전체");
   const [favorites, setFavorites] = React.useState(() => {
@@ -8674,7 +8692,7 @@ function App() {
       )
     ),
     h("div", { className:"personal-panels" },
-      h(ApplicationsPanel, { apps: appsData, today, onScreenRejection }),
+      h(ApplicationsPanel, { apps: appsData, today, onScreenRejection, onExport, localCount }),
       h(FavoritesPanel, { postings:data.postings || [], active, favorites, onFav, today, applications:appsData.applications, onApply })),
     h("div", { className: "quick-views", role: "group", "aria-label": "공고 보기" },
       ["전체", "지금 추천", "내 관심"].map(name => h("button", { type: "button", key: name, "aria-pressed": view === name, onClick: () => setView(name) }, name))),
