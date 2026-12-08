@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-08",
   "unreachable": [],
   "postings": [
     {
@@ -6449,6 +6449,28 @@
       "reused": false,
       "firstSeen": "2026-12-05",
       "isNew": true
+    },
+    {
+      "id": "biojungsuk-hugel-storage-247643",
+      "company": "휴젤",
+      "title": "[보관관리팀] 보관관리 업무 신입",
+      "url": "https://hugel.career.greetinghr.com/ko/o/247643",
+      "jobFunction": "생산·품질",
+      "employmentType": "정규직 / 경력 무관",
+      "location": "강원 춘천 거두공장",
+      "requiredQualifications": "전문학사 또는 학사 학위 보유",
+      "preferredQualifications": "춘천 거주, 지게차 자격증, 자차 보유",
+      "jobDescription": "원료·자재 구매·적치·불출 관리, 위험물·소독액 관리, 보관소 시설·설비 관리, 원료 소분 칭량, GMP 문서·로그북 작성",
+      "postedDate": null,
+      "deadline": null,
+      "processSchedule": null,
+      "source": "official",
+      "sourceLabel": "휴젤 GreetingHR 공식 채용사이트",
+      "status": "confirmed",
+      "note": "2026-12-08 제약바이오의 정석 채용달력에서 발견, 공식 원문 확인(마감일 미표기, 적임자 시 조기 종료 가능).",
+      "firstSeen": "2026-12-08",
+      "isNew": true,
+      "addedBy": "claude"
     }
   ],
   "excludedNote": "excluded=non-science: 문과 직무(총무/인사/영업/마케팅/구매/IR 등)는 사용자 요청(2026-11-09)으로 대시보드에서 숨김. 삭제 아님."

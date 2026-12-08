@@ -6,7 +6,9 @@
     "saramin:check": "node tools/saramin_diff.js",
     "saramin:apply": "node tools/saramin_diff.js --apply",
     "official:check": "node tools/official_check.js",
-    "official:apply": "node tools/official_check.js --apply"
+    "official:apply": "node tools/official_check.js --apply",
+    "biojungsuk:check": "node tools/biojungsuk_check.js",
+    "biojungsuk:apply": "node tools/biojungsuk_check.js --apply"
   },
   "dependencies": {
     "cheerio": "^1.0.0",
