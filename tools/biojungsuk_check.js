@@ -54,6 +54,7 @@ async function main() {
   const added = []; const unknown = new Set();
   for (const r of rows.values()) {
     if (!/신입|인턴/.test(r.title + r.tags)) continue;
+    if (/계약직|고졸|보훈|파트타임|아르바이트/.test(r.title + r.tags)) continue; // 대졸 이상 정규직·인턴만 (2026-12-08 사용자 기준)
     if (!known(r.co)) { unknown.add(r.co); continue; }
     const dl = iso(r.date);
     const exists = db.postings.some((p) => norm(p.company).includes(norm(r.co)) || norm(r.co).includes(norm(p.company)) ? (p.url === r.url || (similar(norm(p.title), norm(r.title)) && (!dl || !p.deadline || p.deadline.slice(0, 10) === dl))) : false);
