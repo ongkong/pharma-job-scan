@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-10",
   "unreachable": [],
   "postings": [
     {
@@ -4498,7 +4498,8 @@
       "note": "2026-11-12 Claude 더블체크로 추가. 사람인 목록 기준(등록일 26/11/10). 마감일 미표기(채용시/상시). 상세 JD·전형일정은 미수집, 지원 전 공고 원문 확인 필요.",
       "firstSeen": "2026-11-12",
       "isNew": false,
-      "addedBy": "claude"
+      "addedBy": "claude",
+      "reused": true
     },
     {
       "id": "saramin-55424778",
@@ -4520,7 +4521,8 @@
       "note": "2026-11-12 Claude 더블체크로 추가. 사람인 목록 기준(등록일 26/10/29). 마감일 미표기(채용시/상시). 상세 JD·전형일정은 미수집, 지원 전 공고 원문 확인 필요.",
       "firstSeen": "2026-11-12",
       "isNew": false,
-      "addedBy": "claude"
+      "addedBy": "claude",
+      "reused": true
     },
     {
       "id": "saramin-55408226",
@@ -4978,22 +4980,27 @@
       "title": "[신입] SK바이오텍 품질보증 약사(제조관리자) 신입사원 모집",
       "url": "https://www.skcareers.com/Recruit/Detail/R262505",
       "jobFunction": "제조 - 품질보증",
-      "employmentType": "신입 / 정규직",
+      "employmentType": "신입 정규직",
       "location": "세종",
-      "requiredQualifications": "약사 면허 소지자, 관련 경력 1년 미만",
-      "preferredQualifications": "API 제조·품질보증 경험, 영어 문서 검토·해외 고객 커뮤니케이션, 충청 지역인재",
-      "jobDescription": "GMP 제조관리·품질보증 및 제조기록서·시험결과·출하문서·SOP 검토, 일탈·변경·OOS·CAPA와 Audit 대응 지원.",
+      "requiredQualifications": "약사 면허 소지자, 관련 경력 1년 미만.",
+      "preferredQualifications": "원료의약품(API) 제조·품질보증 경험, 영어 문서 검토 및 해외 고객사 커뮤니케이션, 대전·세종·충청 지역인재.",
+      "jobDescription": "의약품 GMP 제조관리와 품질보증을 수행한다. 제조기록·시험결과·출하문서와 SOP를 검토·승인하고 변경·일탈·OOS·CAPA 및 규제기관·고객사 실사 대응을 지원한다.",
       "postedDate": "2026-11-13",
-      "deadline": "2026-12-07",
-      "processSchedule": null,
+      "deadline": "2026-12-14",
+      "processSchedule": {
+        "documentAnnouncement": null,
+        "interviewDate": "1차면접, 2차면접",
+        "finalAnnouncement": null
+      },
       "source": "official",
       "sourceLabel": "SK Careers 공식 홈페이지",
       "status": "confirmed",
-      "note": "기존 공고와 URL·마감일 동일하여 상세 재조회 없이 재사용.",
-      "reused": true,
+      "note": "공고는 진행 중이나 약사 면허 필수 직무이므로 사용자 대상 활성목록에서는 license-required로 분류.",
+      "reused": false,
       "id": "scan-20261115-aHR0cHM6Ly93d3cuc2",
       "firstSeen": "2026-11-15",
-      "isNew": false
+      "isNew": false,
+      "excluded": "license-required"
     },
     {
       "company": "셀트리온제약",
@@ -5597,19 +5604,23 @@
       "company": "SK바이오텍",
       "title": "[신입] SK바이오텍 Small Molecule&Peptide 분석 연구원(R&D) 신입사원 모집",
       "url": "https://www.skcareers.com/Recruit/Detail/R262551",
-      "jobFunction": "연구개발(분석)",
-      "employmentType": "신입 / 정규직",
+      "jobFunction": "Tech R&D - 분석연구개발",
+      "employmentType": "신입 정규직",
       "location": "대전",
-      "requiredQualifications": null,
-      "preferredQualifications": null,
-      "jobDescription": null,
+      "requiredQualifications": "분석화학 전공 석사 이상, 관련 경력 1년 미만, 영문 보고서 작성 및 영어 커뮤니케이션 등 영어 업무 수행 가능자.",
+      "preferredQualifications": "AI 및 Lab Automation 경험, 대전·세종·충청 지역인재.",
+      "jobDescription": "Peptide 및 Small Molecule의 분석·특성화, 출발물질·중간체·원료의약품 분석법 개발·밸리데이션·기술이전을 수행한다. 불순물 확인, 극미량 분석, 공정개발 분석 지원과 진행 보고를 담당한다.",
       "postedDate": "2026-11-23",
-      "deadline": "2026-12-07",
-      "processSchedule": null,
+      "deadline": "2026-12-14",
+      "processSchedule": {
+        "documentAnnouncement": null,
+        "interviewDate": "1차면접, 2차면접",
+        "finalAnnouncement": null
+      },
       "source": "official",
       "sourceLabel": "SK Careers 공식 홈페이지",
       "status": "confirmed",
-      "note": "오늘 공식 SK Careers 목록에서 진행 중 URL을 재확인했으나 상세 JD·자격요건은 원문 접근 결과를 추가 확인하지 못함.",
+      "note": "상세페이지의 지원기간(11/23~12/14 23:59)과 신입·정규직·대전 근무를 확인.",
       "firstSeen": "2026-11-23",
       "isNew": false,
       "addedBy": "claude",
@@ -6108,7 +6119,7 @@
       "sourceLabel": "SK Careers 공식 홈페이지",
       "status": "confirmed",
       "note": "SK Careers 상세페이지에서 2026-12-01~2026-12-13 접수기간과 신입 지원 가능 여부를 직접 확인함.",
-      "reused": false,
+      "reused": true,
       "firstSeen": "2026-12-04",
       "isNew": false,
       "excluded": "associate-only"
@@ -6381,7 +6392,7 @@
       "note": "공식 상세페이지에서 접수기간과 신입·계약직 조건을 확인. 원자료로 수집하고 분류는 대시보드 단계에서 처리.",
       "reused": false,
       "firstSeen": "2026-12-05",
-      "isNew": true
+      "isNew": false
     },
     {
       "company": "SK바이오텍",
@@ -6402,7 +6413,7 @@
       "note": "공식 상세페이지에서 접수기간, 신입·계약직 조건, 대전 근무를 확인. 원자료로 수집하고 분류는 대시보드 단계에서 처리.",
       "reused": false,
       "firstSeen": "2026-12-05",
-      "isNew": true
+      "isNew": false
     },
     {
       "company": "대웅제약",
@@ -6423,7 +6434,7 @@
       "note": "대웅 공식 채용목록과 Workday 경로를 교차확인. [2026-12-08 사용자 공식 원문 확인] 학사 이상 지원 불가. 같은 공고의 중복 항목(URL만 다름).",
       "reused": false,
       "firstSeen": "2026-12-05",
-      "isNew": true,
+      "isNew": false,
       "excluded": "associate-only"
     },
     {
@@ -6449,7 +6460,7 @@
       "note": "고용24·잡코리아 상세에서 신입 가능·정규직·마감·전형을 확인.",
       "reused": false,
       "firstSeen": "2026-12-05",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "biojungsuk-hugel-storage-247643",
@@ -6470,8 +6481,201 @@
       "status": "confirmed",
       "note": "2026-12-08 제약바이오의 정석 채용달력에서 발견, 공식 원문 확인(마감일 미표기, 적임자 시 조기 종료 가능).",
       "firstSeen": "2026-12-08",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
+    },
+    {
+      "company": "대웅제약",
+      "title": "[대웅제약] 생산본부 QC1팀 (신입)",
+      "url": "https://career.daewoong.co.kr/job-posting/a8d277160e1f100cc32e0a84d4c60000",
+      "jobFunction": "원료의약품·첨가제 품질관리(QC)",
+      "employmentType": "신입(인턴 3개월 후 평가에 따라 정규직 전환)",
+      "location": "대웅제약 향남공장 (경기도 화성시 향남읍)",
+      "requiredQualifications": "신입 지원 가능. GMP 기본 지식, 원료 샘플링 또는 품질검사(QC/QA) 경험, 화학분석기사 등 관련 자격증 보유자 우대·요건으로 명시.",
+      "preferredQualifications": "제약·바이오·식품 산업 원료 샘플링/품질검사 경험, 화학분석기사 등 관련 자격증, AI 활용 경험 및 실무 적용 사례.",
+      "jobDescription": "GMP 및 국내외 약전에 따라 원료의약품과 첨가제의 성상·확인·순도·함량·잔류용매 등을 분석한다. 원료 입고시험과 데이터 신뢰성 관리를 통해 완제의약품 생산 투입 전 품질을 확인한다.",
+      "postedDate": "2026-11-26",
+      "deadline": "2026-12-15",
+      "processSchedule": {
+        "documentAnnouncement": null,
+        "interviewDate": "1차면접, 2차면접",
+        "finalAnnouncement": null
+      },
+      "source": "official",
+      "sourceLabel": "공식 홈페이지",
+      "status": "confirmed",
+      "note": "상세페이지에서 신입은 인턴 3개월 진행 후 평가에 따라 정규직 전환 여부를 확정한다고 확인.",
+      "reused": false,
+      "firstSeen": "2026-12-10",
+      "isNew": true
+    },
+    {
+      "company": "보령",
+      "title": "[보령] 분석연구 담당자 (신입/경력)",
+      "url": "https://recruit.boryung.co.kr/job_posting/MNiAanMP",
+      "jobFunction": "의약품 분석연구",
+      "employmentType": "신입/경력 정규직",
+      "location": "보령 중앙연구소 (경기도 수원시 영통구 광교로 107)",
+      "requiredQualifications": "신입 또는 의약품 분석 경력 10년 이하, 약학·화학·생화학·생명과학 등 관련 석사 이상(2027년 2월 졸업예정자 포함), 기기분석 및 이화학시험 역량, MS Office 문서작성 능력.",
+      "preferredQualifications": "의약품 분석 경력 2년 이상, 약품 분석 전공, HPLC·GC·LC-MS·GC-MS·ICP-MS 등 분석기기 사용 경험, 통계 프로그램 활용 능력.",
+      "jobDescription": "완제의약품 안정성 시험과 분석법 설정·개발·밸리데이션을 수행한다. 비교용출, 불순물 분석, 분석법 기술이전 및 허가용 CTD 작성·보완 대응을 담당한다.",
+      "postedDate": "2026-12-07",
+      "deadline": "2026-12-20",
+      "processSchedule": {
+        "documentAnnouncement": null,
+        "interviewDate": "1차면접, 2차면접",
+        "finalAnnouncement": null
+      },
+      "source": "official",
+      "sourceLabel": "공식 홈페이지",
+      "status": "confirmed",
+      "note": "석사 이상 및 2027년 2월 졸업예정자 지원 가능을 상세페이지에서 확인.",
+      "reused": false,
+      "firstSeen": "2026-12-10",
+      "isNew": true
+    },
+    {
+      "company": "보령",
+      "title": "예산공장 GMP 컴플라이언스팀 채용",
+      "url": "https://recruit.boryung.co.kr/job_posting/tuGQ1kln",
+      "jobFunction": "GMP 컴플라이언스·품질",
+      "employmentType": "신입 계약직 / 경력 정규직",
+      "location": "보령 예산캠퍼스 (충남 예산군 응봉면)",
+      "requiredQualifications": "학사 이상, 약학·화학·생물학 등 관련 전공, 비즈니스 영어 능통, 고객사·CMO·유관부서와의 커뮤니케이션 역량.",
+      "preferredQualifications": "제약 QA·밸리데이션 또는 유관부서 경력, FDA·EMA 등 실사 및 CAPA 대응, CTD Module 3·Tech Transfer·CMO/CDMO 프로젝트 경험.",
+      "jobDescription": "글로벌 실사 대응자료와 CAPA 전략을 수립하고, 일탈·변경·OOS/OOT 이슈를 고객사와 조정한다. CMO 일정·마일스톤·비용 및 허가·품질 자료를 관리한다.",
+      "postedDate": "2026-12-04",
+      "deadline": "2026-12-20 23:00",
+      "processSchedule": {
+        "documentAnnouncement": null,
+        "interviewDate": "실무진 면접",
+        "finalAnnouncement": null
+      },
+      "source": "official",
+      "sourceLabel": "공식 홈페이지",
+      "status": "confirmed",
+      "note": "신입은 계약직, 경력은 정규직으로 상세페이지에 명시됨. 계약직이므로 정규 채용과 구분 필요.",
+      "reused": false,
+      "firstSeen": "2026-12-10",
+      "isNew": true
+    },
+    {
+      "company": "제일약품",
+      "title": "[제일약품 그룹] 부문별 인재모집",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50458266",
+      "jobFunction": "부문별(연구·품질·생산 등 세부 직무별 상이)",
+      "employmentType": "신입·경력·정규직·계약직",
+      "location": "서울 서초구 반포동 및 직무별 상이",
+      "requiredQualifications": "신입·경력(직무별 상이), 졸업예정자 가능, 학력 고졸 이상(직무별 상이)",
+      "preferredQualifications": "장애인, 취업보호대상자, 컴퓨터활용능력 우수자, 유관업무 경험·관련 자격증",
+      "jobDescription": "제일약품 그룹의 부문별 인재모집으로 연구·품질·생산 등 세부 직무가 통합된 공고다. 상세 모집표에서 직무별 자격과 고용형태가 달라지는 통합채용 공고.",
+      "postedDate": "2026-12-01",
+      "deadline": "2026-12-13 23:59",
+      "processSchedule": null,
+      "source": "secondary",
+      "sourceLabel": "잡코리아",
+      "status": "confirmed",
+      "note": "잡코리아 상세페이지에서 접수기간·신입 지원 가능·근무지·직무별 상이 조건을 확인. 세부 이공계 직무는 홈페이지 지원 상세 모집표에서 최종 확인 필요.",
+      "reused": false,
+      "firstSeen": "2026-12-10",
+      "isNew": true
+    },
+    {
+      "company": "동국제약",
+      "title": "생산본부 신입/경력 채용(약사, 시설/재고 관리, 생산 등)",
+      "url": "https://dkpharm.recruiter.co.kr/career/jobs/136691",
+      "jobFunction": "생산·시설·재고관리·공정",
+      "employmentType": "신입·경력·정규직·계약직",
+      "location": "충북 진천군",
+      "requiredQualifications": "신입 지원 가능, 학력 고졸 이상(직무별 상세 상이)",
+      "preferredQualifications": null,
+      "jobDescription": "생산본부에서 약사, 시설·재고 관리, 생산 등 직무를 모집한다. 세부 직무별 자격과 고용형태는 공식 상세 모집표에서 구분된다.",
+      "postedDate": "2026-12-07",
+      "deadline": "2026-12-17 23:59",
+      "processSchedule": null,
+      "source": "official",
+      "sourceLabel": "동국제약 공식 채용사이트",
+      "status": "confirmed",
+      "note": "공식 상세페이지와 사람인 상세에서 접수기간, 신입/경력, 진천 근무를 확인. 약사 전용 부문과 비면허 생산·시설·재고 부문이 함께 있는 통합공고.",
+      "reused": false,
+      "firstSeen": "2026-12-10",
+      "isNew": true
+    },
+    {
+      "company": "삼진제약",
+      "title": "2026년 하반기 부문별 채용",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50473854",
+      "jobFunction": "임상연구원·데이터분석·전략기획 등 부문별",
+      "employmentType": "신입·경력·채용연계형 인턴(6개월)·정규직",
+      "location": "서울 마포구, 전국·대구 등 직무별 상이",
+      "requiredQualifications": "대졸 이상(직무별 상이), 신입 지원 가능, 일부 직무 관련 면허 요구 가능",
+      "preferredQualifications": "Microsoft Office 활용, 임상병리사·방사선사·간호사 면허(직무별), 관련 경험",
+      "jobDescription": "임상연구원, 데이터분석, 전략·시장분석, 콘텐츠·브랜드기획 등 여러 부문을 모집한다. 6개월 인턴 후 평가를 거쳐 정규직 전환 가능하며 직무별 자격이 상이하다.",
+      "postedDate": "2026-12-02",
+      "deadline": "2026-12-13 23:00",
+      "processSchedule": {
+        "documentAnnouncement": null,
+        "interviewDate": "1차 면접",
+        "finalAnnouncement": "최종합격"
+      },
+      "source": "secondary",
+      "sourceLabel": "잡코리아",
+      "status": "confirmed",
+      "note": "잡코리아 상세페이지에서 신입·인턴, 대졸 이상, 근무지, 6개월 인턴·정규직 전환 가능, 마감일과 전형을 확인. 영업·마케팅 단독 부문은 대시보드 분류에서 제외될 수 있으나 원자료로 보존.",
+      "reused": false,
+      "firstSeen": "2026-12-10",
+      "isNew": true
+    },
+    {
+      "company": "신풍제약",
+      "title": "2026년 하반기 품질본부 품질보증/품질관리팀 신입 및 경력 채용",
+      "url": "https://recruiter.shinpoong.co.kr/sub1/1_3_v.php?num=863",
+      "jobFunction": "품질보증·품질관리",
+      "employmentType": "신입·경력·정규직(수습 6개월)",
+      "location": "경기",
+      "requiredQualifications": "약학·화학·생명공학 전공 학사 이상, 경력자는 유관 경력 1년 이상 10년 미만",
+      "preferredQualifications": "QA·QC 경력, 영어 능통, 보훈대상자, GMP·분석업무 교육 수료",
+      "jobDescription": "GMP 문서와 SOP 관리, 제조·품질기록 검토, 장비 적격성평가와 VMP 업무, HPLC·GC 등 이화학시험, 국내외 규제기관 실사 대응을 수행한다.",
+      "postedDate": "2026-11-24",
+      "deadline": "2026-12-13 23:59",
+      "processSchedule": {
+        "documentAnnouncement": null,
+        "interviewDate": "AI 역량검사 → 1차면접 → 2차면접",
+        "finalAnnouncement": "최종합격"
+      },
+      "source": "official",
+      "sourceLabel": "신풍제약 공식 채용사이트",
+      "status": "confirmed",
+      "note": "공식 상세페이지에서 접수기간과 접수중 상태를 확인하고, 보조 상세에서 학사 이상·직무·근무지·우대사항·전형을 교차확인.",
+      "reused": false,
+      "firstSeen": "2026-12-10",
+      "isNew": true
+    },
+    {
+      "company": "셀트리온스킨큐어",
+      "title": "[셀트리온그룹사] 해외영업 담당 전환형 인턴",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50434711",
+      "jobFunction": "해외영업·해외영업지원",
+      "employmentType": "전환형 인턴(6개월, 정규직 전환 가능)",
+      "location": "서울 서초구 강남대로 601",
+      "requiredQualifications": "경력무관(신입 포함), 대졸 이상, 영어 능통, PPT·엑셀 등 OA 활용",
+      "preferredQualifications": "스페인어, 뷰티·화장품 브랜드 경험, 해외영업·무역·글로벌 비즈니스 인턴 경험, 이커머스 AMD 경험",
+      "jobDescription": "해외영업 실무 지원, 바이어 커뮤니케이션, 글로벌 시장 동향 조사·분석을 담당한다. 월 270만원이며 6개월 인턴 후 정규직 전환 가능하다.",
+      "postedDate": "2026-11-26",
+      "deadline": "2026-12-26 23:59",
+      "processSchedule": {
+        "documentAnnouncement": null,
+        "interviewDate": "1차 면접",
+        "finalAnnouncement": "최종합격"
+      },
+      "source": "secondary",
+      "sourceLabel": "잡코리아",
+      "status": "confirmed",
+      "note": "잡코리아 상세와 사람인 상세에서 신입 포함·대졸 이상·서울·월급·마감·전형을 확인. 해외영업은 문과 단독 직무 기준에 해당할 수 있어 원자료에 보존하고 excluded를 표시.",
+      "excluded": "non-science",
+      "reused": false,
+      "firstSeen": "2026-12-10",
+      "isNew": true
     }
   ],
   "excludedNote": "excluded=non-science: 문과 직무(총무/인사/영업/마케팅/구매/IR 등)는 사용자 요청(2026-11-09)으로 대시보드에서 숨김. 삭제 아님."
