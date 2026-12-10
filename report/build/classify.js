@@ -18,7 +18,7 @@ function classifyPosting(p, info) {
   var MIXED = /생산|품질|연구|개발|바이오|\bQC\b|\bQA\b/i;
 
   if (p.excluded && !["fixed-term", "low-salary"].includes(p.excluded)) {
-    var map = { "non-science": "영업·마케팅·경영지원 등 제외 직무", "small-company": "중소기업", "low-salary": "초봉 4천만원 미만", "associate-only": "전문학사 이하 모집(학사 이상은 경력만)" };
+    var map = { "non-science": "영업·마케팅·경영지원 등 제외 직무", "small-company": "중소기업", "low-salary": "초봉 4천만원 미만", "associate-only": "전문학사 이하 모집(학사 이상은 경력만)", "no-verified-fit": "세부 직무·지원 자격 미확인" };
     reasons.push(map[p.excluded] || "제외 표시");
   }
   if (NONBIO_EXCL.test(job) && !isCore && !MIXED.test(job)) reasons.push("영업·마케팅·RA·약사·경영지원 직무");
