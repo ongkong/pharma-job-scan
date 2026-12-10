@@ -56,7 +56,13 @@ function classifyPosting(p, info) {
   var newgrad = /신입/.test(et + " " + title) ? "가능" : (/무관/.test(et) ? "가능(경력무관)" : "확인 필요");
 
   var section = reasons.length ? "excluded" : (track === "lowprio" ? "low" : (pool ? "pool" : "main"));
-  var recommend = (section === "main" || section === "pool") && track === "core" && salaryNum !== null && salaryNum >= 4000;
+  var companySize = String(info && info.companySize || "");
+  var isLargeCompany = /대기업/.test(companySize);
+  var isResearchRole = /연구|R&D|research/i.test(job);
+  var salaryVerified = salaryNum !== null && salaryNum >= 4000;
+  // 중견은 연구직 또는 확인된 연봉 4천만원 이상만 추천. 미확인 QC/생산은 추천하지 않는다.
+  var companyFit = isLargeCompany || isResearchRole || salaryVerified;
+  var recommend = (section === "main" || section === "pool") && track === "core" && companyFit;
   return { recommend: recommend, section: section, reasons: reasons, track: track, emp: emp, pool: pool, master: master, newgrad: newgrad, salaryNum: salaryNum };
 }
 if (typeof module !== "undefined") module.exports = { classifyPosting, startingSalaryAmount };
