@@ -814,5 +814,53 @@
     "source": "바이넥스 공식 인재상 https://www.bi-nex.com/recruitmentInfomation/idealTalent; 바이넥스 공식 복리후생 https://www.bi-nex.com/recruitmentInfomation/benefits; 인크루트 연봉 https://www.incruit.com/company/6456697/salary; 사업보고서 기반 평균연봉 https://salary.classup.io/company/053030; 잡플래닛 리뷰 https://www.jobplanet.co.kr/companies/76293/reviews/%EB%B0%94%EC%9D%B4%EB%84%A5%EC%8A%A4; 블라인드 리뷰 https://www.teamblind.com/kr/company/%EB%B0%94%EC%9D%B4%EB%84%A5%EC%8A%A4/reviews",
     "lastUpdated": "2026-12-04",
     "note": "초봉은 인크루트 대졸초임 자료 기준으로 4천만원 미만이며, 프로젝트의 대시보드 분류 규칙 적용 시 low-salary 후보가 될 수 있음."
+  },
+  "JW중외제약": {
+    "company": "JW중외제약",
+    "startingSalary": "확인 불가 (신입 초봉 공개 자료 못 찾음)",
+    "avgSalary": "블라인드 연봉정보 전체 직군 중앙값 5,159만원 (블라인드 연봉정보, 범위 2,606만~9,491만원, 2026-12-14 조회, 전 연차 포함)",
+    "talentPhilosophy": "확인 불가",
+    "benefits": "JW 공고 기준: 퇴직금 누진제(5년 근무 시 1년 가산), 직원 대출, 자녀 학자금, 단체상해보험, 리조트 회원권, 자기개발 교육",
+    "cultureRating": "확인 불가",
+    "cultureNote": "확인 불가",
+    "source": "블라인드 연봉정보, JW홀딩스 공고",
+    "lastUpdated": "2026-12-14",
+    "note": "초봉은 확인 불가. 평균은 전 연차 중앙값이라 신입 초봉이 아님.",
+    "recommendTier": "정보부족",
+    "recommendReason": "초봉·인재상 확인 불가, 추후 company-profiler로 보강 필요",
+    "companySize": "확인 불가",
+    "companySizeNote": "공정위 대기업집단 지정 여부 직접 확인 못함"
+  },
+  "JW생명과학": {
+    "company": "JW생명과학",
+    "startingSalary": "확인 불가 (신입 초봉 공개 자료 못 찾음)",
+    "avgSalary": "블라인드 연봉정보 전체 직군 중앙값 확인 불가 (블라인드 페이지 없음) (JW중외제약 계열, 2026-12-14 조회, 전 연차 포함)",
+    "talentPhilosophy": "확인 불가",
+    "benefits": "JW 공고 기준: 퇴직금 누진제(5년 근무 시 1년 가산), 직원 대출, 자녀 학자금, 단체상해보험, 리조트 회원권, 자기개발 교육",
+    "cultureRating": "확인 불가",
+    "cultureNote": "확인 불가",
+    "source": "블라인드 연봉정보, JW홀딩스 공고",
+    "lastUpdated": "2026-12-14",
+    "note": "초봉은 확인 불가. 평균은 전 연차 중앙값이라 신입 초봉이 아님.",
+    "recommendTier": "정보부족",
+    "recommendReason": "초봉·인재상 확인 불가, 추후 company-profiler로 보강 필요",
+    "companySize": "확인 불가",
+    "companySizeNote": "공정위 대기업집단 지정 여부 직접 확인 못함"
+  },
+  "메디톡스": {
+    "company": "메디톡스",
+    "startingSalary": "확인 불가 (신입 초봉 공개 자료 못 찾음)",
+    "avgSalary": "블라인드 연봉정보 전체 직군 중앙값 5,229만원 (블라인드 연봉정보, 범위 2,553만~1.3억원, 2026-12-14 조회, 전 연차 포함)",
+    "talentPhilosophy": "확인 불가",
+    "benefits": "확인 불가",
+    "cultureRating": "확인 불가",
+    "cultureNote": "확인 불가",
+    "source": "블라인드 연봉정보",
+    "lastUpdated": "2026-12-14",
+    "note": "초봉은 확인 불가. 평균은 전 연차 중앙값이라 신입 초봉이 아님.",
+    "recommendTier": "정보부족",
+    "recommendReason": "초봉·인재상 확인 불가, 추후 company-profiler로 보강 필요",
+    "companySize": "확인 불가",
+    "companySizeNote": "공정위 대기업집단 지정 여부 직접 확인 못함"
   }
 }
