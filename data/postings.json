@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-15",
   "unreachable": [],
   "postings": [
     {
@@ -6530,9 +6530,9 @@
       "sourceLabel": "공식 홈페이지",
       "status": "confirmed",
       "note": "석사 이상 및 2027년 2월 졸업예정자 지원 가능을 상세페이지에서 확인.",
-      "reused": false,
+      "reused": true,
       "firstSeen": "2026-12-10",
-      "isNew": true
+      "isNew": false
     },
     {
       "company": "보령",
@@ -6557,7 +6557,7 @@
       "note": "신입은 계약직, 경력은 정규직으로 상세페이지에 명시됨. 계약직이므로 정규 채용과 구분 필요.",
       "reused": false,
       "firstSeen": "2026-12-10",
-      "isNew": true
+      "isNew": false
     },
     {
       "company": "제일약품",
@@ -6599,7 +6599,7 @@
       "note": "공식 상세페이지와 사람인 상세에서 접수기간, 신입/경력, 진천 근무를 확인. 약사 전용 부문과 비면허 생산·시설·재고 부문이 함께 있는 통합공고.",
       "reused": false,
       "firstSeen": "2026-12-10",
-      "isNew": true
+      "isNew": false
     },
     {
       "company": "삼진제약",
@@ -6649,7 +6649,7 @@
       "note": "공식 상세페이지에서 접수기간과 접수중 상태를 확인하고, 보조 상세에서 학사 이상·직무·근무지·우대사항·전형을 교차확인.",
       "reused": false,
       "firstSeen": "2026-12-10",
-      "isNew": true
+      "isNew": false
     },
     {
       "company": "셀트리온스킨큐어",
@@ -6675,7 +6675,7 @@
       "excluded": "non-science",
       "reused": false,
       "firstSeen": "2026-12-10",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "jw2027-1-qms",
@@ -6696,7 +6696,7 @@
       "processSchedule": null,
       "status": "confirmed",
       "firstSeen": "2026-12-14",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -6718,7 +6718,7 @@
       "processSchedule": null,
       "status": "confirmed",
       "firstSeen": "2026-12-14",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -6740,7 +6740,7 @@
       "processSchedule": null,
       "status": "confirmed",
       "firstSeen": "2026-12-14",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -6762,7 +6762,7 @@
       "processSchedule": null,
       "status": "confirmed",
       "firstSeen": "2026-12-14",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -6784,7 +6784,7 @@
       "processSchedule": null,
       "status": "confirmed",
       "firstSeen": "2026-12-14",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -6806,7 +6806,7 @@
       "processSchedule": null,
       "status": "confirmed",
       "firstSeen": "2026-12-14",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -6828,7 +6828,7 @@
       "processSchedule": null,
       "status": "confirmed",
       "firstSeen": "2026-12-14",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -6850,7 +6850,7 @@
       "processSchedule": null,
       "status": "confirmed",
       "firstSeen": "2026-12-14",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -6872,7 +6872,7 @@
       "processSchedule": null,
       "status": "confirmed",
       "firstSeen": "2026-12-14",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -6894,7 +6894,7 @@
       "processSchedule": null,
       "status": "confirmed",
       "firstSeen": "2026-12-14",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -6916,7 +6916,7 @@
       "processSchedule": null,
       "status": "confirmed",
       "firstSeen": "2026-12-14",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -6938,7 +6938,7 @@
       "processSchedule": null,
       "status": "confirmed",
       "firstSeen": "2026-12-14",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -6960,8 +6960,158 @@
       "processSchedule": null,
       "status": "confirmed",
       "firstSeen": "2026-12-14",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
+    },
+    {
+      "company": "SK바이오사이언스",
+      "title": "[안동] SK바이오사이언스 원액생산실 단기계약직 채용",
+      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55308019&searchword=루완&t_category=search&t_content=connect_recruit",
+      "jobFunction": "원액생산실 생산·제조",
+      "employmentType": "계약직(기간제 3개월, 신입 포함)",
+      "location": "경북 안동시 풍산읍 산업단지길 150 SK바이오사이언스 안동공장",
+      "requiredQualifications": "경력무관(신입 포함), 학력무관",
+      "preferredQualifications": null,
+      "jobDescription": "안동공장 원액생산실 업무를 수행하는 단기 계약직입니다. 상세 업무는 생산·제조 보조 성격으로 공고에 기재되어 있습니다.",
+      "postedDate": "2026-10-16",
+      "deadline": "2026-12-15 23:59",
+      "processSchedule": {
+        "documentAnnouncement": null,
+        "interviewDate": "1차면접",
+        "finalAnnouncement": "최종합격"
+      },
+      "source": "secondary",
+      "sourceLabel": "사람인",
+      "status": "confirmed",
+      "note": "사람인 상세페이지에서 접수기간, 신입 포함, 근무지와 전형절차를 직접 확인함. 시급 10,320원.",
+      "reused": false,
+      "firstSeen": "2026-12-15",
+      "isNew": true
+    },
+    {
+      "company": "SK바이오사이언스",
+      "title": "[안동] SK바이오사이언스 생산기획(이천 창고) 단기계약직 채용",
+      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55556136&searchword=리스나&t_category=search&t_content=connect_recruit",
+      "jobFunction": "생산기획·창고관리",
+      "employmentType": "계약직(기간제 3개월, 신입 포함)",
+      "location": "경기 이천시 부발읍 중부대로2000번길 35",
+      "requiredQualifications": "경력무관(신입 포함), 학력무관, 연장·야간·휴일근무 가능자",
+      "preferredQualifications": null,
+      "jobDescription": "이천지역 창고 업무를 지원합니다. 08:30~17:30 근무이며 연장·야간·휴일근무가 가능해야 합니다.",
+      "postedDate": "2026-11-12",
+      "deadline": "2026-12-31 23:59",
+      "processSchedule": {
+        "documentAnnouncement": null,
+        "interviewDate": "1차면접",
+        "finalAnnouncement": "최종합격"
+      },
+      "source": "secondary",
+      "sourceLabel": "사람인",
+      "status": "confirmed",
+      "note": "사람인 상세페이지에서 접수기간, 신입 포함, 근무지와 전형절차를 직접 확인함. 시급 10,320원.",
+      "reused": false,
+      "firstSeen": "2026-12-15",
+      "isNew": true
+    },
+    {
+      "company": "SK바이오사이언스",
+      "title": "[안동] SK바이오사이언스 완제생산실 업무보조 단기계약직 채용",
+      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55781751&referNonce=&t_category=domestic&t_content=generic",
+      "jobFunction": "완제생산실 생산·제조",
+      "employmentType": "계약직(기간제, 신입 포함)",
+      "location": "경북 안동시 풍산읍 산업단지길 150 SK바이오사이언스 안동공장",
+      "requiredQualifications": "경력무관(신입 포함), 학력무관",
+      "preferredQualifications": null,
+      "jobDescription": "완제생산실 업무보조로 생산·제조 업무를 지원합니다. 근무시간은 08:30~17:30입니다.",
+      "postedDate": "2026-12-08",
+      "deadline": "2027-01-07 23:59",
+      "processSchedule": {
+        "documentAnnouncement": null,
+        "interviewDate": "1차면접",
+        "finalAnnouncement": "최종합격"
+      },
+      "source": "secondary",
+      "sourceLabel": "사람인",
+      "status": "confirmed",
+      "note": "사람인 상세페이지에서 접수기간, 신입 포함, 근무지와 전형절차를 직접 확인함. 시급 10,320원.",
+      "reused": false,
+      "firstSeen": "2026-12-15",
+      "isNew": true
+    },
+    {
+      "company": "SK바이오텍",
+      "title": "[신입] SK바이오텍 설비관리 운전원 신입사원 모집",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262676",
+      "jobFunction": "제조·설비관리",
+      "employmentType": "신입·정규직",
+      "location": "세종",
+      "requiredQualifications": "고졸 이상, 관련 경력 3년 미만, 생산설비·전기·계장 기초 지식",
+      "preferredQualifications": "제약·화학·가스 플랜트 유지보수 경험, 가스기능사·에너지기능사·공조냉동기능사·전기기능사 이상, 대전·세종·충청 지역인재",
+      "jobDescription": "생산·전기·계장·자동화 설비의 유지보수와 예방정비, 계측기 교정, 작업 안전관리 및 Validation 지원을 담당합니다.",
+      "postedDate": "2026-12-08",
+      "deadline": "2026-12-21 23:59",
+      "processSchedule": {
+        "documentAnnouncement": null,
+        "interviewDate": "1차/2차 면접",
+        "finalAnnouncement": null
+      },
+      "source": "official",
+      "sourceLabel": "SK Careers 공식 채용사이트",
+      "status": "confirmed",
+      "note": "공식 상세페이지에서 신입·정규직, 접수기간, 자격요건, 업무와 전형절차를 직접 확인함.",
+      "reused": false,
+      "firstSeen": "2026-12-15",
+      "isNew": true
+    },
+    {
+      "company": "종근당바이오",
+      "title": "공무기술팀 사원 채용",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50520114",
+      "jobFunction": "공무기술팀(설비·프로젝트·Qualification)",
+      "employmentType": "정규직, 신입·경력",
+      "location": "경기 안산시 단원구 안산공장",
+      "requiredQualifications": "전문학사 이상; 기계·에너지·화공 관련 전공; 경력 무관(신입 및 경력)",
+      "preferredQualifications": "공고 상세에 별도 우대사항 없음",
+      "jobDescription": "공장 설비 유지보수와 프로젝트 수행·관리, P&ID·Plot Plan·PFD·Energy Balance·Pipe Sizing 등 상세 설계, Qualification 관련 업무를 수행한다.",
+      "postedDate": "2026-12-08",
+      "deadline": "2026-12-21",
+      "processSchedule": {
+        "documentAnnouncement": null,
+        "interviewDate": "1차 면접, 인적성 검사, 2차 면접",
+        "finalAnnouncement": null
+      },
+      "source": "secondary",
+      "sourceLabel": "잡코리아·고용24(공식 지원 링크 교차확인)",
+      "status": "confirmed",
+      "note": "고용24 상세에서 접수기간·신입 가능·자격요건·근무지·전형절차를 확인하고 잡코리아 공고와 교차확인함.",
+      "reused": false,
+      "firstSeen": "2026-12-15",
+      "isNew": true
+    },
+    {
+      "company": "종근당바이오",
+      "title": "바이오생산파트 사원 채용",
+      "url": "https://m.jobkorea.co.kr/Recruit/GI_Read/50532792?PageGbn=MST&sc=226",
+      "jobFunction": "바이오 원료의약품 생산",
+      "employmentType": "정규직, 신입",
+      "location": "충북 청주시 흥덕구 오송생명4로 22 (오송공장)",
+      "requiredQualifications": "고졸 이상; 경력 무관(신입 지원 가능); 교정시력 1.0 이상 및 색맹·색약 이상 없음",
+      "preferredQualifications": "바이오 관련 완제의약품 생산장비 운전 경험; GMP 제조업체 근무 경험; 국가보훈자·장애인 우대",
+      "jobDescription": "바이오 원료의약품 생산 공정에서 배양·정제·건조 및 IPC 분석, GMP 문서 작성과 생산 설비 운전·관리 업무를 수행한다.",
+      "postedDate": "2026-12-14",
+      "deadline": "2026-12-21",
+      "processSchedule": {
+        "documentAnnouncement": null,
+        "interviewDate": "1차 면접",
+        "finalAnnouncement": null
+      },
+      "source": "secondary",
+      "sourceLabel": "잡코리아·디맨드(공식 공고 원문 교차확인)",
+      "status": "confirmed",
+      "note": "잡코리아 상세에서 신입 정규직, 접수기간, 근무지, 학력 및 직무를 확인하고 디맨드 상세에서 자격·우대·전형을 교차확인함.",
+      "reused": false,
+      "firstSeen": "2026-12-15",
+      "isNew": true
     }
   ],
   "excludedNote": "excluded=non-science: 문과 직무(총무/인사/영업/마케팅/구매/IR 등)는 사용자 요청(2026-11-09)으로 대시보드에서 숨김. 삭제 아님."
