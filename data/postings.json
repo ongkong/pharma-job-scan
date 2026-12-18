@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18",
+  "lastUpdated": "2026-12-19",
   "unreachable": [],
   "postings": [
     {
@@ -3080,8 +3080,8 @@
       "processSchedule": null,
       "source": "secondary",
       "sourceLabel": "사람인(Claude 교차확인)",
-      "status": "confirmed",
-      "note": "2026-11-09 Claude 더블체크로 추가. 사람인 목록 기준(등록일 26/09/29). 마감일 미표기(채용시/상시). 상세 JD·전형일정은 미수집, 지원 전 공고 원문 확인 필요.",
+      "status": "closed_or_missing",
+      "note": "2026-11-09 Claude 더블체크로 추가. 사람인 목록 기준(등록일 26/09/29). 마감일 미표기(채용시/상시). 상세 JD·전형일정은 미수집, 지원 전 공고 원문 확인 필요. [2026-12-19] 사람인 공고 페이지 \"마감되었습니다\" 확인(표시 마감 2026-11-29 00:15)으로 마감 처리.",
       "firstSeen": "2026-11-09",
       "isNew": false,
       "addedBy": "claude"
@@ -3635,8 +3635,8 @@
       "processSchedule": null,
       "source": "secondary",
       "sourceLabel": "사람인(Claude 교차확인)",
-      "status": "confirmed",
-      "note": "2026-11-09 Claude 더블체크로 추가. 사람인 목록 기준(수정일 26/10/30). 마감일 미표기(채용시/상시). 상세 JD·전형일정은 미수집, 지원 전 공고 원문 확인 필요.",
+      "status": "closed_or_missing",
+      "note": "2026-11-09 Claude 더블체크로 추가. 사람인 목록 기준(수정일 26/10/30). 마감일 미표기(채용시/상시). 상세 JD·전형일정은 미수집, 지원 전 공고 원문 확인 필요. [2026-12-19] 사람인 공고 페이지 \"마감되었습니다\" 확인(표시 마감 2026-11-17 23:59)으로 마감 처리. 12월 각 부문 공고(55717407)로 재게시됨.",
       "firstSeen": "2026-11-09",
       "isNew": false,
       "addedBy": "claude"
@@ -3791,8 +3791,8 @@
       "processSchedule": null,
       "source": "secondary",
       "sourceLabel": "사람인(Claude 교차확인)",
-      "status": "confirmed",
-      "note": "2026-11-09 Claude 더블체크로 추가. 사람인 목록 기준(수정일 26/11/06). 마감일 미표기(채용시/상시). 상세 JD·전형일정은 미수집, 지원 전 공고 원문 확인 필요.",
+      "status": "closed_or_missing",
+      "note": "2026-11-09 Claude 더블체크로 추가. 사람인 목록 기준(수정일 26/11/06). 마감일 미표기(채용시/상시). 상세 JD·전형일정은 미수집, 지원 전 공고 원문 확인 필요. [2026-12-19] 사람인 공고 페이지 \"마감되었습니다\" 확인(표시 마감 2026-11-16 23:55)으로 마감 처리.",
       "firstSeen": "2026-11-09",
       "isNew": false,
       "addedBy": "claude"
@@ -4174,8 +4174,8 @@
       "processSchedule": null,
       "source": "secondary",
       "sourceLabel": "사람인(Claude 교차확인)",
-      "status": "confirmed",
-      "note": "2026-11-09 Claude 더블체크로 추가. 사람인 목록 기준(등록일 26/09/30). 마감일 미표기(채용시/상시). 상세 JD·전형일정은 미수집, 지원 전 공고 원문 확인 필요.",
+      "status": "closed_or_missing",
+      "note": "2026-11-09 Claude 더블체크로 추가. 사람인 목록 기준(등록일 26/09/30). 마감일 미표기(채용시/상시). 상세 JD·전형일정은 미수집, 지원 전 공고 원문 확인 필요. [2026-12-19] 사람인 공고 페이지 \"마감되었습니다\" 확인(표시 마감 2026-11-19 10:20)으로 마감 처리.",
       "firstSeen": "2026-11-09",
       "isNew": false,
       "addedBy": "claude"
@@ -4196,8 +4196,8 @@
       "processSchedule": null,
       "source": "secondary",
       "sourceLabel": "사람인(Claude 교차확인)",
-      "status": "confirmed",
-      "note": "2026-11-09 Claude 더블체크로 추가. 사람인 목록 기준(등록일 26/09/16). 마감일 미표기(채용시/상시). 상세 JD·전형일정은 미수집, 지원 전 공고 원문 확인 필요.",
+      "status": "closed_or_missing",
+      "note": "2026-11-09 Claude 더블체크로 추가. 사람인 목록 기준(등록일 26/09/16). 마감일 미표기(채용시/상시). 상세 JD·전형일정은 미수집, 지원 전 공고 원문 확인 필요. [2026-12-19] 사람인 공고 페이지 \"마감되었습니다\" 확인(표시 마감 2026-11-09 13:20)으로 마감 처리.",
       "firstSeen": "2026-11-09",
       "isNew": false,
       "addedBy": "claude"
@@ -4494,8 +4494,8 @@
       "processSchedule": null,
       "source": "secondary",
       "sourceLabel": "사람인(Claude 교차확인)",
-      "status": "confirmed",
-      "note": "2026-11-12 Claude 더블체크로 추가. 사람인 목록 기준(등록일 26/11/10). 마감일 미표기(채용시/상시). 상세 JD·전형일정은 미수집, 지원 전 공고 원문 확인 필요.",
+      "status": "closed_or_missing",
+      "note": "2026-11-12 Claude 더블체크로 추가. 사람인 목록 기준(등록일 26/11/10). 마감일 미표기(채용시/상시). 상세 JD·전형일정은 미수집, 지원 전 공고 원문 확인 필요. [2026-12-19] 사람인 공고 페이지 \"마감되었습니다\" 확인(표시 마감 2026-12-10 09:46)으로 마감 처리.",
       "firstSeen": "2026-11-12",
       "isNew": false,
       "addedBy": "claude",
@@ -4517,8 +4517,8 @@
       "processSchedule": null,
       "source": "secondary",
       "sourceLabel": "사람인(Claude 교차확인)",
-      "status": "confirmed",
-      "note": "2026-11-12 Claude 더블체크로 추가. 사람인 목록 기준(등록일 26/10/29). 마감일 미표기(채용시/상시). 상세 JD·전형일정은 미수집, 지원 전 공고 원문 확인 필요.",
+      "status": "closed_or_missing",
+      "note": "2026-11-12 Claude 더블체크로 추가. 사람인 목록 기준(등록일 26/10/29). 마감일 미표기(채용시/상시). 상세 JD·전형일정은 미수집, 지원 전 공고 원문 확인 필요. [2026-12-19] 사람인 공고 페이지 \"마감되었습니다\" 확인(표시 마감 2026-11-16 09:53)으로 마감 처리.",
       "firstSeen": "2026-11-12",
       "isNew": false,
       "addedBy": "claude",
@@ -4899,8 +4899,8 @@
       "processSchedule": null,
       "source": "secondary",
       "sourceLabel": "사람인(Claude 교차확인)",
-      "status": "confirmed",
-      "note": "2026-11-12 Claude 더블체크로 추가. 사람인 목록 기준(등록일 26/11/09). 마감일 미표기(채용시/상시). 상세 JD·전형일정은 미수집, 지원 전 공고 원문 확인 필요.",
+      "status": "closed_or_missing",
+      "note": "2026-11-12 Claude 더블체크로 추가. 사람인 목록 기준(등록일 26/11/09). 마감일 미표기(채용시/상시). 상세 JD·전형일정은 미수집, 지원 전 공고 원문 확인 필요. [2026-12-19] 사람인 공고 페이지 \"마감되었습니다\" 확인(표시 마감 2026-12-15 13:58)으로 마감 처리.",
       "firstSeen": "2026-11-12",
       "isNew": false,
       "addedBy": "claude"
@@ -5477,8 +5477,8 @@
       "processSchedule": null,
       "source": "secondary",
       "sourceLabel": "사람인(Claude 교차확인)",
-      "status": "confirmed",
-      "note": "2026-11-22 Claude 더블체크로 추가. 사람인 목록 기준. 상세 JD·전형일정 미수집, 지원 전 공고 원문 확인 필요.",
+      "status": "closed_or_missing",
+      "note": "2026-11-22 Claude 더블체크로 추가. 사람인 목록 기준. 상세 JD·전형일정 미수집, 지원 전 공고 원문 확인 필요. [2026-12-19] 사람인 공고 페이지 \"마감되었습니다\" 확인(표시 마감 2026-11-27 11:24). 같은 제목 후속 공고(55814007→55877111)로 재게시되어 마감 처리.",
       "firstSeen": "2026-11-22",
       "isNew": false,
       "addedBy": "claude"
@@ -7032,8 +7032,8 @@
       },
       "source": "secondary",
       "sourceLabel": "사람인",
-      "status": "confirmed",
-      "note": "사람인 상세페이지에서 접수기간, 신입 포함, 근무지와 전형절차를 직접 확인함. 시급 10,320원.",
+      "status": "closed_or_missing",
+      "note": "사람인 상세페이지에서 접수기간, 신입 포함, 근무지와 전형절차를 직접 확인함. 시급 10,320원. [2026-12-19] 사람인 공고 페이지 \"마감되었습니다\" 확인(표시 마감 2026-12-17 11:04, 조기 마감)으로 마감 처리.",
       "reused": false,
       "firstSeen": "2026-12-15",
       "isNew": false
@@ -7133,7 +7133,7 @@
       "note": "2026-12-18 신규 확인. 공식 상세에서 약사 면허 필수·제조관리자 직무·접수기간 확인. 약사 면허 필수 공고로 원자료에 보존하고 대시보드 제외 표시.",
       "excluded": "license-required",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "official-ckdbio-nc-production-20261217",
@@ -7154,7 +7154,7 @@
       "status": "confirmed",
       "note": "2026-12-18 신규 확인. 사람인 상세(rec_idx=55866934)에서 접수기간(2026-12-17~12-28), 경력무관·정규직, 학력·업무 확인.",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "saramin-55840675",
@@ -7176,7 +7176,7 @@
       "note": "2026-12-18 신규 확인. 사람인 상세에서 접수기간(2026-12-15 07:00~12-28 23:59), 경력무관·계약직 6개월, 학력, 월급 267만원 확인. 정규직 전환 미확인.",
       "annualSalaryManwon": 3204,
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "saramin-55807840-op-hoengseong",
@@ -7197,7 +7197,7 @@
       "status": "confirmed",
       "note": "2026-12-18 신규 확인. 사람인 상세(2027년 휴온스엔 신입 및 경력사원 채용, 수정일 26/12/16)의 모집부문별 분리 등록(횡성공장 생산기술팀 OP 5명).",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "saramin-55807840-op-jincheon",
@@ -7218,7 +7218,7 @@
       "status": "confirmed",
       "note": "2026-12-18 신규 확인. 사람인 상세의 모집부문별 분리 등록(진천공장 생산기술팀 OP 3명).",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "saramin-55807840-facility-hoengseong",
@@ -7239,7 +7239,7 @@
       "status": "confirmed",
       "note": "2026-12-18 신규 확인. 사람인 상세의 모집부문별 분리 등록(횡성공장 공무팀 1명).",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "saramin-55807840-rnd",
@@ -7260,7 +7260,7 @@
       "status": "confirmed",
       "note": "2026-12-18 신규 확인. 사람인 상세의 모집부문별 분리 등록(횡성공장 연구개발팀 1명).",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "saramin-55814007",
@@ -7278,10 +7278,10 @@
       "processSchedule": null,
       "source": "secondary",
       "sourceLabel": "사람인",
-      "status": "confirmed",
-      "note": "2026-12-18 확인. 사람인에 2026-12-11 등록된 동일 제목 신규 공고(rec_idx=55814007, 마감 2027-01-10)로 기존 2026-12-20 마감 공고(rec_idx=55626567)와 접수기간·ID가 달라 별도 등록.",
+      "status": "closed_or_missing",
+      "note": "2026-12-18 확인. 사람인에 2026-12-11 등록된 동일 제목 신규 공고(rec_idx=55814007, 마감 2027-01-10)로 기존 2026-12-20 마감 공고(rec_idx=55626567)와 접수기간·ID가 달라 별도 등록. [2026-12-19] 사람인 공고 페이지 \"마감되었습니다\" 확인(표시 마감 2026-12-18 11:46). 같은 제목 후속 공고(rec_idx=55877111, 2026-12-18 11:00~2027-01-17)로 대체되어 마감 처리.",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "boryung-wOcW3ozM",
@@ -7302,7 +7302,7 @@
       "status": "confirmed",
       "note": "2026-12-18 신규 확인. 공식 상세에서 접수기간(2026-12-15~2027-01-03), 학사 이상·신입 가능, 직무 확인.",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "boryung-ttzXjNp9",
@@ -7323,7 +7323,7 @@
       "status": "confirmed",
       "note": "2026-12-18 보완 등록. 공식 채용 목록 데이터상 2026-12-10 생성·생산품질(고형제팀) 정규직·경력무관, 마감 2026-12-20 23:00 확인. 상세 페이지가 지원 화면으로 리다이렉트되어 상세 JD는 미확인.",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "handok-1440",
@@ -7348,7 +7348,7 @@
       "status": "confirmed",
       "note": "2026-12-18 신규 확인. 공식 상세에서 게시일(2026-12-17), 마감(2026-12-27), 신입·경력, 학력·직무 확인. 육아휴직 대체 계약직(최초 12개월, 평가에 따라 계약 만료/연장).",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "hugel-248795",
@@ -7369,7 +7369,7 @@
       "status": "confirmed",
       "note": "2026-12-18 신규 확인. 공식 채용사이트에서 게시일(2026-12-16), 자격요건, 업무 확인. 마감일 미표기(채용시 마감, 조기 종료 가능).",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "hugel-248400",
@@ -7390,7 +7390,7 @@
       "status": "confirmed",
       "note": "2026-12-18 확인. 공식 채용사이트 게시일 2026-12-14, 직전 점검에서 미수집되어 보완 등록. 마감일 미표기(채용시 마감).",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "hugel-248402",
@@ -7411,7 +7411,7 @@
       "status": "confirmed",
       "note": "2026-12-18 확인. 공식 채용사이트 게시일 2026-12-14, 직전 점검에서 미수집되어 보완 등록. 마감일 미표기(채용시 마감).",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "gcbiopharma-3055",
@@ -7436,7 +7436,7 @@
       "status": "confirmed",
       "note": "2026-12-18 신규 확인. GC그룹 공식 채용 목록(2026-12-17 게시)에서 발견하고 공식 상세에서 자격·전형 확인. 같은 날 게시된 GC녹십자 채용전제형 인턴 중 영업·경영기획 등 문과 단독 부문은 제외하고 생산기획 부문만 등재.",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "daewonpharm-137434",
@@ -7458,7 +7458,7 @@
       "note": "2026-12-18 신규 확인. 공식 채용사이트에서 접수기간(2026-12-15 14:00~2027-01-03 23:59), 신입·경력, 모집 태그 확인. 상세 공고 이미지가 file1.jobkorea.co.kr에 있어 접속 불가로 부문별 자격 미확인 → no-verified-fit 보존.",
       "excluded": "no-verified-fit",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "jw-2026-12-plant-analyst",
@@ -7479,7 +7479,7 @@
       "status": "confirmed",
       "note": "2026-12-18 신규 확인. 공식 공고문에서 접수기간(2026-12-17 12:00~2027-01-03 23:59), 학력·계약직·업무 확인(12월 제품플랜트 계약직 수시채용 부문별 분리 등록).",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "jw-2026-12-plant-qms",
@@ -7500,7 +7500,7 @@
       "status": "confirmed",
       "note": "2026-12-18 신규 확인. 공식 공고문 기준 부문별 분리 등록.",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "jw-2026-12-plant-analyst-micro",
@@ -7521,7 +7521,7 @@
       "status": "confirmed",
       "note": "2026-12-18 신규 확인. 공식 공고문 기준 부문별 분리 등록(학력 기준 초대졸 표기, 4년제 지원 가능 여부는 원문 확인 필요).",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "dkpharm-133948",
@@ -7542,7 +7542,210 @@
       "status": "confirmed",
       "note": "2026-12-18 확인. 공식 채용사이트에서 상시 공고(2026-11-10 게시, 마감 2027-12-31)와 모집부문·자격 확인. 직전 점검에서 미수집되어 보완 등록(별도 마감일정·전형일정 없는 상시채용).",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "id": "saramin-55877111",
+      "company": "휴온스메디텍",
+      "title": "[휴온스그룹/부산] 의약품 생산지원직 모집",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55877111",
+      "jobFunction": "생산·공정(생산지원)",
+      "employmentType": "신입·경력(경력 2년 이하) / 정규직",
+      "location": "부산 강서구",
+      "requiredQualifications": "전문학사 이상(학사 이상 포함), 경력 신입~2년 이하, 지게차 자격증 보유자, ERP·Excel 사용 가능자",
+      "preferredQualifications": null,
+      "jobDescription": "휴온스메디텍 부산공장 생산지원팀. 제품 출하 일정 관리, 제품 출하, 자재 구매 및 거래처 단가 관리, 원자재 입출고 및 재고 관리.",
+      "postedDate": "2026-12-18",
+      "deadline": "2027-01-17 23:59",
+      "processSchedule": "서류심사 → 1차(실무진) 면접 → 채용검진 → 입사",
+      "source": "secondary",
+      "sourceLabel": "사람인",
+      "status": "confirmed",
+      "note": "2026-12-19 신규 확인. 사람인 2026-12-18 11:00 등록 공고(rec_idx=55877111, 마감 2027-01-17 23:59). 상세 공고문 이미지에서 자격요건(전문학사 이상, 경력 신입~2년 이하) 확인. 기존 같은 제목 공고(55626567·55814007)는 사람인에서 마감됨.",
+      "firstSeen": "2026-12-19",
+      "isNew": true,
+      "addedBy": "claude"
+    },
+    {
+      "id": "saramin-55879220",
+      "company": "신풍제약",
+      "title": "[신풍제약] API생산팀(원료의약품 합성) 신입사원 채용공고",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55879220",
+      "jobFunction": "생산·공정(원료의약품 합성)",
+      "employmentType": "신입·경력 / 정규직(수습 6개월)",
+      "location": "경기 안산시 단원구",
+      "requiredQualifications": "고교 졸업 이상(전공무관), 유관경력 1년 이상 3년 이하(화학 합성·원료의약품 합성 경력에 한해 인정)",
+      "preferredQualifications": "보훈대상자",
+      "jobDescription": "원료의약품(API) 합성·생산. 일반/항생제/항말라리아 원료 의약품 합성 및 생산, 원료 칭량·반응·결정화·여과·건조·분쇄·포장 업무, 제조지시서 작성, GMP 기준 준수. 안산공장, 주 5일 08:30~17:30. 급여(세전): 고졸·전문대졸 입사 1년차 연간 3,200만원/1년 경과 후 4,100만원 이상, 대졸 입사 1년차 연간 3,600만원/1년 경과 후 4,600만원 이상.",
+      "postedDate": "2026-12-18",
+      "deadline": null,
+      "processSchedule": "서류전형 → AI역량검사 → 1차면접 → 최종합격 (전문학사 이하는 AI평가 제외)",
+      "source": "secondary",
+      "sourceLabel": "사람인",
+      "status": "confirmed",
+      "note": "2026-12-19 신규 확인. 사람인 2026-12-18 14:00 등록, 채용 시 마감 공고(rec_idx=55879220). 상세 공고 이미지에서 모집부문·자격·급여(대졸 1년차 연간 3,600만원) 확인.",
+      "annualSalaryManwon": 3600,
+      "firstSeen": "2026-12-19",
+      "isNew": true,
+      "addedBy": "claude"
+    },
+    {
+      "id": "saramin-55881436",
+      "company": "종근당건강",
+      "title": "종근당건강 당진공장 연질생산 담당 (교대근무)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55881436",
+      "jobFunction": "생산·공정(연질 생산)",
+      "employmentType": "신입(경력 2년 이내) / 정규직",
+      "location": "충남 당진시",
+      "requiredQualifications": "고졸 또는 전문학사, 신입(경력 2년 이내)",
+      "preferredQualifications": "제약·건강기능식품 생산 경력자, MES/POP 등 전산 유경험자, 연질품목 전공정 현장 운영 경험자, 인근 거주자",
+      "jobDescription": "연질 원료칭량(제조지시서에 따른 원료 확인·정확한 칭량), 원료 입고 확인·시벌·사용량 관리, 칭량 설비 점검·유지관리, GMP 준수 및 제조기록서 작성, 작업장 위생관리, 공정지원. 당진공장, 주간/야간 교대근무.",
+      "postedDate": "2026-12-18",
+      "deadline": "2027-01-03 23:59",
+      "processSchedule": "서류전형 → 인적성검사 → 1차면접(실무) → 처우협의 및 채용검진 → 최종합격",
+      "source": "secondary",
+      "sourceLabel": "사람인",
+      "status": "confirmed",
+      "note": "2026-12-19 신규 확인. 사람인 2026-12-18 18:00 등록(rec_idx=55881436, 마감 2027-01-03 23:59). 상세 공고문에서 자격요건(고졸 또는 전문학사, 신입·경력 2년 이내)·업무·교대근무 확인. 제약바이오의 정석 채용달력에도 마감일 2027-01-03으로 갱신됨(기존 11/25 마감 공고 55525644의 재공고).",
+      "firstSeen": "2026-12-19",
+      "isNew": true,
+      "addedBy": "claude"
+    },
+    {
+      "id": "sdbiosensor-136757",
+      "company": "SD바이오센서",
+      "title": "[12월/신입경력/수원] CGMS 센서 개발자 채용",
+      "url": "https://sdbiosensor.recruiter.co.kr/career/jobs/136757",
+      "jobFunction": "연구개발(CGMS 센서 개발)",
+      "employmentType": "신입(석사 이상)·경력(학사 이상, 3년 이상) / 정규직",
+      "location": "경기 수원",
+      "requiredQualifications": "(신입) 석사 이상, (경력) 학사 이상 경력 3년 이상. 화학(공학)·고분자공학·재료공학·생명공학·의공학·신소재공학·생화학 등 관련 전공. 포트폴리오(PPT) 필수.",
+      "preferredQualifications": "바이오센서 센서 제작 경험자, 생체 재료 연구 경험자, 의료기기 개발(센서) 경험자, 인허가 문서 작성 경험자, 생체 신호 데이터 분석 경험자, Origin·MATLAB·Python 등 데이터 분석 프로그램 사용 가능자",
+      "jobDescription": "CGMS 센서 개발: 센서 조성 개발, 생체 적합성 고분자 적용 방법 개발, 센서 개발을 위한 센서 제작 업무 전반, 센서 성능 평가, 인허가 개발 문서 작성 및 관리. 수원 근무, 정규직.",
+      "postedDate": "2026-12-07",
+      "deadline": "2026-12-20 23:59",
+      "processSchedule": "서류전형 → AI 역량검사 및 실무면접 → 최종면접 → 채용검진 → 입사",
+      "source": "official",
+      "sourceLabel": "SD바이오센서 공식 채용사이트",
+      "status": "confirmed",
+      "note": "2026-12-19 보완 확인(12/18 스캔 누락분). SD바이오센서 공식 채용 API 상세에서 접수기간(2026-12-07~12-20 23:59)·자격(신입 석사 이상, 의공학 등)·연봉(연구직 석사 5,000만원 이상)·직무 확인.",
+      "annualSalaryManwon": 5000,
+      "firstSeen": "2026-12-19",
+      "isNew": true,
+      "addedBy": "claude"
+    },
+    {
+      "id": "sdbiosensor-136764",
+      "company": "SD바이오센서",
+      "title": "[12월/신입경력/수원] 분자진단 개발 연구원 채용",
+      "url": "https://sdbiosensor.recruiter.co.kr/career/jobs/136764",
+      "jobFunction": "연구개발(분자진단 제품 개발)",
+      "employmentType": "신입·경력(경력무관) / 정규직",
+      "location": "경기 수원",
+      "requiredQualifications": "석사 이상, 미생물학·생화학·분자생물학·진단의학 등 관련 전공. 경력 무관(신입 지원 가능). 핵산 추출 및 Real-time PCR 기반 분자진단 실험 경험자, Oligo design 및 In-silico 분석 경험자, 연구 데이터 분석·해석 역량 보유자, 포트폴리오(PPT) 필수.",
+      "preferredQualifications": "현장진단(POC) 실험 관련 경험자, PPT 및 연구개발 문서 작성 능력 우수자, 신규 아이디어 제안 및 연구개발 문제 해결 역량 보유자, 원활한 의사소통·협업 능력 보유자, 영어 능통자(비즈니스 커뮤니케이션 가능자)",
+      "jobDescription": "Real-time PCR 및 POC 카트리지 기반 분자진단 제품 연구개발. 핵산 추출, 유전자 증폭 및 검출 기술을 활용한 현장진단 제품 개발, 개발 제품 기술문서(DHF) 작성 및 생산이관, 국내외 인허가를 위한 허가 자료 작성, 신규 분자진단 기술 검토·연구개발 과제 발굴. 수원 근무, 정규직.",
+      "postedDate": "2026-12-07",
+      "deadline": "2026-12-20 23:59",
+      "processSchedule": "서류전형 → AI 역량검사 및 실무면접 → 최종면접 → 채용검진 → 입사",
+      "source": "official",
+      "sourceLabel": "SD바이오센서 공식 채용사이트",
+      "status": "confirmed",
+      "note": "2026-12-19 보완 확인(12/18 스캔 누락분). SD바이오센서 공식 채용 API 상세에서 접수기간(2026-12-07~12-20 23:59)·자격(석사 이상, 신입 가능)·연봉(연구직 석사 5,000만원 이상)·직무 확인.",
+      "annualSalaryManwon": 5000,
+      "firstSeen": "2026-12-19",
+      "isNew": true,
+      "addedBy": "claude"
+    },
+    {
+      "id": "sdbiosensor-137189",
+      "company": "SD바이오센서",
+      "title": "[12월/신입경력/수원] 하드웨어(H/W) & 펌웨어(F/W) 개발팀 인턴사원 채용",
+      "url": "https://sdbiosensor.recruiter.co.kr/career/jobs/137189",
+      "jobFunction": "연구개발(H/W·F/W 개발, 인턴)",
+      "employmentType": "신입·경력(경력무관) / 인턴(6개월, 정규직 전환 기회)",
+      "location": "경기 수원",
+      "requiredQualifications": "학사 이상, 의료공학·전자공학 등 공학계열 전공자, 경력 무관(신입 지원 가능), 운전면허 보유자(운전 가능자), 포트폴리오(PPT) 필수(졸업작품·학부/개인 프로젝트 가능, 본인 수행 영역 명시)",
+      "preferredQualifications": "C/C++ 등 프로그래밍 언어 활용 가능자, 전자회로 설계 또는 MCU 활용 경험자, H/W 및 F/W 관련 학업·개인 프로젝트 경험자, 의료기기 및 임베디드 시스템 개발에 관심 있는 분",
+      "jobDescription": "의료기기 H/W 회로 설계 및 개발 지원, MCU(ST, TI 등) 기반 펌웨어 개발 지원, 센서·모터 등 주변 제어 회로 동작 테스트, 의료기기 성능 시험 및 테스트 결과 정리. 인턴 계약 6개월 후 최종 연봉 평가 우수자에 한해 정규직 전환 기회. 인턴 연봉 3,000만원.",
+      "postedDate": "2026-12-10",
+      "deadline": "2026-12-20 23:59",
+      "processSchedule": "서류전형 → AI 역량검사 및 실무면접 → 최종면접 → 채용검진 → 입사",
+      "source": "official",
+      "sourceLabel": "SD바이오센서 공식 채용사이트",
+      "status": "confirmed",
+      "note": "2026-12-19 보완 확인(12/18 스캔 누락분). SD바이오센서 공식 채용 API 상세에서 접수기간(2026-12-10~12-20 23:59)·자격(학사 이상, 의료공학·전자공학)·인턴 연봉(3,000만원)·전환 조건 확인.",
+      "annualSalaryManwon": 3000,
+      "firstSeen": "2026-12-19",
+      "isNew": true,
+      "addedBy": "claude"
+    },
+    {
+      "id": "sdbiosensor-137023",
+      "company": "SD바이오센서",
+      "title": "[12월/신입경력/수원] 기기개발 문서관리 담당 계약직 채용",
+      "url": "https://sdbiosensor.recruiter.co.kr/career/jobs/137023",
+      "jobFunction": "연구개발 지원(DHF·인허가 문서관리)",
+      "employmentType": "경력무관 / 계약직(육아휴직 대체)",
+      "location": "경기 수원",
+      "requiredQualifications": "전문학사 이상(학사 이상 포함), 경력 무관",
+      "preferredQualifications": "전자공학·컴퓨터공학 등 공학계열 전공자, 기계설계 계열 전공자, 개발문서 지원 업무 경험자",
+      "jobDescription": "DHF 작성 및 관리 업무 보조, FDA/IVDR 문서 대응 보조. 계약직(육아휴직 대체), 연봉 3,000만원. 수원 근무.",
+      "postedDate": "2026-12-07",
+      "deadline": "2026-12-20 23:59",
+      "processSchedule": "서류전형 → AI 역량검사 및 실무면접 → 최종면접 → 채용검진 → 입사",
+      "source": "official",
+      "sourceLabel": "SD바이오센서 공식 채용사이트",
+      "status": "confirmed",
+      "note": "2026-12-19 보완 확인(12/18 스캔 누락분). SD바이오센서 공식 채용 API 상세에서 접수기간(2026-12-07~12-20 23:59)·자격(전문학사 이상, 경력 무관)·계약직 연봉(3,000만원) 확인.",
+      "annualSalaryManwon": 3000,
+      "firstSeen": "2026-12-19",
+      "isNew": true,
+      "addedBy": "claude"
+    },
+    {
+      "id": "saramin-55831580",
+      "company": "코오롱생명과학",
+      "title": "[코오롱생명과학(주)] 충주공장 의약생산(API 생산) 직무 신입/인턴 채용",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55831580",
+      "jobFunction": "생산·공정(API 생산)",
+      "employmentType": "신입·인턴 / 정규직·계약직(인턴 3개월 후 정규직 전환 가능)",
+      "location": "충북 충주",
+      "requiredQualifications": "전문대 졸업자 또는 졸업예정자 (4조 3교대 근무 가능자)",
+      "preferredQualifications": "동종 제조 현장 경험자, 화학·기계 관련 전공자, 화학 관련 자격증 소지자, 지게차 면허 소지자, 4조 3교대 근무 경험자, 인근 거주자",
+      "jobDescription": "원료의약품(API) 생산·포장·분쇄. 충주공장, 4조 3교대. 정규직 신입 및 채용전제형 인턴(인턴 3개월 계약직 후 평가로 정규직 전환 가능). 급여는 회사 내규에 따름.",
+      "postedDate": "2026-12-14",
+      "deadline": "2026-12-21 23:59",
+      "processSchedule": "서류전형 → 인성검사 → 면접전형 → 건강검진 → 제출서류확인 → 최종합격",
+      "source": "secondary",
+      "sourceLabel": "사람인·제약바이오의 정석 채용달력",
+      "status": "confirmed",
+      "note": "2026-12-19 보완 확인(12/18 스캔 누락분). 사람인 rec_idx=55831580 상세 공고문에서 접수기간(2026-12-14~12-21 23:59), 모집부문(API 생산·인턴), 자격(전문대 졸업·졸업예정자, 4조 3교대) 확인.",
+      "firstSeen": "2026-12-19",
+      "isNew": true,
+      "addedBy": "claude"
+    },
+    {
+      "id": "btgen-249019",
+      "company": "비티젠",
+      "title": "[비티젠] 2026년 12월 계약직 수시채용 (육아휴직 대체) — 품질·QA(품질 PM)",
+      "url": "https://applydongasocio.career.greetinghr.com/ko/o/249019",
+      "jobFunction": "품질보증(QA/품질 PM)",
+      "employmentType": "경력무관 / 계약직(육아휴직 대체)",
+      "location": "인천 연수구(송도 본사)",
+      "requiredQualifications": "학사 이상, 바이오 계열·화학/생명과학 계열 전공",
+      "preferredQualifications": "동종업계 직무 경험자, FDA/EU 실사 경험자, 인근 지역 거주자",
+      "jobDescription": "고객사 품질 Communication 및 품질협약서 관리, 상업 제품 생산의 Readiness check 수행·프로젝트 일정 관리, GMP 문서관리 및 Oversight 수행, 품질보증 업무 지원. 계약기간: 입사일~2027년 10월 중순(예정).",
+      "postedDate": "2026-12-18",
+      "deadline": null,
+      "processSchedule": "서류전형 → 실무면접 → 채용건강검진 → 입사",
+      "source": "official",
+      "sourceLabel": "비티젠·동아쏘시오그룹 GreetingHR 공식 채용사이트(사람인 교차확인)",
+      "status": "confirmed",
+      "note": "2026-12-19 신규 확인. 동아쏘시오그룹 공식 GreetingHR에서 2026-12-18 게시 확인(마감: 채용 시 마감). 사람인 상세 공고문에서 부문별 자격 확인 → 품질·QA(품질 PM) 부문(학사 이상, 바이오 계열 등)만 등재. 같은 공고의 생산·공정개선(OE) 부문은 전문학사 이상·상경/산업공학 계열이라 미등재.",
+      "firstSeen": "2026-12-19",
+      "isNew": true,
+      "addedBy": "claude"
     }
   ],
   "excludedNote": "excluded=non-science: 문과 직무(총무/인사/영업/마케팅/구매/IR 등)는 사용자 요청(2026-11-09)으로 대시보드에서 숨김. 삭제 아님."

@@ -862,5 +862,21 @@
     "recommendReason": "초봉·인재상 확인 불가, 추후 company-profiler로 보강 필요",
     "companySize": "확인 불가",
     "companySizeNote": "공정위 대기업집단 지정 여부 직접 확인 못함"
+  },
+  "비티젠": {
+    "company": "비티젠",
+    "startingSalary": "확인 불가 (신입 초봉 공개 자료 못 찾음)",
+    "avgSalary": "확인 불가",
+    "talentPhilosophy": "확인 불가",
+    "benefits": "확인 불가",
+    "cultureRating": "확인 불가",
+    "cultureNote": "확인 불가",
+    "source": "사람인 기업정보(2026-12-19 조회)",
+    "lastUpdated": "2026-12-19",
+    "note": "동아쏘시오그룹 계열 바이오의약품 기업. 사람인 기업정보 기준 중견기업·1000대기업, 사원수 522명(2026년), 매출 1,037억 원(2025년), 설립 2015-04-13, 업종 완제 의약품 제조업.",
+    "recommendTier": "정보부족",
+    "recommendReason": "초봉·인재상 확인 불가, 추후 보강 필요",
+    "companySize": "중견기업",
+    "companySizeNote": "사람인 기업형태: 중견기업, 1000대기업"
   }
 }
