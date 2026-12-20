@@ -990,5 +990,21 @@
     "recommendReason": "재무 안정성·복지 평점은 양호하나 기업규모·초봉 출처가 상충(중견/중소, 초봉 3,164만~5,000만원)하고 잡플래닛 2.7로 낮아 보수적으로 B",
     "companySize": "중견기업",
     "companySizeNote": "사람인·캐치·잡플래닛 기업형태 중견기업, 코스닥 상장(131030); 잡코리아·rank365는 중소기업으로 표기(출처 혼재)."
+  },
+  "대화제약": {
+    "company": "대화제약",
+    "startingSalary": "확인 못 함",
+    "avgSalary": "확인 못 함",
+    "talentPhilosophy": "인재상 'LEADER': Listen(소통), Ethics(윤리성), Ardor(열정), Decision(결정), Execute(실행력), Role&Responsibility(역할과책임) (채용공고 원문)",
+    "benefits": "확인 못 함",
+    "cultureRating": "확인 못 함",
+    "cultureNote": "확인 못 함",
+    "source": "사람인 기업정보(사원수 약 380명, 코스닥 상장 중견기업), 대화제약 채용공고(2026-12-16)",
+    "lastUpdated": "2026-12-21",
+    "note": "사원수 약 380명 규모 코스닥 상장 중견 제약기업. 초봉·복지·평판 자료는 이번 스캔에서 확인하지 못함",
+    "recommendTier": "B",
+    "recommendReason": "중견 제약사이나 초봉·평판·복지 정보가 확인되지 않아 보수적으로 B",
+    "companySize": "중견기업",
+    "companySizeNote": "사람인 채용공고 기업정보 및 공고 원문('사원수 약 380명의 코스닥 상장 중견기업') 기준"
   }
 }
