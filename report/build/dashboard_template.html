@@ -440,7 +440,7 @@ function PostingRow(props) {
           props.cls.emp === "experience_intern" ? h("span", { className: "tag" }, "체험형 인턴") : null,
           props.cls.emp === "fixed_term" ? h("span", { className: "tag" }, "계약직") : null,
           props.cls.emp === "intern_unknown" ? h("span", { className: "tag hl" }, "인턴(전환 여부 확인 필요)") : null,
-          h("span", { className: "tag" + (props.cls.salaryNum === null ? " hl" : ""), title: "신입 기본급(계약 연봉, 성과급 별도) 기준" }, props.cls.salaryNum === null ? "기본급 미확인" : (props.cls.salaryRange ? "기본급 " + props.cls.salaryRange[0].toLocaleString() + "~" + props.cls.salaryRange[1].toLocaleString() + "만원" : "기본급 약 " + props.cls.salaryNum.toLocaleString() + "만원") + (props.cls.salaryStatus === "확인" ? "(확인)" : "(추정)")),
+          h("span", { className: "tag" + (props.cls.salaryNum === null ? " hl" : ""), title: "신입 기본급(계약 연봉, 성과급 별도) 기준" }, props.cls.salaryNum === null ? "기본급 미확인" : (props.cls.salaryRange ? "기본급 " + props.cls.salaryRange[0].toLocaleString() + "~" + props.cls.salaryRange[1].toLocaleString() + "만원" : "기본급 약 " + props.cls.salaryNum.toLocaleString() + "만원") + (props.cls.salaryStatus === "확인" ? "(확인)" : "")),
           props.app
             ? h("span", { className: "tag st-" + props.app.status.replace(/\s+/g, "-") }, "내 지원: " + props.app.status)
             : null
@@ -501,7 +501,7 @@ function CompanyGroup(props) {
         onClick: e => { e.stopPropagation(); props.onSelectCompany(props.company); }
       }, tier + "등급") : null,
       info && info.companySize ? h("span", { className: "badge badge-secondary", title: info.companySizeNote || "" }, info.companySize) : null,
-      info && info.masterSalary && info.masterSalary.baseRangeManwon ? h("span", { className: "badge badge-secondary", title: "신입 기본급(성과급 별도, " + info.masterSalary.status + ") — 클릭해 상세 보기", onClick: e => { e.stopPropagation(); props.onSelectCompany(props.company); } }, "기본급 " + info.masterSalary.baseRangeManwon[0].toLocaleString() + "~" + info.masterSalary.baseRangeManwon[1].toLocaleString() + "만 [" + info.masterSalary.status + "]") : null,
+      info && info.masterSalary && info.masterSalary.baseRangeManwon ? h("span", { className: "badge badge-secondary", title: "신입 기본급(성과급 별도" + (info.masterSalary.status === "확인" ? ", 확인" : "") + ") — 클릭해 상세 보기", onClick: e => { e.stopPropagation(); props.onSelectCompany(props.company); } }, "기본급 " + info.masterSalary.baseRangeManwon[0].toLocaleString() + "~" + info.masterSalary.baseRangeManwon[1].toLocaleString() + "만" + (info.masterSalary.status === "확인" ? " [확인]" : "")) : null,
       hasNew ? h(Badge, { kind: "new", icon: "●", title: "신규 공고 있음" }, "신규") : null,
       hasRecent ? h(Badge, { kind: "recent", icon: "●", title: "최근(1~3일 이내) 등록된 공고 있음" }, "최근") : null,
       h("span", { className: "group-count" }, postings.length + "건"),
