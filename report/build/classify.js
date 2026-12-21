@@ -1,5 +1,6 @@
 // 공고 분류 규칙 (2026-11-09 사용자 기준). 대시보드에 인라인되고 Node에서도 테스트 가능.
 function startingSalaryAmount(info) {
+  if (info && Number.isFinite(info.estimatedStartingSalary)) return info.estimatedStartingSalary;
   const salary = String(info && info.startingSalary || "").split(/[（(]/)[0];
   if (/미확인|확인\s*(불가|안)|정보\s*없/.test(salary)) return null;
   const match = salary.match(/([\d,]{4,6})\s*만/);
@@ -25,7 +26,7 @@ function classifyPosting(p, info) {
 
   if (/파트타임|파트타이머|아르바이트|단순생산|생산보조|보조직|포장지원|이물검사/.test(job + " " + et)) reasons.push("보조직·파트타임");
   var isMultiTrack = (/부문별|각\s*부문|통합공고|인턴\s*사원|인재\s*DB|인재\s*Pool|상시\s*인재/i.test(title) || /부문별\s*상이/.test(req)) && !/생산직|공무|기술지원부/.test(title);
-  var FIELD_OP = /생산직|생산기능|생산지원|생산기술팀\(OP\)|생산기술\(.*포장|\(OP\)|설비관리\s*운전|설비운전|공무팀|공무기술|기술지원부|보관관리|입출고|포장\s*공정|포장\)|기술사원|이천\s*창고|물류·출고|생산·공정\(건강기능식품\s*OP\)|생산\(주사제|생산\(의약품\s*제조|생산\(일회용|연질생산|API\s*생산|API생산팀|완제공정|완제\s*생산/;
+  var FIELD_OP = /생산직|생산기능|생산지원|생산기술팀\(OP\)|생산기술\(.*포장|\(OP\)|설비관리\s*운전|설비운전|설비관리|설비지원|공무팀|공무기술|공무|TE팀|기술지원부|보관관리|입출고|포장작업|포장\s*Supporter|포장\s*지원|완제품\s*포장|포장\s*공정|포장\)|포장\s*\(신입|포장\s*\/\s*DP|생산\s*\(신입|기술사원|이천\s*창고|물류|생산·공정\(건강기능식품\s*OP\)|생산\(주사제|생산\(의약품\s*제조|생산\(일회용|연질생산|API\s*생산|API생산팀|완제공정|완제\s*생산/;
   if (!isMultiTrack && FIELD_OP.test(job + " " + title)) reasons.push("현장 생산·설비·공무·물류직");
   if (!isMultiTrack && /4조\s*3교대|3교대|2교대|교대근무|지게차/.test(req + " " + et + " " + desc)) reasons.push("교대·현장 오퍼레이터");
   var convertible = /전환|채용\s*연계/.test(et + " " + title + " " + desc + " " + noteTxt) && !/전환\s*(불가|없)/.test(et + " " + noteTxt);
@@ -68,6 +69,7 @@ function classifyPosting(p, info) {
   // 중견은 연구직 또는 확인된 연봉 4천만원 이상만 추천. 미확인 QC/생산은 추천하지 않는다.
   var companyFit = isLargeCompany || isResearchRole || salaryVerified;
   var recommend = (section === "main" || section === "pool") && track === "core" && companyFit;
-  return { recommend: recommend, section: section, reasons: reasons, track: track, emp: emp, pool: pool, master: master, newgrad: newgrad, salaryNum: salaryNum };
+  var salaryStatus = info && info.masterSalary ? info.masterSalary.status : null;
+  return { recommend: recommend, section: section, reasons: reasons, track: track, emp: emp, pool: pool, master: master, newgrad: newgrad, salaryNum: salaryNum, salaryStatus: salaryStatus };
 }
 if (typeof module !== "undefined") module.exports = { classifyPosting, startingSalaryAmount };

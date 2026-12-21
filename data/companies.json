@@ -1,7 +1,7 @@
 {
   "셀트리온": {
     "company": "셀트리온",
-    "startingSalary": "약 4,000만~4,800만원대 (직군별 상이, 잡플래닛 연봉정보 기준)",
+    "startingSalary": "약 7,000만~8,300만원 (석사 신입·기본급+성과급 추정, 2024~2026)",
     "avgSalary": "약 4,881만원 (잡플래닛 949건) ~ 8,900만원~1억 300만원(캐치, 성과급 포함 추정)",
     "talentPhilosophy": "세계 시장을 무대로 경쟁하고 셀트리온의 비전을 실현할 열정 있는 인재. 핵심가치: 창의성(창의적 사고·발상 전환), 원칙준수(생명 중시·책임의식), 도전정신(불굴의 도전, 변화·실패에 대한 두려움 없음), 세계제일주의(글로벌 비전 실현) — 공식 채용 홈페이지(celltrion.com/careers/talent) 인재상",
     "benefits": "아침·점심·저녁·야식 무료 식사, 통근버스(부평/주안), 임직원 상해보험, 석·박사 학자금 지원, 영어·직무교육비, 우리사주/스톡옵션, 사내 어린이집, 체육시설(골프연습장/농구/테니스/탁구), 휘트니스 무료, 콘도/호텔 할인",
@@ -13,11 +13,82 @@
     "recommendTier": "S",
     "recommendReason": "업계 최고 수준 연봉 + 대기업 안정성 + 잡플래닛 평점 3.5(982건, 표본 신뢰도 높음)로 양호. 다만 워라밸은 낮다는 평이 꾸준함",
     "companySize": "대기업",
-    "companySizeNote": "셀트리온그룹(재계 19위~28위권, 자산 약 26~29조원), 2025~2026년 공정거래위원회 공시대상기업집단 지정 (출처: 링커리어 2026년 대기업순위 자료, 나무위키 재계서열)"
+    "companySizeNote": "셀트리온그룹(재계 19위~28위권, 자산 약 26~29조원), 2025~2026년 공정거래위원회 공시대상기업집단 지정 (출처: 링커리어 2026년 대기업순위 자료, 나무위키 재계서열)",
+    "estimatedStartingSalary": 7000,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        7000,
+        8300
+      ],
+      "baseRangeManwon": [
+        5000,
+        5300
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            7200,
+            8500
+          ],
+          "note": "생산수당·야근 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            7000,
+            8300
+          ],
+          "note": "기본급+PS·PI"
+        },
+        "rnd": {
+          "rangeManwon": [
+            7000,
+            8300
+          ],
+          "note": "석사 2년 경력 인정"
+        }
+      },
+      "sources": [
+        {
+          "name": "인크루트(대졸초임 6,430 / 신규입사자 평균 8,209)",
+          "year": "2026",
+          "figure": "6,430만원",
+          "url": "https://www.incruit.com/company/950649/salary"
+        },
+        {
+          "name": "메디코파마(대졸 초봉 4,800 + 수당·PI 400·PS 48% 합산 시 평균 8,352)",
+          "year": "2024",
+          "figure": "8,352만원",
+          "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=62846"
+        },
+        {
+          "name": "블라인드 재직자(석사 2년 인정, 5,000 초중반 스타트, 성과급 40%+, 8,000 이상)",
+          "year": "2025",
+          "figure": "8,000만원 이상",
+          "url": "https://www.teamblind.com/kr/post/셀트리온-데이터-분석쪽-초봉과-성과금-사내-분위기가-궁금합니다-ncr0uGTQ"
+        },
+        {
+          "name": "머니샐러리(신입 기본급 5,000 + 평균 인센티브 1,000)",
+          "year": "2026",
+          "figure": "6,000만원",
+          "url": "https://www.moneysalary.com/salary-db/celltrion"
+        },
+        {
+          "name": "2026 제약·바이오 신입 초봉 Top30 블로그(추정 5,200~5,400)",
+          "year": "2026",
+          "figure": "5,200~5,400만원",
+          "url": "https://m.blog.naver.com/branderq/224428136905"
+        }
+      ],
+      "year": "2024~2026",
+      "note": "석사 신입은 2년 경력을 인정받아 기본급 5,000~5,300만원 수준(현직자 언급). PS 40~48%·PI를 합산하면 7,000~8,300만원대. 공식 초봉 미공개로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "셀트리온제약": {
     "company": "셀트리온제약",
-    "startingSalary": "확인 불가 (잡코리아 신입 4,500만원, 기존 추정 약 3,500만원. 해당 직무 실제 초봉 미공개)",
+    "startingSalary": "약 5,000만~6,600만원 (석사 신입·기본급+성과급 추정, 2024~2026)",
     "avgSalary": "약 4,275만원 (잡플래닛 518건) ~ 6,431만~6,816만원(잡코리아/사람인) ~ 7,700만원(캐치, 사업보고서 기준)",
     "talentPhilosophy": "셀트리온그룹 공통 인재상 준용(창의성·원칙준수·도전정신·세계제일주의). 셀트리온제약 자체 별도 인재상 명문화는 확인 안 됨",
     "benefits": "그룹 계열 복지 준용(경조 지원, 학자금, 통근버스 등). 잡플래닛 등록 복지정보 19건으로 세부 항목 표본 적음",
@@ -29,11 +100,76 @@
     "recommendTier": "B",
     "recommendReason": "셀트리온 그룹 계열이라 안정성은 있으나 본사 대비 연봉·평판(잡플래닛 2.7) 낮은 편",
     "companySize": "대기업",
-    "companySizeNote": "셀트리온이 지분 54.84% 보유한 셀트리온그룹 계열사로 그룹과 함께 대기업집단에 소속 (출처: 위키백과 셀트리온 문서)"
+    "companySizeNote": "셀트리온이 지분 54.84% 보유한 셀트리온그룹 계열사로 그룹과 함께 대기업집단에 소속 (출처: 위키백과 셀트리온 문서)",
+    "estimatedStartingSalary": 5000,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5000,
+        6600
+      ],
+      "baseRangeManwon": [
+        4300,
+        4500
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4800,
+            6000
+          ],
+          "note": "교대수당 포함, 기본급은 하단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5000,
+            6300
+          ],
+          "note": "기본급+FI·PS"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5100,
+            6600
+          ],
+          "note": "석사 연구직 우대"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 4,500)",
+          "year": "2024",
+          "figure": "4,500만원",
+          "url": "https://www.jobkorea.co.kr/company/16154202/salary"
+        },
+        {
+          "name": "킥오프 블로그(대졸 초임 계약연봉 약 4,100 + FI 400 + 복지 200 + PS → 평균 6,500~7,000)",
+          "year": "2026",
+          "figure": "6,500~7,000만원",
+          "url": "https://www.kick-off.co.kr/7774"
+        },
+        {
+          "name": "kkra-info 48개사 QC 연봉 비교(플랫폼 신입 초봉 4,500)",
+          "year": "2026",
+          "figure": "4,500만원",
+          "url": "https://kkra-info.tistory.com/31"
+        },
+        {
+          "name": "머니샐러리(신입 영끌 4,450)",
+          "year": "2026",
+          "figure": "4,450만원",
+          "url": "https://www.moneysalary.com/industry/pharmaceutical-biotech"
+        }
+      ],
+      "year": "2024~2026",
+      "note": "공식 초봉 미공개. 대졸 계약연봉 4,100~4,500만원, 석사 우대 가산을 더해 기본급 4,300~4,500만원으로 추정. FI보너스 400만원·PS·복지포인트를 합산한 범위(성과급 변동)."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "롯데바이오로직스": {
     "company": "롯데바이오로직스",
-    "startingSalary": "약 5,000만원 이상 (신입, 리뷰/커뮤니티 추정)",
+    "startingSalary": "약 5,800만~6,800만원 (석사 신입·기본급+성과급 추정, 2024~2026)",
     "avgSalary": "약 7,212만원(잡플래닛 9건, 표본 매우 적음) ~ 8,790만원(사람인) ~ 9,000만원(추정)",
     "talentPhilosophy": "오늘보다 내일을 더 기대하는 인재, 본인의 결정을 스스로 책임지는 인재, 소통하며 시너지를 발휘하는 인재 (공식 채용 기준)",
     "benefits": "전 임직원 대상 스톡옵션 제도, 통근버스·기숙사 등(송도). 롯데그룹 복지 준용하나 스타트업 특성상 제도가 아직 미비하다는 리뷰 존재",
@@ -45,11 +181,76 @@
     "recommendTier": "A",
     "recommendReason": "롯데그룹 계열의 안정적 자본력과 고연봉·스톡옵션은 매력적이나, 2025년 대규모 영업손실·상업계약 미확보·잡플래닛 2.9(표본 적음) 등 초기 리스크 신호가 뚜렷해 S가 아닌 A로 유지. 그룹 지원 지속 여부가 관건",
     "companySize": "대기업",
-    "companySizeNote": "롯데그룹 계열(2026년 공시대상기업집단 6~7위, 자산 약 142~151조원) (출처: 링커리어 2026 대기업순위)"
+    "companySizeNote": "롯데그룹 계열(2026년 공시대상기업집단 6~7위, 자산 약 142~151조원) (출처: 링커리어 2026 대기업순위)",
+    "estimatedStartingSalary": 5800,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5800,
+        6800
+      ],
+      "baseRangeManwon": [
+        5200,
+        5600
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5800,
+            7000
+          ],
+          "note": "교대·특근 수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5800,
+            6800
+          ],
+          "note": "Growth Level 1 + 성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5900,
+            6900
+          ],
+          "note": "석사 R&D"
+        }
+      },
+      "sources": [
+        {
+          "name": "인크루트(대졸초임 5,370 / 신규입사자 평균 6,782)",
+          "year": "2026",
+          "figure": "5,370만원",
+          "url": "https://www.incruit.com/company/1686666293/salary"
+        },
+        {
+          "name": "jobjobfire 블로그(대졸 신입 5,200~5,400, 생산·교대 4,500~6,500)",
+          "year": "2026",
+          "figure": "5,200~5,400만원",
+          "url": "https://jobjobfire.com/247"
+        },
+        {
+          "name": "메디코파마(롯데바이오로직스 초봉 5,200만원, 업계 최고)",
+          "year": "2024",
+          "figure": "5,200만원",
+          "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=62846"
+        },
+        {
+          "name": "링커리어 롯데그룹 계열 연봉표(신입 5,202)",
+          "year": "2026",
+          "figure": "5,202만원",
+          "url": "https://community.linkareer.com/employment_data/6432563"
+        }
+      ],
+      "year": "2024~2026",
+      "note": "공식 초봉 미공개. 대졸 신입 초봉 5,200~5,400만원(업계 최상위권)에 롯데그룹 성과급을 합산한 추정 범위. 석사는 Growth Level 1~2로 배정될 수 있음."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "삼성바이오로직스": {
     "company": "삼성바이오로직스",
-    "startingSalary": "약 5,000만~5,350만원 (신입 초봉 추정 5,352만원). 생산직(바이오공정지원직)은 교대근무 포함 원천징수 기준 약 7,000만원대 사례도 보고됨",
+    "startingSalary": "약 7,300만~8,700만원 (석사 신입·기본급+성과급 추정, 2024~2026)",
     "avgSalary": "출처 편차 큼: 잡플래닛 4,715만~5,352만원 / 잡코리아 7,423만원 / 사람인·캐치 약 1억 300만~1억 700만원(성과급 포함 추정)",
     "talentPhilosophy": "비전과 목표를 공유하며 강한 열정·책임감으로 최고의 전문성과 실행력을 갖추고 협업으로 집단지성을 추구하는 T자형 글로벌 인재. 핵심가치: 품질·준법·안전·원가경쟁력·신속성 (공식 samsungbiologics.com/careers/value)",
     "benefits": "복지 우수 평가(리뷰 76% 추천). 기본급 200% + 연봉 약 50% 수준의 성과급(합산 연봉의 약 60% 성과급이라는 추정 보도 존재), 대기업 표준 복지(학자금, 건강검진, 사내 편의시설 등)",
@@ -61,11 +262,87 @@
     "recommendTier": "S",
     "recommendReason": "업계 최상위 안정성 + 복지 + 성과급 비중 큰 고연봉, 잡플래닛 평점도 3.7(표본 1,176건)로 신뢰도 있게 양호",
     "companySize": "대기업",
-    "companySizeNote": "삼성그룹 계열(2026년 공시대상기업집단 1위, 공정자산 695.8조원) (출처: 링커리어 2026 대기업순위, 공정위 2026.5.1 발표)"
+    "companySizeNote": "삼성그룹 계열(2026년 공시대상기업집단 1위, 공정자산 695.8조원) (출처: 링커리어 2026 대기업순위, 공정위 2026.5.1 발표)",
+    "estimatedStartingSalary": 7300,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        7300,
+        8700
+      ],
+      "baseRangeManwon": [
+        5600,
+        5800
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            7500,
+            8900
+          ],
+          "note": "교대·생산수당 반영 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            7300,
+            8700
+          ],
+          "note": "기본급+PS/PI 평균"
+        },
+        "rnd": {
+          "rangeManwon": [
+            7300,
+            8700
+          ],
+          "note": "석사 호봉 인정 폭은 부서별 상이"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 기업정보(대졸초임·신입사원 초봉)",
+          "year": "2026",
+          "figure": "5,400만원",
+          "url": "https://www.jobkorea.co.kr/company/1675063/info"
+        },
+        {
+          "name": "인크루트(대졸초임)",
+          "year": "2026",
+          "figure": "5,460만원"
+        },
+        {
+          "name": "돈스탑 블로그(25년 계약연봉 사원 5,300 + 성과급 TAI 200%·OPI 50% 3,357 = 8,757)",
+          "year": "2025",
+          "figure": "5,300만원/성과급 3,357만원",
+          "url": "https://m.blog.naver.com/cokosonge2/224130504142"
+        },
+        {
+          "name": "메디코파마(대졸 초봉 4,880 + PI 400 + PS 50% + 복지 100 → 7,720)",
+          "year": "2024",
+          "figure": "7,720만원",
+          "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=62846"
+        },
+        {
+          "name": "코멘토 현직 답변(석사 기본급은 대졸보다 200~300만원 높음)",
+          "year": "2021",
+          "figure": "석사 +200~300만원",
+          "url": "https://comento.kr/job-questions/삼성바이오로직스/연구·실험·기술/삼성바이오로직스_신입_초봉_및_ps나_pi_관련_아시는_분_계실까요-306239"
+        },
+        {
+          "name": "머니샐러리(신입 기본급 5,500 + 평균 인센티브 1,500)",
+          "year": "2026",
+          "figure": "7,000만원",
+          "url": "https://www.moneysalary.com/salary-db/samsung-biologics"
+        }
+      ],
+      "year": "2024~2026",
+      "note": "석사 신입 공식 초봉 비공개. 대졸 계약연봉 5,300~5,400만원에 삼성 계열 석사 호봉 가산(약 +200~300만원)을 더해 기본급 5,600~5,800만원으로 추정. 여기에 TAI(목표달성장려금)·OPI(초과이익배분)를 합산한 범위. 성과급은 실적에 따라 0~50% 이상 변동."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "삼성바이오에피스": {
     "company": "삼성바이오에피스",
-    "startingSalary": "약 4,780만~5,070만원 (신입 초봉 추정)",
+    "startingSalary": "약 7,500만~8,500만원 (석사 신입·기본급+성과급 추정, 2024~2026)",
     "avgSalary": "약 5,776만원(잡플래닛 140~141건) ~ 6,288만원(캐치) ~ 7,032만원(잡코리아) ~ 1억원 안팎(사람인, 편차 매우 큼)",
     "talentPhilosophy": "삼성 계열 인재상 준용(전문성·열정·협업 기반의 글로벌 인재). 에피스 별도 명문화된 인재상은 확인 안 됨",
     "benefits": "사내 어린이집, 육아기 근로시간 단축, 모성보호·육아휴직, 자녀 학자금, 경조 지원, 장기근속 포상, 선택적 복리후생 포인트(자기개발/취미/여행), 주4.5일 근무 언급(리뷰 기준)",
@@ -77,11 +354,82 @@
     "recommendTier": "A",
     "recommendReason": "삼성 계열 안정성 + 연봉·복지 양호, 잡플래닛 평점 3.2로 무난하나 업무강도·이직률 관련 부정 후기가 있어 S보다 한 단계 낮게 유지",
     "companySize": "대기업",
-    "companySizeNote": "삼성그룹 계열, 2025년 10월 삼성바이오로직스 인적분할로 신설된 삼성에피스홀딩스의 완전자회사로 편입 예정 (출처: 이데일리제약, 삼성바이오로직스 공식 보도자료)"
+    "companySizeNote": "삼성그룹 계열, 2025년 10월 삼성바이오로직스 인적분할로 신설된 삼성에피스홀딩스의 완전자회사로 편입 예정 (출처: 이데일리제약, 삼성바이오로직스 공식 보도자료)",
+    "estimatedStartingSalary": 7500,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        7500,
+        8500
+      ],
+      "baseRangeManwon": [
+        5200,
+        5500
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            7600,
+            8600
+          ],
+          "note": "교대·생산수당 반영 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            7500,
+            8500
+          ],
+          "note": "기본급+PS·PI"
+        },
+        "rnd": {
+          "rangeManwon": [
+            7500,
+            8500
+          ],
+          "note": "석사는 연차 2년 인정"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 4,000, 2022년 기준)",
+          "year": "2022",
+          "figure": "4,000만원",
+          "url": "https://www.jobkorea.co.kr/company/1834305/salary"
+        },
+        {
+          "name": "인크루트(대졸초임 7,070 / 신규입사자 평균 8,739)",
+          "year": "2026",
+          "figure": "7,070만원",
+          "url": "https://www.incruit.com/company/1674511990/salary"
+        },
+        {
+          "name": "돈스탑 블로그(26년 계약연봉 사원 4,950 + 복지 100 + 성과급 PS 50%·PI 100%×2 2,940 = 7,990)",
+          "year": "2026",
+          "figure": "7,990만원",
+          "url": "https://m.blog.naver.com/cokosonge2/224333355125"
+        },
+        {
+          "name": "잡코리아 채용설명회(석사 입사 시 연차 2년 인정)",
+          "year": "2019",
+          "figure": "석사 2년 인정",
+          "url": "https://www.jobkorea.co.kr/company/1834305/jobfair/view?GI_Prtn_No=9639&ListNo=3305"
+        },
+        {
+          "name": "머니샐러리(신입 8,300, 기본급 5,800 추정)",
+          "year": "2026",
+          "figure": "8,300만원",
+          "url": "https://www.moneysalary.com/salary-db/samsung-bioepis"
+        }
+      ],
+      "year": "2024~2026",
+      "note": "석사 신입 공식 초봉 비공개. 사원 계약연봉 4,950만원(2026) 기준, 석사 입사자는 연차 2년을 인정받아 기본급 5,200~5,500만원으로 추정. PS(연봉 50%)·PI(기본급 100% 연 2회) 합산 시 7,500~8,500만원대. 성과급 변동 폭 큼."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "SK바이오팜": {
     "company": "SK바이오팜",
-    "startingSalary": "약 4,700만~5,400만원 (초봉 4,714만~5,399만원, 출처별 상이)",
+    "startingSalary": "약 5,900만~6,800만원 (석사 신입·기본급+성과급 추정, 2026)",
     "avgSalary": "약 5,806만원(잡플래닛 88건) ~ 7,253만원(추정) ~ 9,000만원(캐치, 성과급 포함 추정)",
     "talentPhilosophy": "스스로의 행복을 바탕으로 자발적이고 의욕적으로 도전하는 패기있는 인재 (SKMS 기반, 공식 skbp.com/kor/sustainability/talent.do)",
     "benefits": "일과 삶의 균형 지원 복리후생, 구성원 역량개발 프로그램, SK Values·리더십·직무 교육 등. SK그룹 표준 복지 준용, 세부 항목은 제한적으로 확인됨",
@@ -93,11 +441,76 @@
     "recommendTier": "A",
     "recommendReason": "신약 상업화 성공 기업 + SK그룹 안정성 + 고연봉, 잡플래닛 평점 3.2(93건)로 무난한 수준",
     "companySize": "대기업",
-    "companySizeNote": "SK㈜(SK그룹 지주사) 자회사로 SK그룹(2026년 공시대상기업집단 2위, 자산 421.9조원) 소속 (출처: 링커리어 2026 대기업순위)"
+    "companySizeNote": "SK㈜(SK그룹 지주사) 자회사로 SK그룹(2026년 공시대상기업집단 2위, 자산 421.9조원) 소속 (출처: 링커리어 2026 대기업순위)",
+    "estimatedStartingSalary": 5900,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5900,
+        6800
+      ],
+      "baseRangeManwon": [
+        5000,
+        5400
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5900,
+            6700
+          ],
+          "note": "생산직 소수, 교대수당 포함"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5900,
+            6700
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            6100,
+            6900
+          ],
+          "note": "약물대사·약동학 등 석사 R&D 신입 다수"
+        }
+      },
+      "sources": [
+        {
+          "name": "조로의 JOB연구소(신입 추정 5,404, 자료 기준 2026.12.04)",
+          "year": "2026",
+          "figure": "5,404만원",
+          "url": "https://job.jobzorro.kr/company/c/SK바이오팜/"
+        },
+        {
+          "name": "2026 제약·바이오 신입 초봉 Top30 블로그(추정 5,000~5,200)",
+          "year": "2026",
+          "figure": "5,000~5,200만원",
+          "url": "https://m.blog.naver.com/branderq/224428136905"
+        },
+        {
+          "name": "머니샐러리(신입 기본급 5,400 + 인센티브 1,100)",
+          "year": "2026",
+          "figure": "6,500만원",
+          "url": "https://www.moneysalary.com/salary-db/sk-biopharm"
+        },
+        {
+          "name": "캐치 채용공고(약물대사·약동학 연구원 신입, 석사 이상)",
+          "year": "2026",
+          "figure": "연봉 미공개",
+          "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/538410"
+        }
+      ],
+      "year": "2026",
+      "note": "공식 초봉 미공개. 신입 추정 5,000~5,400만원 + SK 계열 성과급 합산 5,900~6,800만원으로 추정. 석사 이상 지원 R&D 공고 비중 높음."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "SK바이오사이언스": {
     "company": "SK바이오사이언스",
-    "startingSalary": "약 4,450만~4,780만원 (신입 초봉 추정, 직군별 상이)",
+    "startingSalary": "약 5,400만~6,600만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 5,352만원(잡플래닛 261~264건) ~ 6,800만~6,906만원 ~ 7,971만원(크레딧잡)/8,013만원(잡코리아)",
     "talentPhilosophy": "인재상 '따뜻한 프로페셔널' — 업무·인격적으로 매일 발전하며 진심을 다하는 인재. SKMS 기반(일의 의미·자부심, 정서적 유대, 신뢰·전문성) (공식 홈페이지)",
     "benefits": "SK그룹 표준 복지 준용. 세부 항목 미확인",
@@ -109,11 +522,82 @@
     "recommendTier": "A",
     "recommendReason": "백신 대표기업 + SK그룹 안정성 + 양호한 연봉, 잡플래닛 평점 3.3(435건)이나 향후 성장성에 대한 부정 후기가 있어 S보다 낮게 유지",
     "companySize": "대기업",
-    "companySizeNote": "SK케미칼 계열사로 SK디스커버리 그룹(최창원 일가 소유, SK㈜와는 지분상 무관하나 SK 브랜드 공유) 소속. SK디스커버리 그룹은 연결매출 10조원대 규모로 대기업집단 요건에 해당하는 것으로 판단되나, 2026년 공정위 명단에서의 정확한 개별 순위는 직접 확인하지 못함 (출처: 신아일보 최창원 독립경영 기사, 나무위키 SK디스커버리) — 불확실성 있음"
+    "companySizeNote": "SK케미칼 계열사로 SK디스커버리 그룹(최창원 일가 소유, SK㈜와는 지분상 무관하나 SK 브랜드 공유) 소속. SK디스커버리 그룹은 연결매출 10조원대 규모로 대기업집단 요건에 해당하는 것으로 판단되나, 2026년 공정위 명단에서의 정확한 개별 순위는 직접 확인하지 못함 (출처: 신아일보 최창원 독립경영 기사, 나무위키 SK디스커버리) — 불확실성 있음",
+    "estimatedStartingSalary": 5400,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5400,
+        6600
+      ],
+      "baseRangeManwon": [
+        4800,
+        5100
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5600,
+            6800
+          ],
+          "note": "안동 백신공장, 교대·생산수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5400,
+            6600
+          ],
+          "note": "기본급+성과급 100~300%"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5500,
+            6700
+          ],
+          "note": "석사 R&D"
+        }
+      },
+      "sources": [
+        {
+          "name": "인크루트(대졸초임 5,110)",
+          "year": "2026",
+          "figure": "5,110만원",
+          "url": "https://www.incruit.com/company/1680556874/salary"
+        },
+        {
+          "name": "잡코리아 기업리뷰(신입사원 초봉 3,090 / 성과급 100~300% 응답 66.6%)",
+          "year": "2025",
+          "figure": "3,090만원",
+          "url": "https://www.jobkorea.co.kr/Review/ServiceView?ucoNo=16152553"
+        },
+        {
+          "name": "초봉인덱스(대졸 초임 4,700만원대, 사원~대리 4,900~6,400)",
+          "year": "2026",
+          "figure": "4,700만원대",
+          "url": "https://www.chobongindex.com/blog/sk바이오사이언스-연봉"
+        },
+        {
+          "name": "2026 제약·바이오 신입 초봉 Top30 블로그(추정 5,100~5,300)",
+          "year": "2026",
+          "figure": "5,100~5,300만원",
+          "url": "https://m.blog.naver.com/branderq/224428136905"
+        },
+        {
+          "name": "머니샐러리(신입 기본급 6,000 + 인센티브 2,200 추정 — 과대 추정 주의)",
+          "year": "2026",
+          "figure": "8,200만원",
+          "url": "https://www.moneysalary.com/salary-db/sk-bioscience"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 대졸 초임 4,700~5,100만원 + 성과급(월급여 100~300% 수준, 회사 실적 변동) 합산 5,400~6,600만원으로 추정. 머니샐러리 8,200만원은 과대 추정으로 제외하고 교차검증용으로만 표기."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "SK플라즈마": {
     "company": "SK플라즈마",
-    "startingSalary": "약 4,197만~4,545만원 (신입 초봉 추정, 출처별 상이)",
+    "startingSalary": "약 5,000만~5,900만원 (석사 신입·기본급+성과급 추정, 2024~2026)",
     "avgSalary": "약 6,149만~6,533만원(추정) ~ 7,553만원(사람인 등)",
     "talentPhilosophy": "SK그룹/SK케미칼 인재상 준용(SKMS 기반, 패기로 목표에 도전). SK플라즈마 별도 명문화 인재상 미확인",
     "benefits": "급여·복리후생·인사제도를 SK케미칼과 동일 기준으로 운영. 세부 항목 미확인",
@@ -125,11 +609,70 @@
     "recommendTier": "B",
     "recommendReason": "틈새 전문영역(혈액제제)에서 SK케미칼 계열 처우를 준용하나 상대적으로 소규모이고 잡플래닛 표본이 적어 신뢰도 제한적",
     "companySize": "대기업",
-    "companySizeNote": "혈장분획제제 사업 자회사로 SK디스커버리 그룹 소속(최창원 일가 계열, SK 브랜드 공유). SK디스커버리 그룹 대기업집단 해당 여부는 SK바이오사이언스와 동일한 불확실성 있음 (출처: 나무위키 SK디스커버리 문서)"
+    "companySizeNote": "혈장분획제제 사업 자회사로 SK디스커버리 그룹 소속(최창원 일가 계열, SK 브랜드 공유). SK디스커버리 그룹 대기업집단 해당 여부는 SK바이오사이언스와 동일한 불확실성 있음 (출처: 나무위키 SK디스커버리 문서)",
+    "estimatedStartingSalary": 5000,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5000,
+        5900
+      ],
+      "baseRangeManwon": [
+        4300,
+        4600
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5000,
+            6000
+          ],
+          "note": "교대·특근 수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5000,
+            5900
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5100,
+            6000
+          ],
+          "note": "R&D 신입은 석사 이상 모집"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 4,250, 2024년 기준)",
+          "year": "2024",
+          "figure": "4,250만원",
+          "url": "https://www.jobkorea.co.kr/company/1735338/salary"
+        },
+        {
+          "name": "kkra-info 48개사 QC 연봉 비교(플랫폼 신입 초봉 3,804)",
+          "year": "2026",
+          "figure": "3,804만원",
+          "url": "https://kkra-info.tistory.com/31"
+        },
+        {
+          "name": "SK Careers 공고(R&D 신입 전환형 인턴, 석사 이상)",
+          "year": "2025",
+          "figure": "회사 내규",
+          "url": "https://www.skcareers.com/Recruit/Detail/R252286"
+        }
+      ],
+      "year": "2024~2026",
+      "note": "공식 초봉 미공개. 대졸 신입 초봉 4,250만원(2024)과 SK 계열 성과급을 토대로 석사 기본급 4,300~4,600만원 + 성과급 700~1,300만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "GC녹십자": {
     "company": "GC녹십자",
-    "startingSalary": "약 4,200만원 (잡잡킹/캐치 신입 초봉 기준, 직군별 상이)",
+    "startingSalary": "약 5,000만~6,000만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 4,599만원 (잡플래닛 1,220건 리뷰 기준) ~ 7,070~7,300만원 (잡코리아/캐치 사업보고서 기준, 임원·계약직 포함)",
     "talentPhilosophy": "생명존중 정신을 바탕으로 도전정신과 전문성을 갖춘 글로벌 헬스케어 인재 (GC녹십자그룹 채용사이트 기준)",
     "benefits": "자녀 학자금 지원, 건강검진, 경조사 지원, 사내 복지제도 등 (공식 채용사이트/사람인 기준). R&D 투자 지속으로 연구직 성장 기반",
@@ -141,11 +684,76 @@
     "recommendTier": "A",
     "recommendReason": "업계 상위 매출·안정성, 잡플래닛 평점 3.1(1,000건 이상 표본으로 신뢰도 높음), R&D 투자 지속",
     "companySize": "중견기업",
-    "companySizeNote": "GC그룹 계열, 대기업집단 미지정 (출처: 녹십자홀딩스 항목과 동일 근거)"
+    "companySizeNote": "GC그룹 계열, 대기업집단 미지정 (출처: 녹십자홀딩스 항목과 동일 근거)",
+    "estimatedStartingSalary": 5000,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5000,
+        6000
+      ],
+      "baseRangeManwon": [
+        4000,
+        4300
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5000,
+            6000
+          ],
+          "note": "충북 오창·음성 공장, 교대수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5000,
+            6000
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5200,
+            6200
+          ],
+          "note": "목암연구소 석사 R&D"
+        }
+      },
+      "sources": [
+        {
+          "name": "인크루트(대졸초임 3,910 / 신규입사자 평균 7,006)",
+          "year": "2026",
+          "figure": "3,910만원",
+          "url": "https://www.incruit.com/company/2909249/salary"
+        },
+        {
+          "name": "블라인드 재직자(신입 초봉 4천 초반)",
+          "year": "2025",
+          "figure": "4,000만원대 초반",
+          "url": "https://www.teamblind.com/kr/post/녹십자-신입-초봉이-어떻게-되요녹십자-녹십자-홀딩스-06bh23mx"
+        },
+        {
+          "name": "초봉인덱스(기본급 3,300만원대·인센 포함 6,100만원대, 기본급 약 5,200+인센)",
+          "year": "2026",
+          "figure": "6,100만원",
+          "url": "https://www.chobongindex.com/blog/녹십자-연봉"
+        },
+        {
+          "name": "rank365(대졸초임 3,780)",
+          "year": "2026",
+          "figure": "3,780만원",
+          "url": "https://rank365.co.kr/주녹십자-연봉-대졸-초봉-실-수령액-급여-총정리/"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 대졸 초임 3,780~4,200만원(현직자 4천 초반) + 성과급(응답자의 64%가 월급여 100~300%) 합산 5,000~6,000만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "유한양행": {
     "company": "유한양행",
-    "startingSalary": "약 6,000만원대 (2026 캐치 기준 초봉 6,066만원, 업계 최상위권)",
+    "startingSalary": "약 6,000만~6,800만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 5,345만~5,989만원 (잡플래닛/블라인드) ~ 7,346만원 (잡플래닛 국민연금데이터 기준) ~ 9,500~9,900만원 (사람인/잡코리아 사업보고서 기준, 임원·계약직 포함)",
     "talentPhilosophy": "신의·성실·정직의 유한인 덕목을 실천하고, 패기와 불굴의 의지로 팀워크를 이루며, 끊임없는 도전과 자기계발로 준비된 인재 (유한양행 공식 채용사이트 인재상)",
     "benefits": "자녀 학자금 전액 실비 지급(수 제한 없음, 의약치전 포함), 연차 연간 22일~최대 32일 및 자유로운 휴가문화, 주 4.5일 근무, 경조금·경조휴가 지원 (공식 채용사이트 복리후생)",
@@ -157,11 +765,76 @@
     "recommendTier": "S",
     "recommendReason": "업계 최상위 평판(블라인드 3.4·캐치 종합 87점), 복지·워라밸·초봉(6,000만원대) 모두 업계 최상위권",
     "companySize": "중견기업",
-    "companySizeNote": "특정 대주주 없는 독립기업(유한재단 등 공익법인 중심 지배구조)으로 대기업집단 소속 아님"
+    "companySizeNote": "특정 대주주 없는 독립기업(유한재단 등 공익법인 중심 지배구조)으로 대기업집단 소속 아님",
+    "estimatedStartingSalary": 6000,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        6000,
+        6800
+      ],
+      "baseRangeManwon": [
+        5200,
+        5500
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            6000,
+            6900
+          ],
+          "note": "생산본부(청주 오창), 상여 포함"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            6000,
+            6800
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            6200,
+            7000
+          ],
+          "note": "제품분석·제품제제 석사 채용"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 5,000, 2025년 기준)",
+          "year": "2025",
+          "figure": "5,000만원",
+          "url": "https://www.jobkorea.co.kr/company/1919982/salary"
+        },
+        {
+          "name": "정보바다 블로그(신입 기본급 5,200·인센 포함 6,200 추정, 2022 대졸초임 4,836)",
+          "year": "2026",
+          "figure": "6,200만원",
+          "url": "https://story24868.tistory.com/entry/유한양행-신입-초봉·평균연봉·성과급-실수령액-정리-2026"
+        },
+        {
+          "name": "JOB문가(유한양행 2026 인턴 공고: 제품분석·제품제제 석사 모집, 초봉 참고 5,000)",
+          "year": "2026",
+          "figure": "5,000만원",
+          "url": "https://job.sgmgpick.com/yuhan-recruitment-intern-salary-2026-december/"
+        },
+        {
+          "name": "2026 제약·바이오 신입 초봉 Top30 블로그(추정 4,900~5,100)",
+          "year": "2026",
+          "figure": "4,900~5,100만원",
+          "url": "https://m.blog.naver.com/branderq/224428136905"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 호봉제로 석사 입사 시 학사보다 높은 호봉을 받으며, 기본급 5,200~5,500만원 + 성과급(기술수출 성과 연동) 합산 6,000~6,800만원으로 추정. 업계 최상위권."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "종근당": {
     "company": "종근당",
-    "startingSalary": "약 4,000만원대 (업계 평균 수준, 명확한 공개 초봉 자료는 제한적)",
+    "startingSalary": "약 5,300만~6,000만원 (석사 신입·기본급+성과급 추정, 2022~2026)",
     "avgSalary": "약 5,040만~5,485만원 (잡플래닛 1,302건 리뷰 기준, 2026-08 조회) ~ 8,058~8,137만원 (잡코리아/사람인, 사업보고서 기준으로 임원·계약직 포함 추정)",
     "talentPhilosophy": "정도경영을 바탕으로 어떤 도전도 두려워하지 않는 인재 — 채용 슬로건 '깨움: 새벽을 여는 종처럼, 그 어떤 도전도 두려워하지 않으며 이제까지 없었던 새로움을 깨워왔다' (종근당 공식 채용사이트 ckd.recruiter.co.kr 기준)",
     "benefits": "경조사 지원, 건강검진, 자녀 학자금 등 표준 제약사 복지 (사람인/잡코리아 기업정보 기준)",
@@ -173,11 +846,82 @@
     "recommendTier": "A",
     "recommendReason": "업계 상위권 매출·안정성의 대형 제약사지만 잡플래닛 평점 2.9(1,300건 이상 표본)로 수직적 조직문화에 대한 불만이 꾸준히 확인돼 S보다 한 단계 낮게 유지",
     "companySize": "중견기업",
-    "companySizeNote": "종근당그룹 계열, 그룹 자산 5조원 미만 추정으로 공정위 대기업집단 명단 미포함"
+    "companySizeNote": "종근당그룹 계열, 그룹 자산 5조원 미만 추정으로 공정위 대기업집단 명단 미포함",
+    "estimatedStartingSalary": 5300,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5300,
+        6000
+      ],
+      "baseRangeManwon": [
+        4600,
+        5000
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5300,
+            6000
+          ],
+          "note": "천안공장 생산, 교대수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5300,
+            6000
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5400,
+            6100
+          ],
+          "note": "용인 기술연구소, 석사 신입 4천 후반대"
+        }
+      },
+      "sources": [
+        {
+          "name": "코멘토 현직 답변(학사 4천 중반, 석사 4천 후반)",
+          "year": "2022",
+          "figure": "4,800만원",
+          "url": "https://comento.kr/job-questions/종근당/기술연구소/안녕하세요_종근당_용인_연구소에_대해_여쭤보고_싶습니다-342413"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,658)",
+          "year": "2026",
+          "figure": "4,658만원",
+          "url": "https://job.jobzorro.kr/company/c/종근당/"
+        },
+        {
+          "name": "초봉인덱스(기본급 약 5,000, 인센 포함 약 5,800)",
+          "year": "2026",
+          "figure": "5,800만원",
+          "url": "https://www.chobongindex.com/blog/종근당-연봉"
+        },
+        {
+          "name": "rank365(대졸초임 5,000)",
+          "year": "2026",
+          "figure": "5,000만원",
+          "url": "https://rank365.co.kr/종근당-연봉-대졸-초봉-실-수령액-급여-총정리/"
+        },
+        {
+          "name": "kkra-info 48개사 QC 연봉 비교(플랫폼 신입 초봉 4,500)",
+          "year": "2026",
+          "figure": "4,500만원",
+          "url": "https://kkra-info.tistory.com/31"
+        }
+      ],
+      "year": "2022~2026",
+      "note": "공식 초봉 미공개. 학사 4,500만원·석사 4,800만원 수준(연구소 현직 답변) + 성과급을 합산해 5,300~6,000만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "한미약품": {
     "company": "한미약품",
-    "startingSalary": "약 4,260만원 (캐치 신입 초봉 기준, 연구직 신입 기준 4,100만~4,800만원 범위라는 자료도 있음)",
+    "startingSalary": "약 5,300만~6,100만원 (석사 신입·기본급+성과급 추정, 2023~2026)",
     "avgSalary": "약 4,555만원 (잡플래닛 1,326~1,496건 리뷰 기준, 2026-08 조회) ~ 6,986만~8,635만원 (잡코리아, 그룹/계열 집계 방식에 따라 편차 큼)",
     "talentPhilosophy": "창조와 도전으로 신약개발을 이끄는 '미래의 마에스트로' — 더 나은 미래를 이끌어가는 창조와 도전정신을 가진 글로벌 인재, 기본과 원칙을 지키며 조직을 우선시하는 성실·책임·열정의 인재 (한미약품그룹 인사제도 hanmifc.co.kr 기준)",
     "benefits": "상급학교 진학 지원·MBA 운영, 사내 외국어 강좌, 경조사·출산 축하 지원, 자녀 학자금 지원, 연 1회 건강검진, 리프레쉬 휴가 및 콘도 지원, 셔틀버스·피복 지원, 사내식당·북카페, 여성전용 휴게실·수유실, 유연근로제 (한미약품그룹 인사제도 기준)",
@@ -189,11 +933,82 @@
     "recommendTier": "A",
     "recommendReason": "R&D 투자 업계 최고 수준, 신약개발 자부심 높으나 잡플래닛 평점 2.9로 조직문화(눈치·소통) 관련 불만이 꾸준해 S보다 한 단계 낮음",
     "companySize": "중견기업",
-    "companySizeNote": "한미그룹(한미사이언스 등) 계열이나 자산 5조원 기준 공정위 공시대상기업집단 명단에 미포함 확인 (출처: 검색 결과 대기업집단 리스트에서 한미 미확인)"
+    "companySizeNote": "한미그룹(한미사이언스 등) 계열이나 자산 5조원 기준 공정위 공시대상기업집단 명단에 미포함 확인 (출처: 검색 결과 대기업집단 리스트에서 한미 미확인)",
+    "estimatedStartingSalary": 5300,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5300,
+        6100
+      ],
+      "baseRangeManwon": [
+        4800,
+        5200
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5300,
+            6100
+          ],
+          "note": "팔탄·평택 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5300,
+            6100
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5400,
+            6200
+          ],
+          "note": "연구직 석사 신입, 성과급 최대 월급 100%"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 4,217, 2025년 기준)",
+          "year": "2025",
+          "figure": "4,217만원",
+          "url": "https://www.jobkorea.co.kr/company/1817837/salary"
+        },
+        {
+          "name": "인크루트(대졸초임 5,340)",
+          "year": "2026",
+          "figure": "5,340만원",
+          "url": "https://www.incruit.com/company/11631397/salary/"
+        },
+        {
+          "name": "블라인드 현직자(석사 초봉 4천 중반→5천 초반, 연구직 성과급은 월급 100% 최대)",
+          "year": "2023",
+          "figure": "5,000만원대 초반",
+          "url": "https://www.teamblind.com/kr/post/한미약품-연구개발-동탄-y2MODboQ"
+        },
+        {
+          "name": "머니샐러리(신입 기본급 5,400 + 인센티브 약 1,000)",
+          "year": "2026",
+          "figure": "5,800만원",
+          "url": "https://www.moneysalary.com/industry/pharmaceutical-biotech"
+        },
+        {
+          "name": "2026 제약·바이오 신입 초봉 Top30 블로그(추정 4,800~5,000)",
+          "year": "2026",
+          "figure": "4,800~5,000만원",
+          "url": "https://m.blog.naver.com/branderq/224428136905"
+        }
+      ],
+      "year": "2023~2026",
+      "note": "공식 초봉 미공개. 연구직 석사 신입 5,000만원 초반대(현직자 언급) + 성과급(최대 월급 100%)을 합산한 추정 범위. 영업직 성과급 제도와 연구직 성과급 제도가 다름."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "대웅제약": {
     "company": "대웅제약",
-    "startingSalary": "약 4,335만~4,544만원 (잡코리아/사람인/캐치, 출처별 상이)",
+    "startingSalary": "약 5,200만~6,000만원 (석사 신입·기본급+성과급 추정, 2024~2026)",
     "avgSalary": "약 4,659만원 (잡플래닛 1,548~1,615건 리뷰 기준, 2026-08 조회) ~ 6,923~7,800만원 (잡코리아/캐치/사람인, 사업보고서 기준으로 임원·계약직 포함 추정)",
     "talentPhilosophy": "학습·소통·협력·실행을 기반으로 자율적으로 몰입하는 인재 (대웅 공식 인재상). '좋은 약을 만들어 국민의 건강을 지키고 건강한 사회를 만든다'는 경영철학 하에 끊임없는 도전과 혁신 강조",
     "benefits": "복지정보 371건 등록(잡플래닛). 스마트워크 환경, 경력개발프로그램(CDP), 유연근무제, 글로벌 우수인재 프로그램, AI·빅데이터 아카데미 등 (공식/잡플래닛 기준)",
@@ -205,11 +1020,76 @@
     "recommendTier": "A",
     "recommendReason": "워라밸·자기개발 지원 제도는 우수하나 잡플래닛 2.8·블라인드 2.6(경영진 1.9)로 평판이 다소 낮아 S보다 낮은 A 유지",
     "companySize": "중견기업",
-    "companySizeNote": "대웅그룹 계열, 대기업집단 미지정 (그룹 자산 5조원 미만 추정)"
+    "companySizeNote": "대웅그룹 계열, 대기업집단 미지정 (그룹 자산 5조원 미만 추정)",
+    "estimatedStartingSalary": 5200,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5200,
+        6000
+      ],
+      "baseRangeManwon": [
+        4700,
+        5000
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5200,
+            6000
+          ],
+          "note": "송도 GMP·생산, 교대수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5200,
+            6000
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5300,
+            6100
+          ],
+          "note": "중앙연구소 석사 R&D"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 4,458, 2025년 기준)",
+          "year": "2025",
+          "figure": "4,458만원",
+          "url": "https://www.jobkorea.co.kr/company/1571753/salary"
+        },
+        {
+          "name": "인크루트(대졸초임 4,080)",
+          "year": "2024",
+          "figure": "4,080만원",
+          "url": "https://www.incruit.com/company/514312/salary"
+        },
+        {
+          "name": "rank365(대졸초임 5,000)",
+          "year": "2026",
+          "figure": "5,000만원",
+          "url": "https://rank365.co.kr/대웅제약-연봉-대졸-신입-초봉-실-수령액은-얼마/"
+        },
+        {
+          "name": "머니샐러리(신입 기본급 5,100 + 평균 인센티브 900)",
+          "year": "2026",
+          "figure": "6,000만원",
+          "url": "https://www.moneysalary.com/salary-db/daewoong"
+        }
+      ],
+      "year": "2024~2026",
+      "note": "공식 초봉 미공개. 신입사원 초봉 4,458~5,000만원에 성과급을 합산해 5,200~6,000만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "대웅바이오": {
     "company": "대웅바이오",
-    "startingSalary": "약 4,248만~4,391만원 (캐치/잡플래닛 추정 신입 초봉)",
+    "startingSalary": "약 5,200만~6,100만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 4,624만원 (잡플래닛 162~187건 리뷰 기준, 2026-08 조회) ~ 5,900만원(캐치) / 8,471만원(사람인, 임원·계약직 포함 추정)",
     "talentPhilosophy": "나이·연차·성별·국적과 무관하게 직무역할과 일하는 수준에 따라 평가·보상하며 누구나 성장할 수 있는 열린 기회를 제공 (대웅바이오 공식 채용 인사제도 daewoongbio.co.kr 기준). 대웅그룹 공통 인재상(학습·소통·협력·실행)도 공유",
     "benefits": "기숙사, 구내식당(중식/석식 제공), 통근버스, 직원대출·주택자금·특별주택자금, 학자금 지원, 카페테리아 복지제도, 체육시설·샤워시설, 동호회 지원, 법정연차 외 리프레쉬 휴가 7일, 여름 정기휴가(유급 4일), 경조금, 콘도 지원, 사내 코어운동센터('힐리언스')·프리미엄 어린이집('리틀베어') 운영 (대웅바이오 공식 채용 인사제도 기준)",
@@ -221,11 +1101,76 @@
     "recommendTier": "B",
     "recommendReason": "대웅그룹 계열 복지·안정성은 탄탄하고 잡플래닛 평점(3.1)도 양호하나, 원료의약품 중심의 상대적 소규모 법인으로 본사 대비 연봉 수준이 낮고 정보 표본도 적어 A보다 낮은 B 유지",
     "companySize": "중견기업",
-    "companySizeNote": "대웅그룹 계열, 대기업집단 미지정"
+    "companySizeNote": "대웅그룹 계열, 대기업집단 미지정",
+    "estimatedStartingSalary": 5200,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5200,
+        6100
+      ],
+      "baseRangeManwon": [
+        4600,
+        5000
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5200,
+            6100
+          ],
+          "note": "교대·생산수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5200,
+            6000
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5400,
+            6200
+          ],
+          "note": "연구부문 신입 석사 이상 모집"
+        }
+      },
+      "sources": [
+        {
+          "name": "인크루트(대졸초임 5,490)",
+          "year": "2026",
+          "figure": "5,490만원",
+          "url": "https://www.incruit.com/company/26271979/salary"
+        },
+        {
+          "name": "rank365(대졸초임 4,400, 평균 6,154)",
+          "year": "2026",
+          "figure": "4,400만원",
+          "url": "https://rank365.co.kr/대웅바이오-연봉-대졸-신입-초봉-실-수령액은-얼마/"
+        },
+        {
+          "name": "대웅 인비온 채용공고(2026 하반기 연구부문 신입, 석사 이상)",
+          "year": "2026",
+          "figure": "회사 내규",
+          "url": "https://www.invione.com/jobs/recruitment/open/detail/182719"
+        },
+        {
+          "name": "잡플래닛(사용자 입력 평균연봉 4,712, 173건)",
+          "year": "2026",
+          "figure": "4,712만원",
+          "url": "https://www.jobplanet.co.kr/companies/90667/salaries/대웅바이오"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 대졸 초임 4,400~5,490만원으로 출처 편차가 크며, 석사 기본급 4,600~5,000만원 + 성과급 합산 5,200~6,100만원으로 추정. 연구부문은 석사 이상 필수."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "광동제약": {
     "company": "광동제약",
-    "startingSalary": "약 4,200만~4,840만원 (잡코리아/캐치 추정, 최근 채용공고에서 4,800만원 이상 제시된 사례도 있음)",
+    "startingSalary": "약 5,000만~5,800만원 (석사 신입 공식 공고 확인·성과급 포함 상단은 추정, 2026)",
     "avgSalary": "약 5,096만~5,274만원 (사람인/잡플래닛 565건 리뷰 기준, 2026-08 조회) ~ 6,827~7,300만원 (캐치, 사업보고서 기준으로 임원·계약직 포함 추정)",
     "talentPhilosophy": "창의적 사고를 가진 인재, 도전과 실천하는 인재, 주인의식을 가진 인재, 소통과 협력하는 인재 — '인재제일' 경영모토 아래 투명경영·비전경영·고객만족경영·가치경영 추구 (광동제약 공식 채용 kwangdong.recruiter.co.kr 기준)",
     "benefits": "경조사 지원, 건강검진, 자녀 학자금 등 표준 복지 (사람인/잡다 기업정보 기준)",
@@ -237,11 +1182,77 @@
     "recommendTier": "B",
     "recommendReason": "초봉은 상대적으로 높고 잡플래닛 평점(3.1)도 업계 중위권이나, 성과급·복지 관련 아쉬운 후기가 있어 A보다 낮은 B 유지",
     "companySize": "중견기업",
-    "companySizeNote": "독립 중견 제약기업으로 대기업집단 소속 아님"
+    "companySizeNote": "독립 중견 제약기업으로 대기업집단 소속 아님",
+    "estimatedStartingSalary": 5000,
+    "estimatedStartingSalaryStatus": "확인",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5000,
+        5800
+      ],
+      "baseRangeManwon": [
+        4800,
+        5000
+      ],
+      "status": "확인",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5000,
+            5800
+          ],
+          "note": "식품·의약품 생산관리, 수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5000,
+            5800
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5100,
+            5900
+          ],
+          "note": "의약연구·개발 석·박사 신입"
+        }
+      },
+      "sources": [
+        {
+          "name": "광동제약 2026 하반기 신입 공채 공고(급여 연봉 4,800만원 이상, 대졸~박사 신입)",
+          "year": "2026",
+          "figure": "4,800만원 이상",
+          "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49768434"
+        },
+        {
+          "name": "work24 동일 공고(급여 연 4,800만원 이상)",
+          "year": "2026",
+          "figure": "4,800만원 이상",
+          "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=OEW&infoTypeGroup=tb_workinfoopen&wantedAuthNo=174225"
+        },
+        {
+          "name": "인크루트(대졸 초봉 4천만원대, 평균 7,354)",
+          "year": "2026",
+          "figure": "4,000만원대",
+          "url": "https://lab.incruit.com/inc/31623/salary"
+        },
+        {
+          "name": "2026 제약·바이오 신입 초봉 Top30 블로그(추정 4,500~4,700)",
+          "year": "2026",
+          "figure": "4,500~4,700만원",
+          "url": "https://m.blog.naver.com/branderq/224428136905"
+        }
+      ],
+      "year": "2026",
+      "note": "광동제약 공식 채용공고에 '연봉 4,800만원 이상'이 명시되어 대졸~박사 신입 기준 기본급 하한은 확인됨(수습 3개월은 70% 지급). 여기에 성과급을 합산해 5,000~5,800만원으로 추정.",
+      "statusNote": "공식 채용공고 '연봉 4,800만원 이상'(2026 하반기 신입 공채, 대졸~박사) 확인. 성과급 포함 상단은 추정"
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "휴온스": {
     "company": "휴온스",
-    "startingSalary": "약 4,000만원 안팎으로 추정(구체적 공개 초봉 자료 제한적, 잡플래닛 평균연봉 기준 역산)",
+    "startingSalary": "약 4,500만~5,200만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 4,365만원 (잡플래닛 486~541건 리뷰 기준, 2026-08 조회) ~ 5,804만~6,031만원 (캐치/잡코리아, 사업보고서 기준으로 임원·계약직 포함 추정)",
     "talentPhilosophy": "미래형 인재, 창의적 인재, 인간적 인재 — 현재에 안주하지 않고 미래를 준비하며 실패를 두려워하지 않고 새로움을 생각하는, 사람의 소중함과 정을 아는 인재 (휴온스그룹 공식 인재상)",
     "benefits": "주택구매자금 무이자 대출, 복지포인트제(휴온스 복지몰에서 포인트로 구매), 자녀 출생 시점부터 교육비 지원, 사원아파트 임대 등 주거 지원 (휴온스글로벌 공식 기준)",
@@ -253,11 +1264,76 @@
     "recommendTier": "B",
     "recommendReason": "중견 제약사로 주거 지원 등 복지는 있으나, 잡플래닛 평점 2.6(581건, 표본 신뢰도 있음)로 업계 중하위권이고 연봉도 중간 수준",
     "companySize": "중견기업",
-    "companySizeNote": "휴온스그룹 계열이나 대기업집단 미지정 (그룹 자산 5조원 미만 추정)"
+    "companySizeNote": "휴온스그룹 계열이나 대기업집단 미지정 (그룹 자산 5조원 미만 추정)",
+    "estimatedStartingSalary": 4500,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4500,
+        5200
+      ],
+      "baseRangeManwon": [
+        4000,
+        4400
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4500,
+            5200
+          ],
+          "note": "제천·음성 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4500,
+            5200
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4600,
+            5300
+          ],
+          "note": "석사 연구직"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 3,885, 2025년 기준)",
+          "year": "2025",
+          "figure": "3,885만원",
+          "url": "https://www.jobkorea.co.kr/company/16152765/salary"
+        },
+        {
+          "name": "울산대 추천채용 공고(휴온스 신입기준 4,400만원, 상여금 별도)",
+          "year": "2025",
+          "figure": "4,400만원",
+          "url": "https://ssw.ulsan.ac.kr/ssw/1879?action=view&no=271692"
+        },
+        {
+          "name": "머니샐러리(신입 기본급 3,800 + 평균 인센티브 380)",
+          "year": "2026",
+          "figure": "4,180만원",
+          "url": "https://www.moneysalary.com/salary-db/huons"
+        },
+        {
+          "name": "rank365(대졸초임 4,400)",
+          "year": "2026",
+          "figure": "4,400만원",
+          "url": "https://rank365.co.kr/휴온스-연봉-대졸-신입-초봉-실-수령액은-얼마/"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 공고 기준 신입 4,400만원(상여금 별도)이 확인되며, 석사 가산 반영 기본급 4,000~4,400만원 + 성과급 합산 4,500~5,200만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "한독": {
     "company": "한독",
-    "startingSalary": "약 3,920만원 (일부 출처 신입 초봉 기준, 구체적 공식 공개치는 제한적)",
+    "startingSalary": "약 4,500만~5,200만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 4,745만원 (잡플래닛 651건 리뷰 기준, 2026-08 조회) ~ 6,910만원(인턴십·영업직 포함 추정) ~ 7,698만원 (사업보고서 기준, 임원·계약직 포함 추정)",
     "talentPhilosophy": "성취·파트너십·혁신·정직·신뢰의 가치를 공유하며 제약산업을 이끌어갈 참신한 인재 — '대한민국을 대표하는 글로벌 토탈헬스케어 기업, The Health Innovator'를 지향 (한독 공식 채용 handok.co.kr/board/careers 기준)",
     "benefits": "유연근무제(재택근무·시차출퇴근제·모바일오피스), 한독 캠퍼스 기숙사 및 셔틀버스 운영, 연차 22일 및 하계 유급휴가, 휴양시설 예약 지원 (한독 공식 채용 기준)",
@@ -269,11 +1345,76 @@
     "recommendTier": "A",
     "recommendReason": "중견 제약사이나 잡플래닛 평점 3.4(500건 이상 표본)로 업계 상위권 평판이고 워라밸 우수기업 선정 이력도 있어, 연봉이 최상위권은 아니지만 종근당·한미약품 등 대형 제약사와 비슷한 A로 평가",
     "companySize": "중견기업",
-    "companySizeNote": "한독그룹 계열, 규모가 작아 대기업집단 미지정"
+    "companySizeNote": "한독그룹 계열, 규모가 작아 대기업집단 미지정",
+    "estimatedStartingSalary": 4500,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4500,
+        5200
+      ],
+      "baseRangeManwon": [
+        4000,
+        4300
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4500,
+            5200
+          ],
+          "note": "음성·충주 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4500,
+            5200
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4600,
+            5300
+          ],
+          "note": "제품개발연구실 석사 제제연구"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 3,776, 2025년 기준)",
+          "year": "2025",
+          "figure": "3,776만원",
+          "url": "https://www.jobkorea.co.kr/company/1636330/salary"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,531)",
+          "year": "2026",
+          "figure": "4,531만원",
+          "url": "https://job.jobzorro.kr/company/c/한독/"
+        },
+        {
+          "name": "2026 제약·바이오 신입 초봉 Top30 블로그(추정 4,500~4,700)",
+          "year": "2026",
+          "figure": "4,500~4,700만원",
+          "url": "https://m.blog.naver.com/branderq/224428136905"
+        },
+        {
+          "name": "rank365(대졸초임 3,407)",
+          "year": "2026",
+          "figure": "3,407만원",
+          "url": "https://rank365.co.kr/한독-연봉-대졸-초봉-실-수령액-급여-총정리/"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 신입 초봉 3,400~4,500만원으로 출처 편차가 크며, 성과급 포함 4,500~5,200만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "동아에스티": {
     "company": "동아에스티",
-    "startingSalary": "약 4,442만원 (캐치 신입 초봉 기준)",
+    "startingSalary": "약 5,200만~6,000만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 4,561만원 (잡플래닛 421건 리뷰 기준, 2026-08 조회) ~ 6,105만원(자소설 추정) ~ 7,800만원(캐치, 사업보고서 기준으로 임원·계약직 포함 추정). 잡코리아 3,020만원 수치는 표본 편차로 신뢰도 낮음",
     "talentPhilosophy": "동아쏘시오그룹 미션 '인류의 건강과 행복을 위한 끝없는 도전'을 바탕으로 도전정신과 전문성을 갖춘 인재 (동아쏘시오그룹 공식 채용 talent.dongasocio.com 기준, 그룹 공통 가치인 정도·존중·도전 준용)",
     "benefits": "복지정보 40건 등록. 경조사·건강검진·자녀 학자금 등 표준 제약사 복지 (현직 평 기준 연봉·복지는 평범한 수준)",
@@ -285,11 +1426,82 @@
     "recommendTier": "A",
     "recommendReason": "동아쏘시오그룹 계열 안정성 + 잡플래닛 평점 3.5(526건 표본, 업계 상위권 평판)로 이전(B) 대비 상향. 다만 연봉 수준은 업계 중간대라 S보다는 A",
     "companySize": "중견기업",
-    "companySizeNote": "동아쏘시오그룹 계열이나 대기업집단 미지정 (그룹 자산 5조원 미만 추정)"
+    "companySizeNote": "동아쏘시오그룹 계열이나 대기업집단 미지정 (그룹 자산 5조원 미만 추정)",
+    "estimatedStartingSalary": 5200,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5200,
+        6000
+      ],
+      "baseRangeManwon": [
+        4600,
+        5000
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5200,
+            6000
+          ],
+          "note": "송도·천안 생산, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5200,
+            6000
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5300,
+            6100
+          ],
+          "note": "석사 초봉 5천 초중반(성과급 포함)"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 3,300, 2025년 기준)",
+          "year": "2025",
+          "figure": "3,300만원",
+          "url": "https://www.jobkorea.co.kr/company/1953336/salary"
+        },
+        {
+          "name": "코냉 블로그(대졸 초봉 4천 후반, 석사 초봉 5천 초중반, 성과급 별도)",
+          "year": "2026",
+          "figure": "5,000만원대 초중반",
+          "url": "https://m.blog.naver.com/cy43543/224305703494"
+        },
+        {
+          "name": "자소설닷컴(초봉 4,621, 공공데이터)",
+          "year": "2026",
+          "figure": "4,621만원",
+          "url": "https://jasoseol.com/companies/7265"
+        },
+        {
+          "name": "2026 제약·바이오 신입 초봉 Top30 블로그(추정 4,700~4,900)",
+          "year": "2026",
+          "figure": "4,700~4,900만원",
+          "url": "https://m.blog.naver.com/branderq/224428136905"
+        },
+        {
+          "name": "rank365(대졸초임 3,733)",
+          "year": "2026",
+          "figure": "3,733만원",
+          "url": "https://rank365.co.kr/동아에스티주-연봉-대졸-초봉-실-수령액-급여-총정"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 석사 신입 초봉 5,000만원대 초중반(성과급 포함 기준)이라는 현직 멘토 자료와 플랫폼 초봉 4,600~4,900만원을 종합해 5,200~6,000만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "HK이노엔": {
     "company": "HK이노엔",
-    "startingSalary": "약 4,090만원 (캐치 신입 초봉) / 기본급 약 3,500만원+복지 300만원+인센티브 평균 약 10% (현직 후기 기준)",
+    "startingSalary": "약 5,000만~5,700만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 4,301만원 (잡플래닛 696건 리뷰 기준, 2026-08 조회) ~ 7,500만원 (캐치, 사업보고서 기준으로 임원·계약직 포함 추정)",
     "talentPhilosophy": "건강한 삶에 필요한 가치를 창출하는 도전적·창의적 인재 (HK이노엔 공식 채용 기준). 케이캡 등 신약 중심 R&D 지향",
     "benefits": "사택 아파트 또는 자취비 지원(월 약 38만원), 의료비·경조사·학자금 지원, 자격증 취득 인센티브(40~80만원), 온라인 강의·외국어 시험비 지원, 출산 시 1,000만원 지원, 유연근무제·자유로운 연차 (현직 후기/캐치 기준)",
@@ -301,11 +1513,76 @@
     "recommendTier": "B",
     "recommendReason": "복지(주거지원 등)는 강점이나 잡플래닛·블라인드 평점 모두 3.0 안팎(경영진 평가 특히 낮음)으로 업계 중위권이고 인센티브 변동성도 있어 B 유지",
     "companySize": "대기업",
-    "companySizeNote": "한국콜마홀딩스 산하 계열사이며, 한국콜마그룹이 2026년 5월 1일 자산 5조원을 넘겨 공정거래위원회 공시대상기업집단에 신규 지정(재계 96위)됨에 따라 2026년 기준 대기업집단 소속으로 분류. 종전(2025년 이전)에는 미지정 상태였을 가능성 있어 연도별 판단이 갈림에 유의 (출처: CEOSCOREDAILY, thebell, 소비자가만드는신문 2026.4~5월 보도)"
+    "companySizeNote": "한국콜마홀딩스 산하 계열사이며, 한국콜마그룹이 2026년 5월 1일 자산 5조원을 넘겨 공정거래위원회 공시대상기업집단에 신규 지정(재계 96위)됨에 따라 2026년 기준 대기업집단 소속으로 분류. 종전(2025년 이전)에는 미지정 상태였을 가능성 있어 연도별 판단이 갈림에 유의 (출처: CEOSCOREDAILY, thebell, 소비자가만드는신문 2026.4~5월 보도)",
+    "estimatedStartingSalary": 5000,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5000,
+        5700
+      ],
+      "baseRangeManwon": [
+        4300,
+        4700
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5000,
+            5700
+          ],
+          "note": "청주 오송·완제 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5000,
+            5700
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5100,
+            5800
+          ],
+          "note": "케이캡 등 R&D 석사"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 4,220, 2025년 기준)",
+          "year": "2025",
+          "figure": "4,220만원",
+          "url": "https://www.jobkorea.co.kr/company/1979623/salary"
+        },
+        {
+          "name": "머니샐러리(신입 기본급 4,800 + 평균 인센티브 850)",
+          "year": "2026",
+          "figure": "5,650만원",
+          "url": "https://www.moneysalary.com/salary-db/hkinon"
+        },
+        {
+          "name": "연봉인덱스(신입 3,545~5,650, 기본급 약 4,800 + 인센티브 850)",
+          "year": "2026",
+          "figure": "5,650만원",
+          "url": "https://www.yeonbongindex.com/blog/hk이노엔-연봉-1272/"
+        },
+        {
+          "name": "kkra-info 48개사 QC 연봉 비교(플랫폼 신입 초봉 4,250)",
+          "year": "2026",
+          "figure": "4,250만원",
+          "url": "https://kkra-info.tistory.com/31"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 신입사원 초봉 4,220~4,250만원 + 성과급(인센티브 약 850만원) 합산 5,000~5,700만원으로 추정. 기본급 3,500+복지포인트 300+인센티브 10%라는 현직 후기도 있음."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "보령": {
     "company": "보령",
-    "startingSalary": "약 4,500만원 (잡플래닛/현직 기준 신입 초봉 추정)",
+    "startingSalary": "약 4,900만~5,700만원 (석사 신입·기본급+성과급 추정, 2024~2026)",
     "avgSalary": "약 4,860만원 (잡플래닛 835~853건 리뷰 기준, 2026-08 조회, 최고연봉 6,329만원) ~ 7,072만~7,496만원 (잡코리아/캐치, 사업보고서 기준으로 임원·계약직 포함 추정)",
     "talentPhilosophy": "'일류 프로 전략가' 양성을 지향하며, 신뢰 역량·성과 역량·가치 역량을 기반으로 성장 가능성을 갖춘 인재. 학벌·스펙보다 실력 중시, 인재육성을 회사 발전의 가장 큰 투자로 인식 (보령 공식 채용 recruit.boryung.co.kr 기준)",
     "benefits": "복지정보 109건 등록. 경조사·건강검진·자녀 학자금 등 표준 제약사 복지 (잡플래닛 기준)",
@@ -317,11 +1594,82 @@
     "recommendTier": "B",
     "recommendReason": "자체 신약(카나브) 보유한 중견 제약사로 실력 중심 채용 문화가 강점이나, 잡플래닛 평점 3.1·연봉 수준이 업계 중위권이라 A보다 낮은 B 유지",
     "companySize": "중견기업",
-    "companySizeNote": "보령그룹 계열, 대기업집단 미지정 (그룹 자산 5조원 미만 추정)"
+    "companySizeNote": "보령그룹 계열, 대기업집단 미지정 (그룹 자산 5조원 미만 추정)",
+    "estimatedStartingSalary": 4900,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4900,
+        5700
+      ],
+      "baseRangeManwon": [
+        4300,
+        4600
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4900,
+            5700
+          ],
+          "note": "예산캠퍼스 생산, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4900,
+            5700
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5000,
+            5800
+          ],
+          "note": "중앙연구소 석사 R&D"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 4,135, 2025년 기준)",
+          "year": "2025",
+          "figure": "4,135만원",
+          "url": "https://www.jobkorea.co.kr/company/1876727/salary"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,285)",
+          "year": "2026",
+          "figure": "4,285만원",
+          "url": "https://job.jobzorro.kr/company/c/보령/"
+        },
+        {
+          "name": "비즈워치(보령 신입사원 초임 연봉 4,500만원, 2024 하반기 영업직 공채)",
+          "year": "2024",
+          "figure": "4,500만원",
+          "url": "https://news.bizwatch.co.kr/article/mobile/2024/10/02/0021"
+        },
+        {
+          "name": "rank365(대졸초임 4,093)",
+          "year": "2026",
+          "figure": "4,093만원",
+          "url": "https://rank365.co.kr/보령-연봉-대졸-초봉-실-수령액-급여-총정리/"
+        },
+        {
+          "name": "2026 제약·바이오 신입 초봉 Top30 블로그(추정 4,700~4,800)",
+          "year": "2026",
+          "figure": "4,700~4,800만원",
+          "url": "https://m.blog.naver.com/branderq/224428136905"
+        }
+      ],
+      "year": "2024~2026",
+      "note": "보령 공식 발표 4,500만원(2024 영업직 신입 기준 보도)과 플랫폼 초봉 4,093~4,285만원을 종합. 석사 기본급 4,300~4,600만원 + 성과급 합산 4,900~5,700만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "LG화학": {
     "company": "LG화학",
-    "startingSalary": "약 5,011만원 (잡플래닛/캐치 추정, 직군별 상이)",
+    "startingSalary": "약 6,500만~7,600만원 (석사 신입·기본급+성과급 추정, 2023~2026)",
     "avgSalary": "약 5,316만원 (잡플래닛 2,383건 기준) / 사람인·인크루트는 1억원 이상으로 집계 - 임원/고연차 포함 가능성 있어 신입 기준으로는 잡플래닛 수치가 더 근접",
     "talentPhilosophy": "긍정과 열정을 갖춘 사람, 실전 감각이 있는 사람, LG Way(정도경영·인화)에 걸맞은 인성을 갖춘 사람 (공식 채용 블로그/LG Way 기준)",
     "benefits": "대기업 수준 복지, 유연근무제, 거점오피스, 자녀 학자금, 기숙사/기숙사비 지원 등 (사업장별 상이)",
@@ -333,11 +1681,76 @@
     "recommendTier": "A",
     "recommendReason": "국내 최상위권 화학·배터리소재 대기업으로 안정성과 복지는 탄탄하나 보상경쟁력이 업계 최상위(S)로 보기엔 다소 아쉬움",
     "companySize": "대기업",
-    "companySizeNote": "LG그룹 계열(2026년 공시대상기업집단 4위, 자산 186.3조원) (출처: 링커리어 2026 대기업순위)"
+    "companySizeNote": "LG그룹 계열(2026년 공시대상기업집단 4위, 자산 186.3조원) (출처: 링커리어 2026 대기업순위)",
+    "estimatedStartingSalary": 6500,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        6500,
+        7600
+      ],
+      "baseRangeManwon": [
+        5300,
+        5600
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            6500,
+            7700
+          ],
+          "note": "교대·생산수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            6500,
+            7600
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            6700,
+            7800
+          ],
+          "note": "석사 2년 경력 인정, R&D 석·박사 중심"
+        }
+      },
+      "sources": [
+        {
+          "name": "인크루트(대졸초임 7,040 — 수당·상여 포함 추정)",
+          "year": "2026",
+          "figure": "7,040만원",
+          "url": "https://www.incruit.com/company/1054004/salary"
+        },
+        {
+          "name": "코멘토 현직 답변(석사 3년차 계약연봉 5천 중후반, 성과급 포함 신입 6~8천)",
+          "year": "2023",
+          "figure": "6,000~8,000만원",
+          "url": "https://comento.kr/job-questions/lg화학/모든직무/lg화학_rd_복지-468943"
+        },
+        {
+          "name": "고슴도치 보드가드 블로그(사람인 계약연봉 4,500~4,900, 자소설 초봉 5,010, 성과급 100~300%)",
+          "year": "2026",
+          "figure": "5,010만원",
+          "url": "https://bbosongah.tistory.com/57"
+        },
+        {
+          "name": "코멘토(석사 기간 2년 경력 인정)",
+          "year": "2022",
+          "figure": "석사 2년 인정",
+          "url": "https://comento.kr/job-questions/lg화학/모든직무/석사_취업시_연봉-358489"
+        }
+      ],
+      "year": "2023~2026",
+      "note": "LG화학 전체(석유화학·첨단소재·생명과학 공통 인사체계) 기준. 석사는 2년 경력으로 인정되어 기본급 5,300~5,600만원, 성과급(PS·PI 100~300%) 합산 6,500~7,600만원으로 추정. 생명과학 부문은 바이오·제약 직무로 사업부 실적에 따라 편차."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "SK디스커버리": {
     "company": "SK디스커버리",
-    "startingSalary": "약 3,608만원 (캐치 추정치, 신입 채용 자체가 매우 드묾)",
+    "startingSalary": "약 4,000만~4,900만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 9,984만원~1억원 (사람인/잡코리아/캐치) - 순수지주회사 특성상 소수 관리·투자 인력 위주 통계로 왜곡 가능성 높음",
     "talentPhilosophy": "SK그룹 공통 인재상(패기, 자발적·구성원 몰입 - SUPEX/VWBE) 적용, SK디스커버리 자체 별도 인재상 공식자료는 확인 안 됨",
     "benefits": "SK그룹 공통 복지제도 준용 추정, 구체적 자료 확인 안 됨",
@@ -349,11 +1762,58 @@
     "recommendTier": "정보부족",
     "recommendReason": "순수지주회사로 신입 채용 자체가 거의 없고 연봉 통계도 소수 관리직 기준으로 왜곡되어 일반 신입 지원자 관점에서 판단할 데이터가 부족함 (자회사인 SK케미칼·SK바이오사이언스 쪽이 실질적 채용 창구)",
     "companySize": "대기업",
-    "companySizeNote": "순수지주회사로 SK케미칼·SK가스·SK플라즈마 등을 지배. 2017년 SK㈜와 인적분할되어 지분상 별도(최창원 일가 소유)이나 SK 브랜드·거버넌스 공유. 연결매출 10조원대 규모로 자산 5조원 기준 대기업집단 요건 충족 가능성 높다고 판단했으나, 2026년 공정위 명단상 정확한 개별 지정 순위는 검색으로 확정하지 못함 — 가장 근거 있는 판단으로 '대기업' 처리 (출처: 신아일보, thebell, 나무위키) — 불확실성 있음"
+    "companySizeNote": "순수지주회사로 SK케미칼·SK가스·SK플라즈마 등을 지배. 2017년 SK㈜와 인적분할되어 지분상 별도(최창원 일가 소유)이나 SK 브랜드·거버넌스 공유. 연결매출 10조원대 규모로 자산 5조원 기준 대기업집단 요건 충족 가능성 높다고 판단했으나, 2026년 공정위 명단상 정확한 개별 지정 순위는 검색으로 확정하지 못함 — 가장 근거 있는 판단으로 '대기업' 처리 (출처: 신아일보, thebell, 나무위키) — 불확실성 있음",
+    "estimatedStartingSalary": 4000,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4000,
+        4900
+      ],
+      "baseRangeManwon": [
+        3580,
+        4000
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": null,
+        "qcAnalysis": null,
+        "rnd": {
+          "rangeManwon": [
+            4000,
+            4900
+          ],
+          "note": "지주회사로 신입 채용 자체가 드묾"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 3,584, 2025년 기준)",
+          "year": "2025",
+          "figure": "3,584만원",
+          "url": "https://www.jobkorea.co.kr/company/1569704/salary"
+        },
+        {
+          "name": "자소설닷컴(초봉 3,483, 공공데이터)",
+          "year": "2026",
+          "figure": "3,483만원",
+          "url": "https://jasoseol.com/companies/15242"
+        },
+        {
+          "name": "rank365(대졸 초봉 4,405)",
+          "year": "2026",
+          "figure": "4,405만원",
+          "url": "https://rank365.co.kr/에스케이디스커버리-연봉-대졸-신입-초봉-실-수령액/"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "순수지주회사로 신입 채용이 드물고 자료마다 3,483~4,405만원으로 편차. 성과급 포함 4,000~4,900만원으로 추정. 스캔 대상 계열사 중 실질 채용은 SK케미칼·SK바이오텍 등 사업회사 중심."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "SK바이오텍": {
     "company": "SK바이오텍",
-    "startingSalary": "정보 확인 안 됨 (신입 채용 사례 자체가 드묾, 대부분 경력 채용)",
+    "startingSalary": "약 5,500만~6,500만원 (석사 신입·기본급+성과급 추정, 2022~2026)",
     "avgSalary": "약 3,886만원~8,223만원 (출처별 편차 큼: 잡플래닛 3,886만원 133건 / 원티드 6,032만원 / 캐치 5,982만원 / 사람인 8,223만원)",
     "talentPhilosophy": "SK그룹 공통 인재상(패기, VWBE) 적용, 별도 공식 인재상 자료 확인 안 됨",
     "benefits": "SK 계열 복지 적용, 구내식당 만족도 높음(리뷰 기준), 구체적 항목은 확인 제한적",
@@ -365,11 +1825,76 @@
     "recommendTier": "B",
     "recommendReason": "SK케미칼 계열 CDMO(위탁생산) 회사로 안정성은 있으나 연봉 통계 편차가 크고 신입 공채보다 경력 위주 채용이라 신입 진입 문턱과 정보 접근성이 낮음",
     "companySize": "대기업",
-    "companySizeNote": "SK㈜ Life Science/SK팜테코 산하 CDMO 사업으로 SK그룹 소속 (출처: 업계 일반 자료 기준 판단, 개별 공정위 지정 확인은 제한적)"
+    "companySizeNote": "SK㈜ Life Science/SK팜테코 산하 CDMO 사업으로 SK그룹 소속 (출처: 업계 일반 자료 기준 판단, 개별 공정위 지정 확인은 제한적)",
+    "estimatedStartingSalary": 5500,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5500,
+        6500
+      ],
+      "baseRangeManwon": [
+        4800,
+        5400
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5600,
+            6600
+          ],
+          "note": "생산·교대수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5500,
+            6500
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5600,
+            6600
+          ],
+          "note": "R&D 신입 석사 이상 모집"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 4,867, 2022년 기준)",
+          "year": "2022",
+          "figure": "4,867만원",
+          "url": "https://www.jobkorea.co.kr/company/1448737/salary"
+        },
+        {
+          "name": "인크루트(대졸초임 5,440)",
+          "year": "2026",
+          "figure": "5,440만원",
+          "url": "https://www.incruit.com/company/1670123951/salary"
+        },
+        {
+          "name": "티스토리 블로그(기본급 4,400~4,900 + 성과급·수당 시 5,500~6,500)",
+          "year": "2026",
+          "figure": "5,500~6,500만원",
+          "url": "https://enjoymyhobbys.tistory.com/2011"
+        },
+        {
+          "name": "kkra-info 48개사 QC 연봉 비교(플랫폼 신입 초봉 4,867)",
+          "year": "2026",
+          "figure": "4,867만원",
+          "url": "https://kkra-info.tistory.com/31"
+        }
+      ],
+      "year": "2022~2026",
+      "note": "공식 초봉 미공개. 대졸 신입 초봉 4,800~5,400만원에 SK 계열 성과급을 합산한 추정 범위. 신입 R&D 공고는 석사 이상을 요구."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "SK케미칼": {
     "company": "SK케미칼",
-    "startingSalary": "약 4,119만원 (캐치/잡플래닛 추정)",
+    "startingSalary": "약 5,700만~6,600만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 4,942만원 (잡플래닛 613건 기준) / 사람인 등 일부 8,500만원대로 집계 - 신입 기준으로는 잡플래닛 수치가 더 근접",
     "talentPhilosophy": "업무적으로나 인격적으로 매일 발전하려 노력하는 '따뜻한 프로페셔널' - 하루하루 성장하고 매사에 진심을 다하는 구성원 (공식 채용 페이지 기준)",
     "benefits": "SK그룹 공통 복지 + 따뜻한 프로페셔널 컨셉의 자체 복지제도, 성과급 100~300% 수준, 정기 상여금 지급",
@@ -381,11 +1906,70 @@
     "recommendTier": "A",
     "recommendReason": "친환경소재+제약·백신 사업을 겸하는 SK 계열 중견 대기업으로 성과급·상여가 안정적이고 평균연봉도 양호하나 전반적 잡플래닛 평점(3.2)은 A grade 대기업 중 다소 낮은 편",
     "companySize": "대기업",
-    "companySizeNote": "SK디스커버리의 자회사(지분 40.79%)로 SK디스커버리 그룹 소속 (출처: 나무위키 SK디스커버리 문서) — SK바이오사이언스와 동일한 불확실성 있음"
+    "companySizeNote": "SK디스커버리의 자회사(지분 40.79%)로 SK디스커버리 그룹 소속 (출처: 나무위키 SK디스커버리 문서) — SK바이오사이언스와 동일한 불확실성 있음",
+    "estimatedStartingSalary": 5700,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5700,
+        6600
+      ],
+      "baseRangeManwon": [
+        5000,
+        5400
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5700,
+            6800
+          ],
+          "note": "교대·생산수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5700,
+            6600
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5800,
+            6700
+          ],
+          "note": "석사 학위기간 연차 인정"
+        }
+      },
+      "sources": [
+        {
+          "name": "블라인드 재직자(석사 학위기간 연차 인정, 초봉 계약 5천 초중반 예상)",
+          "year": "2025",
+          "figure": "5,000만원대 중반",
+          "url": "https://www.teamblind.com/kr/post/sk케미칼-GC-석사-초봉-궁금합니다-JoTaFuXz"
+        },
+        {
+          "name": "jobjobfire 블로그(대졸 신입 성과급 제외 약 5,000, 사원급 5,000~6,300)",
+          "year": "2026",
+          "figure": "5,000~6,300만원",
+          "url": "https://jobjobfire.com/207"
+        },
+        {
+          "name": "인크루트(대졸초임 8,100 — 수당·상여 포함 추정)",
+          "year": "2026",
+          "figure": "8,100만원",
+          "url": "https://www.incruit.com/company/212858/salary"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "SK케미칼 GC(그린케미칼) 기준 현직자 언급으로 석사 신입 계약연봉 5,000만원대 중반 추정. 성과급 포함 5,700~6,600만원. SK케미칼의 제약·바이오 부문도 같은 그룹 연봉 체계를 준용하는 것으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "삼성에피스홀딩스": {
     "company": "삼성에피스홀딩스",
-    "startingSalary": null,
+    "startingSalary": "약 5,000만~6,000만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": null,
     "talentPhilosophy": null,
     "benefits": null,
@@ -397,11 +1981,45 @@
     "recommendTier": "정보부족",
     "recommendReason": "2025년 11월 삼성바이오로직스에서 인적분할로 신설된 순수 투자지주회사(창립 10/1)로, 삼성바이오에피스 지분 100%만 보유하는 지주 기능만 수행 - 별도의 신입 채용이나 연봉/인재상 통계 자체가 존재하지 않음",
     "companySize": "대기업",
-    "companySizeNote": "삼성바이오로직스가 CDMO/바이오시밀러 사업 분리를 위해 2025.10.1 인적분할로 신설한 순수지주회사, 삼성그룹 계열 (출처: 삼성바이오로직스 공식 보도자료, 바이오스펙테이터)"
+    "companySizeNote": "삼성바이오로직스가 CDMO/바이오시밀러 사업 분리를 위해 2025.10.1 인적분할로 신설한 순수지주회사, 삼성그룹 계열 (출처: 삼성바이오로직스 공식 보도자료, 바이오스펙테이터)",
+    "estimatedStartingSalary": 5000,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5000,
+        6000
+      ],
+      "baseRangeManwon": [
+        4500,
+        5000
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": null,
+        "qcAnalysis": null,
+        "rnd": null
+      },
+      "sources": [
+        {
+          "name": "연봉티어(2025 사업보고서, 직원 9명 중 미등기임원 제외 7명 평균 8,186만원 — 전 직급 평균으로 신입 초봉 아님)",
+          "year": "2026",
+          "figure": "8,186만원(평균)",
+          "url": "https://salarytier.com/company/samseongepiseuholdingseu-01965324/"
+        },
+        {
+          "name": "삼성바이오에피스 신입 초봉(사업회사 기준, 석사 신입 7,500~8,500) 참고",
+          "year": "2026",
+          "figure": "7,500~8,500만원"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "지주회사(직원 7~9명)로 별도 신입 채용이 거의 없음. 자회사 삼성바이오에피스의 초봉 체계를 준용하되 지주사 신입은 드물어 보수적으로 5,000~6,000만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "종근당바이오": {
     "company": "종근당바이오",
-    "startingSalary": "약 4,018만원 추정 (자소설닷컴 기준, 직군별 편차 가능)",
+    "startingSalary": "약 4,800만~5,500만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 4,776만원~6,625만원 (잡플래닛 4,776만원 / 사람인 6,359만원 / 캐치 6,625만원, 출처별 산정방식 차이)",
     "talentPhilosophy": null,
     "benefits": null,
@@ -413,11 +2031,70 @@
     "recommendTier": "B",
     "recommendReason": "중견 원료의약품 제조 계열사로 안정적이나 잡플래닛 평점(2.9)이 낮고 연봉상승·복지 관련 불만이 다수 확인됨",
     "companySize": "중견기업",
-    "companySizeNote": "종근당그룹 계열이나 종근당그룹은 자산 5조원 기준의 공정위 공시대상기업집단 명단에 미포함 확인 (출처: 뉴시스 2026 대기업집단 신규지정 기사 등에서 미언급, infogoodman 2025 자산순위표 미등재)"
+    "companySizeNote": "종근당그룹 계열이나 종근당그룹은 자산 5조원 기준의 공정위 공시대상기업집단 명단에 미포함 확인 (출처: 뉴시스 2026 대기업집단 신규지정 기사 등에서 미언급, infogoodman 2025 자산순위표 미등재)",
+    "estimatedStartingSalary": 4800,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4800,
+        5500
+      ],
+      "baseRangeManwon": [
+        4400,
+        4700
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4800,
+            5400
+          ],
+          "note": "바이오생산파트(충북), 교대·생산수당 포함"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4900,
+            5500
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5000,
+            5600
+          ],
+          "note": "석사 연구직"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 4,700, 2025년 기준)",
+          "year": "2025",
+          "figure": "4,700만원",
+          "url": "https://www.jobkorea.co.kr/company/43126670/salary"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,157, 입사자 평균 5,374)",
+          "year": "2026",
+          "figure": "4,157만원",
+          "url": "https://job.jobzorro.kr/company/c/종근당바이오/"
+        },
+        {
+          "name": "잡플래닛(사용자 입력 평균연봉 4,589, 표본 315건)",
+          "year": "2026",
+          "figure": "4,589만원",
+          "url": "https://www.jobplanet.co.kr/companies/10831/salaries/종근당바이오"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 신입사원 초봉 4,700만원(잡코리아 2025) 기준, 석사 기본급 4,400~4,700만원 + 성과급 합산 4,800~5,500만원으로 추정. 생산직(고졸) 채용 비중도 큼."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "녹십자홀딩스": {
     "company": "녹십자홀딩스",
-    "startingSalary": null,
+    "startingSalary": "약 4,800만~5,600만원 (석사 신입·기본급+성과급 추정, 2026)",
     "avgSalary": "약 5,098만원~8,484만원 (잡플래닛 5,098만원 / 사람인 8,335만원 / 잡코리아 8,469만~8,484만원, 출처 간 편차 매우 큼)",
     "talentPhilosophy": null,
     "benefits": "GC녹십자그룹 공통 복지제도(GC CARE-PLUS): 웰컴박스, 멘토-멘티 프로그램, 시차출퇴근제, 복지포인트/선물, 출산 전후휴가, 스마트러닝, 전문 심리상담(멘탈케어), 원하는 지역 검진기관 정밀검진 지원 등",
@@ -429,11 +2106,52 @@
     "recommendTier": "정보부족",
     "recommendReason": "지주회사(직원 145명, 사업부문 관리 100%) 특성상 소수 임원 급여가 평균을 왜곡해 출처별 연봉 편차가 5,098만~8,484만원으로 매우 크고, 지주사 자체 신입 공채 데이터도 확인되지 않아 일반 지원자 참고용으로 부적합",
     "companySize": "중견기업",
-    "companySizeNote": "GC(녹십자)그룹 지주사이나 그룹 자산이 5조원 미만으로 공정위 공시대상기업집단 명단에 미포함 (출처: 관련 검색에서 GC그룹 대기업집단 미확인)"
+    "companySizeNote": "GC(녹십자)그룹 지주사이나 그룹 자산이 5조원 미만으로 공정위 공시대상기업집단 명단에 미포함 (출처: 관련 검색에서 GC그룹 대기업집단 미확인)",
+    "estimatedStartingSalary": 4800,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4800,
+        5600
+      ],
+      "baseRangeManwon": [
+        4300,
+        4700
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": null,
+        "qcAnalysis": null,
+        "rnd": {
+          "rangeManwon": [
+            4800,
+            5600
+          ],
+          "note": "지주회사 본사 직무 중심"
+        }
+      },
+      "sources": [
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,656)",
+          "year": "2026",
+          "figure": "4,656만원",
+          "url": "https://job.jobzorro.kr/company/c/녹십자 홀딩스/"
+        },
+        {
+          "name": "자소설닷컴(초봉 4,334, 공공데이터)",
+          "year": "2026",
+          "figure": "4,334만원",
+          "url": "https://jasoseol.com/companies/12903"
+        }
+      ],
+      "year": "2026",
+      "note": "지주회사로 채용 규모가 작음. 신입 추정 4,300~4,700만원 + 성과급 합산 4,800~5,600만원으로 추정(공식 초봉 미공개)."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "GC녹십자웰빙": {
     "company": "GC녹십자웰빙",
-    "startingSalary": "약 3,500만원 (대졸초임, 잡코리아 기업정보 기준) / 직원 증언상 3천만원대 후반이라는 의견도 있음 (블라인드/잡코리아 리뷰)",
+    "startingSalary": "약 4,300만~5,100만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 4,465만원 (잡플래닛 연봉정보 88건 기준, 2025년, 최고연봉 5,381만원)",
     "talentPhilosophy": "수평적 조직문화 속 '혁신과 협업' 지향, 연차·나이 구분 없는 3단계 역할 중심 직급(WL1~WL3) 운영, 다면진단을 통한 지속 성장 추구 (GC녹십자그룹 공식 채용사이트 인사제도 페이지 기준)",
     "benefits": "신규입사자 4개월 멘토링, 자율복장제, 시차출퇴근제(06:30~10:30), 초과근무 1.5배 보상휴가, PC-OFF 제도, 여름휴가(유급 3일+연차 2일)·연말휴가, 절대평가+목표성과급(Target Incentive) / 이외 경조금·자녀교육비·사내대출·장기근속포상·임직원 교육비·성과급·임직원 할인 등 (GC녹십자그룹 공식 채용사이트, 잡코리아 기업정보 종합)",
@@ -445,11 +2163,76 @@
     "lastUpdated": "2026-08-21",
     "note": "GC녹십자웰빙은 2019년 코스닥 상장(A234690)된 실제 제조 자회사로, 지주회사 특유의 임원 위주 연봉 왜곡 문제는 해당 없음. 다만 잡플래닛/캐치 등 일부 사이트는 접근 제한(403)으로 원문 대신 검색 스니펫에 의존했으며, 검색 중 확인된 '평균연봉 7,300만원' 등 일부 출처 불명확한 수치는 신뢰도가 낮아 제외함",
     "companySize": "중견기업",
-    "companySizeNote": "GC그룹 계열, 대기업집단 미지정 (출처: 녹십자홀딩스 항목과 동일 근거)"
+    "companySizeNote": "GC그룹 계열, 대기업집단 미지정 (출처: 녹십자홀딩스 항목과 동일 근거)",
+    "estimatedStartingSalary": 4300,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4300,
+        5100
+      ],
+      "baseRangeManwon": [
+        3600,
+        4000
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4300,
+            5100
+          ],
+          "note": "생산·교대수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4300,
+            5100
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4500,
+            5200
+          ],
+          "note": "석사 연구직"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 기업리뷰(신입사원 초봉 3,975, 성과급 100~300% 응답 64.2%)",
+          "year": "2025",
+          "figure": "3,975만원",
+          "url": "https://www.jobkorea.co.kr/Review/ServiceView?ucoNo=16153949"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,245)",
+          "year": "2026",
+          "figure": "4,245만원",
+          "url": "https://job.jobzorro.kr/company/c/녹십자웰빙/"
+        },
+        {
+          "name": "인크루트(대졸초임 3,640)",
+          "year": "2026",
+          "figure": "3,640만원",
+          "url": "https://www.incruit.com/company/1686641860/salary"
+        },
+        {
+          "name": "rank365(대졸초임 3,500)",
+          "year": "2026",
+          "figure": "3,500만원",
+          "url": "https://rank365.co.kr/녹십자웰빙-연봉-대졸-초봉-실-수령액-급여-총정리/"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 신입 초봉 3,500~4,250만원 + 성과급 합산 4,300~5,100만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "휴온스글로벌": {
     "company": "휴온스글로벌",
-    "startingSalary": "약 3,791만원 (자소설닷컴 공공데이터 기반 신입 초봉, 사이트 FAQ에는 3,792만원으로 표기)",
+    "startingSalary": "약 4,500만~5,200만원 (석사 신입·기본급+성과급 추정, 2026)",
     "avgSalary": "약 5,833만원 (자소설닷컴 공공데이터 기반). 사원수 109명 규모의 지주회사 성격 법인이라 소수 인력 기준으로 왜곡 가능",
     "talentPhilosophy": "휴온스그룹 공통 인재상 준용: 미래형 인재, 창의적 인재, 인간적 인재. 휴온스글로벌 자체 별도 인재상은 확인 불가 (기존 휴온스 항목의 그룹 공식 인재상 참고)",
     "benefits": "직원 대출 지원, 주택 지원 대출, 사택/기숙사 운영 및 지원, 통근버스, 자녀 학자금, 선택적 복리후생, 자사 제품 직원 할인, 건강검진(본인/배우자), 불임부부 지원, 재택근무·탄력근무, 대학원/유학 지원, 식대포인트, 인센티브/성과급 (잡플래닛 복지 항목 기준, 복지 평점 3.5점·후기 62건)",
@@ -461,11 +2244,58 @@
     "recommendTier": "B",
     "recommendReason": "휴온스그룹 지주 성격으로 연봉 통계가 소수 인력 기준이며, 잡플래닛 평점 2.4(122건)로 업계 하위권이라 B",
     "companySize": "중견기업",
-    "companySizeNote": "휴온스그룹은 2026년 공정위 공시대상기업집단(102개) 신규 지정 11개 목록(라인, 한국교직원공제회, 웅진, 쉴더스, 대명화학, 토스, 한국콜마, 희성, 오리온, QCP, 일진글로벌)에 없고 자소설닷컴에도 중견기업으로 표기. 전체 102개 명단 원문은 직접 확인하지 못해 불확실성 있음 (출처: 다음뉴스 2026-04-29 공시대상기업집단 지정 기사, 자소설닷컴)"
+    "companySizeNote": "휴온스그룹은 2026년 공정위 공시대상기업집단(102개) 신규 지정 11개 목록(라인, 한국교직원공제회, 웅진, 쉴더스, 대명화학, 토스, 한국콜마, 희성, 오리온, QCP, 일진글로벌)에 없고 자소설닷컴에도 중견기업으로 표기. 전체 102개 명단 원문은 직접 확인하지 못해 불확실성 있음 (출처: 다음뉴스 2026-04-29 공시대상기업집단 지정 기사, 자소설닷컴)",
+    "estimatedStartingSalary": 4500,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4500,
+        5200
+      ],
+      "baseRangeManwon": [
+        4100,
+        4400
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": null,
+        "qcAnalysis": null,
+        "rnd": {
+          "rangeManwon": [
+            4500,
+            5200
+          ],
+          "note": "지주회사·본사 직무"
+        }
+      },
+      "sources": [
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,285)",
+          "year": "2026",
+          "figure": "4,285만원",
+          "url": "https://job.jobzorro.kr/company/c/휴온스글로벌/"
+        },
+        {
+          "name": "잡 트렌드(공시 평균 6,195 기준 신입~2년 4,182~5,111)",
+          "year": "2026",
+          "figure": "4,182~5,111만원",
+          "url": "https://www.jobs-trend.com/company/2NOb2pImLGc/"
+        },
+        {
+          "name": "자소설닷컴(초봉 3,791, 공공데이터)",
+          "year": "2026",
+          "figure": "3,791만원",
+          "url": "https://jasoseol.com/companies/15242"
+        }
+      ],
+      "year": "2026",
+      "note": "공식 초봉 미공개. 신입 3,791~4,285만원 + 성과급 합산 4,500~5,200만원으로 추정. 직원 121명 규모 지주회사."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "휴온스바이오파마": {
     "company": "휴온스바이오파마",
-    "startingSalary": "확인 불가 (자소설닷컴·잡플래닛·캐치 어디에서도 법인별 수치 확인 못함. 참고: 모회사 휴온스 신입 초봉 4,040만원, 자소설닷컴)",
+    "startingSalary": "약 4,400만~5,000만원 (석사 신입·기본급+성과급 추정, 2022~2026)",
     "avgSalary": "확인 불가 (법인별 수치 없음. 참고: 모회사 휴온스 평균 5,826만원, 자소설닷컴)",
     "talentPhilosophy": "휴온스그룹 공통 인재상 준용: 미래형 인재, 창의적 인재, 인간적 인재. 법인 자체 인재상은 확인 불가",
     "benefits": "확인 불가 (법인별 복지 자료 없음. 그룹 공통 복지는 휴온스 항목 참고)",
@@ -477,11 +2307,76 @@
     "recommendTier": "정보부족",
     "recommendReason": "법인별 연봉·평점 자료가 없어 판단 불가. 매출 373억원 규모의 소규모 법인이며 모회사 휴온스 평점은 2.6으로 낮음",
     "companySize": "중견기업",
-    "companySizeNote": "휴온스그룹 계열, 2026년 공정위 공시대상기업집단 신규 지정 목록에 없음 (출처: 다음뉴스 2026-04-29 기사, 휴온스글로벌 항목과 동일 근거)"
+    "companySizeNote": "휴온스그룹 계열, 2026년 공정위 공시대상기업집단 신규 지정 목록에 없음 (출처: 다음뉴스 2026-04-29 기사, 휴온스글로벌 항목과 동일 근거)",
+    "estimatedStartingSalary": 4400,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4400,
+        5000
+      ],
+      "baseRangeManwon": [
+        4000,
+        4300
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4400,
+            5000
+          ],
+          "note": "제천 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4400,
+            5000
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4500,
+            5100
+          ],
+          "note": "석사 연구직"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 3,300, 2022년 기준)",
+          "year": "2022",
+          "figure": "3,300만원",
+          "url": "https://www.jobkorea.co.kr/company/48228358/salary"
+        },
+        {
+          "name": "자소설닷컴(초봉 4,117, 공공데이터)",
+          "year": "2026",
+          "figure": "4,117만원",
+          "url": "https://jasoseol.com/companies/14447"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,327)",
+          "year": "2026",
+          "figure": "4,327만원",
+          "url": "https://job.jobzorro.kr/company/c/휴온스바이오파마/"
+        },
+        {
+          "name": "잡플래닛(사용자 입력 평균 4,715, 30건 — 표본 적음)",
+          "year": "2026",
+          "figure": "4,715만원",
+          "url": "https://www.jobplanet.co.kr/companies/404339/salaries/휴온스바이오파마"
+        }
+      ],
+      "year": "2022~2026",
+      "note": "공식 초봉 미공개. 신입 3,300~4,327만원으로 자료가 갈리며, 석사 가산 반영 + 성과급 합산 4,400~5,000만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "휴온스엔": {
     "company": "휴온스엔",
-    "startingSalary": "확인 불가 (법인별 수치 확인 못함. 참고: 모회사 휴온스 신입 초봉 4,040만원, 자소설닷컴)",
+    "startingSalary": "약 4,300만~4,900만원 (석사 신입·기본급+성과급 추정, 2026)",
     "avgSalary": "확인 불가 (법인별 수치 없음)",
     "talentPhilosophy": "휴온스그룹 공통 인재상 준용: 미래형 인재, 창의적 인재, 인간적 인재. 법인 자체 인재상은 확인 불가",
     "benefits": "확인 불가 (법인별 복지 자료 없음)",
@@ -493,11 +2388,70 @@
     "recommendTier": "정보부족",
     "recommendReason": "법인별 연봉·평점 자료가 전혀 없어 등급 판단 불가. 식품·건기식 제조로 제약 R&D 직무와는 성격이 다름",
     "companySize": "중견기업",
-    "companySizeNote": "휴온스그룹 계열, 2026년 공정위 공시대상기업집단 신규 지정 목록에 없음 (출처: 다음뉴스 2026-04-29 기사, 휴온스글로벌 항목과 동일 근거)"
+    "companySizeNote": "휴온스그룹 계열, 2026년 공정위 공시대상기업집단 신규 지정 목록에 없음 (출처: 다음뉴스 2026-04-29 기사, 휴온스글로벌 항목과 동일 근거)",
+    "estimatedStartingSalary": 4300,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4300,
+        4900
+      ],
+      "baseRangeManwon": [
+        3950,
+        4200
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4300,
+            4900
+          ],
+          "note": "횡성·진천 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4300,
+            4900
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4400,
+            5000
+          ],
+          "note": "연구직"
+        }
+      },
+      "sources": [
+        {
+          "name": "인크루트(대졸초임 3,950)",
+          "year": "2026",
+          "figure": "3,950만원",
+          "url": "https://www.incruit.com/company/16241753/salary"
+        },
+        {
+          "name": "오픈샐러리(초임연봉 3,950, 공공데이터)",
+          "year": "2026",
+          "figure": "3,950만원",
+          "url": "https://www.opensalary.com/company/?c=2279201"
+        },
+        {
+          "name": "잡플래닛(사용자 입력 평균 3,840, 2건)",
+          "year": "2026",
+          "figure": "3,840만원",
+          "url": "https://www.jobplanet.co.kr/companies/478310/salaries/휴온스엔"
+        }
+      ],
+      "year": "2026",
+      "note": "공식 초봉 미공개. 대졸 초임 3,950만원 + 성과급을 합산해 4,300~4,900만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "휴온스메디텍": {
     "company": "휴온스메디텍",
-    "startingSalary": "확인 불가 (자소설닷컴 '아직 수집 중' 표시. 참고: 모회사 휴온스 신입 초봉 4,040만원)",
+    "startingSalary": "약 4,200만~4,800만원 (석사 신입·기본급+성과급 추정, 2019~2026)",
     "avgSalary": "확인 불가 (자소설닷컴 '아직 수집 중' 표시)",
     "talentPhilosophy": "휴온스그룹 공통 인재상 준용: 미래형 인재, 창의적 인재, 인간적 인재. 법인 자체 인재상은 확인 불가",
     "benefits": "확인 불가 (법인별 복지 자료 없음)",
@@ -509,11 +2463,70 @@
     "recommendTier": "정보부족",
     "recommendReason": "연봉·평점 자료 부재로 판단 불가. 소규모 의료기기 법인(150명)이며 모회사 휴온스 평점 2.6 수준",
     "companySize": "중견기업",
-    "companySizeNote": "휴온스그룹 계열(자소설닷컴에도 중견기업 표기), 2026년 공정위 공시대상기업집단 신규 지정 목록에 없음 (출처: 자소설닷컴, 다음뉴스 2026-04-29 기사)"
+    "companySizeNote": "휴온스그룹 계열(자소설닷컴에도 중견기업 표기), 2026년 공정위 공시대상기업집단 신규 지정 목록에 없음 (출처: 자소설닷컴, 다음뉴스 2026-04-29 기사)",
+    "estimatedStartingSalary": 4200,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4200,
+        4800
+      ],
+      "baseRangeManwon": [
+        3700,
+        4000
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4200,
+            4800
+          ],
+          "note": "생산·교대수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4200,
+            4800
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": null
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 3,300, 2019년 기준)",
+          "year": "2019",
+          "figure": "3,300만원",
+          "url": "https://www.jobkorea.co.kr/company/16153284/salary"
+        },
+        {
+          "name": "인크루트(대졸초임 3,690)",
+          "year": "2026",
+          "figure": "3,690만원",
+          "url": "https://www.incruit.com/company/516075/salary/"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 3,809)",
+          "year": "2026",
+          "figure": "3,809만원",
+          "url": "https://job.jobzorro.kr/company/c/휴온스메디텍/"
+        },
+        {
+          "name": "잡플래닛(사용자 입력 평균 4,041, 37건)",
+          "year": "2026",
+          "figure": "4,041만원",
+          "url": "https://www.jobplanet.co.kr/companies/169893/salaries/휴온스메디텍"
+        }
+      ],
+      "year": "2019~2026",
+      "note": "공식 초봉 미공개. 신입 초봉 3,300~3,809만원 + 성과급 합산 4,200~4,800만원으로 추정. 제품영업·생산 중심."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "보령바이오파마": {
     "company": "보령바이오파마",
-    "startingSalary": "약 3,964만원 (자소설닷컴 공공데이터 기반 신입 초봉, 월 약 330만원 수준)",
+    "startingSalary": "약 4,600만~5,300만원 (석사 신입·기본급+성과급 추정, 2026)",
     "avgSalary": "약 5,921만원 (자소설닷컴 공공데이터 기반, 평균 월급 약 493만원, 사원수 246명)",
     "talentPhilosophy": "보령그룹 공통 인재상 준용: '일류 프로 전략가' 양성, 신뢰·성과·가치 역량 기반의 성장 가능성 있는 인재, 학벌·스펙보다 실력 중시 (기존 보령 항목의 공식 채용 recruit.boryung.co.kr 기준). 보령바이오파마 자체 별도 인재상은 확인 불가",
     "benefits": "확인 불가 (잡플래닛 복지 페이지 접근 불가). 보령그룹 공통 복지는 기존 보령 항목 참고",
@@ -525,11 +2538,70 @@
     "recommendTier": "B",
     "recommendReason": "보령그룹 계열 백신·진단 전문 중견 법인으로 안정성은 있으나 신입 초봉 약 3,964만원으로 4천 미만이고 평점 자료도 확인되지 않아 B (경계선 초봉 기준 유의)",
     "companySize": "중견기업",
-    "companySizeNote": "보령그룹 계열, 2026년 공정위 공시대상기업집단 신규 지정 목록에 없고 자소설닷컴에도 중견기업 표기 (출처: 다음뉴스 2026-04-29 기사, 자소설닷컴, 기존 보령 항목)"
+    "companySizeNote": "보령그룹 계열, 2026년 공정위 공시대상기업집단 신규 지정 목록에 없고 자소설닷컴에도 중견기업 표기 (출처: 다음뉴스 2026-04-29 기사, 자소설닷컴, 기존 보령 항목)",
+    "estimatedStartingSalary": 4600,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4600,
+        5300
+      ],
+      "baseRangeManwon": [
+        4100,
+        4400
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4600,
+            5300
+          ],
+          "note": "공장 생산, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4600,
+            5300
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4700,
+            5400
+          ],
+          "note": "석사 연구직"
+        }
+      },
+      "sources": [
+        {
+          "name": "인크루트(대졸초임 4,050)",
+          "year": "2026",
+          "figure": "4,050만원",
+          "url": "https://www.incruit.com/company/1683702789/salary"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,546)",
+          "year": "2026",
+          "figure": "4,546만원",
+          "url": "https://job.jobzorro.kr/company/c/보령바이오파마/"
+        },
+        {
+          "name": "잡플래닛(사용자 입력 평균 4,532, 176건)",
+          "year": "2026",
+          "figure": "4,532만원",
+          "url": "https://www.jobplanet.co.kr/companies/90201/salaries/보령바이오파마"
+        }
+      ],
+      "year": "2026",
+      "note": "공식 초봉 미공개. 신입 초봉 4,050~4,546만원 + 성과급 합산 4,600~5,300만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "SD바이오센서": {
     "company": "SD바이오센서",
-    "startingSalary": "약 4,064만원 (자소설닷컴, 공공데이터 기반 추정치)",
+    "startingSalary": "약 5,100만~5,800만원 (석사 신입 공식 공고 확인·성과급 포함 상단은 추정, 2025~2026)",
     "avgSalary": "약 5,955만원 (자소설닷컴, 공공데이터 기반 추정치)",
     "talentPhilosophy": "확인 불가 (공식 채용 페이지 접근 못함, 자소설닷컴 페이지에도 인재상 없음)",
     "benefits": "확인 불가 (잡플래닛 접근 차단으로 세부 복지 확인 못함)",
@@ -541,11 +2613,76 @@
     "recommendTier": "A",
     "recommendReason": "상장 진단기기 기업으로 초봉 4천만원 초반 수준이나 평판 데이터를 확인하지 못해 잠정 A. 평점 확인 후 재조정 필요",
     "companySize": "중견기업",
-    "companySizeNote": "2026년 공시대상기업집단 지정 현황 기사(뉴시스·한경·데일리안 등 확인 가능분)에서 SD바이오센서 그룹 언급 없음. 전체 지정 목록 원문은 확인하지 못함 (잠정 판단)"
+    "companySizeNote": "2026년 공시대상기업집단 지정 현황 기사(뉴시스·한경·데일리안 등 확인 가능분)에서 SD바이오센서 그룹 언급 없음. 전체 지정 목록 원문은 확인하지 못함 (잠정 판단)",
+    "estimatedStartingSalary": 5100,
+    "estimatedStartingSalaryStatus": "확인",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5100,
+        5800
+      ],
+      "baseRangeManwon": [
+        5000,
+        5100
+      ],
+      "status": "확인",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4600,
+            5300
+          ],
+          "note": "생산직은 별도 기준으로 추정"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4900,
+            5600
+          ],
+          "note": "석사 초임 5,000 이상 공고 기준"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5100,
+            5800
+          ],
+          "note": "석사 연구원 초임 5,100만원 공고 명시(석사 기간 2년 경력 인정)"
+        }
+      },
+      "sources": [
+        {
+          "name": "SD바이오센서 채용공고·서울대 생명과학부 공지(석사 연구원 초임 5,100만원, 석사 기간 경력 2년 인정)",
+          "year": "2025",
+          "figure": "5,100만원",
+          "url": "https://biosci.snu.ac.kr/board/job-openings?bbsidx=24364&bm=v&page=1"
+        },
+        {
+          "name": "캐치 채용공고(2026.12 분자진단 개발 연구원, 석사↑, 연봉 5,000만원 이상)",
+          "year": "2026",
+          "figure": "5,000만원 이상",
+          "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585911"
+        },
+        {
+          "name": "인비온 채용공고(2026.08 CGMS 센서·물질 개발자, 연구원(석사) 5,000만원 이상)",
+          "year": "2026",
+          "figure": "5,000만원 이상",
+          "url": "https://www.invione.com/jobs/recruitment/open/detail/174916"
+        },
+        {
+          "name": "자소설닷컴(초봉 4,064, 공공데이터)",
+          "year": "2026",
+          "figure": "4,064만원"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 채용공고에 '석사 연구원 초임 5,100만원'(2025), '연구직(석사) 5,000만원 이상'(2026)이 명시되어 기본급 하한이 확인됨. 성과급 포함 5,100~5,800만원으로 추정. 석사 기간은 경력 2년으로 인정.",
+      "statusNote": "공식 채용공고 '석사 연구원 초임 5,100만원'(2025)·'연구직(석사) 5,000만원 이상'(2026) 확인. 성과급 포함 상단은 추정"
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "아이센스": {
     "company": "아이센스",
-    "startingSalary": "확인 불가",
+    "startingSalary": "약 4,000만~4,700만원 (석사 신입·기본급+성과급 추정, 2026)",
     "avgSalary": "확인 불가",
     "talentPhilosophy": "확인 불가 (공식 채용 페이지 미확인)",
     "benefits": "확인 불가 (잡플래닛 복지 페이지 접근 차단)",
@@ -557,11 +2694,70 @@
     "recommendTier": "정보부족",
     "recommendReason": "연봉·평판 데이터를 확인하지 못해 판단 불가",
     "companySize": "중견기업",
-    "companySizeNote": "2026년 공시대상기업집단 지정 현황 기사에서 아이센스 언급 없음. 전체 목록 원문은 확인하지 못함 (잠정 판단)"
+    "companySizeNote": "2026년 공시대상기업집단 지정 현황 기사에서 아이센스 언급 없음. 전체 목록 원문은 확인하지 못함 (잠정 판단)",
+    "estimatedStartingSalary": 4000,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4000,
+        4700
+      ],
+      "baseRangeManwon": [
+        3500,
+        4000
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4000,
+            4700
+          ],
+          "note": "원주 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4000,
+            4700
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4100,
+            4800
+          ],
+          "note": "석사 연구직"
+        }
+      },
+      "sources": [
+        {
+          "name": "인크루트(대졸초임 3,222)",
+          "year": "2026",
+          "figure": "3,222만원",
+          "url": "https://www.incruit.com/company/1076957/salary"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,480, 생산직 비중 40%)",
+          "year": "2026",
+          "figure": "4,480만원",
+          "url": "https://job.jobzorro.kr/company/c/아이센스/"
+        },
+        {
+          "name": "사람인 채용공고(2026.03 수시채용, 신입 내규 신입연봉 책정)",
+          "year": "2026",
+          "figure": "면접 후 결정",
+          "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=53260230"
+        }
+      ],
+      "year": "2026",
+      "note": "공식 초봉 미공개. 대졸 초임 3,222만원(인크루트)과 신입 추정 4,480만원(조로)을 종합해 4,000~4,700만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "동국제약": {
     "company": "동국제약",
-    "startingSalary": "약 4,028만원 (자소설닷컴 공공데이터 추정). 데일리팜 2024-04 기사에서도 대졸 신입 계약연봉 4,000만원대로 보도",
+    "startingSalary": "약 4,700만~5,400만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 5,903만원 (자소설닷컴, 공공데이터 기반 추정치)",
     "talentPhilosophy": "확인 불가 (공식 홈페이지 인재상 페이지 미확인)",
     "benefits": "하계·추석 기본급 20%, 설날 30% 특별상여, 우수 성과자 유급휴가(최대 3일)+포상금(최대 800만원), 장기근속자 유급휴가(최대 5일)+포상금(최대 600만원), 연말 단체휴가, 출산·육아 지원(출산축하금, 자녀 학자금, 육아기 단축근무), 종합검진, 단체상해보험, 선택적 복리후생, 교육·동호회 지원, 영업·마케팅 분기 인센티브 및 경영성과급 (데일리팜 2024-04 기준)",
@@ -573,11 +2769,76 @@
     "recommendTier": "A",
     "recommendReason": "상장 중견 제약사로 초봉 4천만원대 + 복지 제도 구체적. 평점 미확인이라 S는 보류",
     "companySize": "중견기업",
-    "companySizeNote": "2026년 공시대상기업집단 지정 현황 기사에서 동국제약(동국제약그룹) 언급 없음. 전체 목록 원문은 확인하지 못함 (잠정 판단)"
+    "companySizeNote": "2026년 공시대상기업집단 지정 현황 기사에서 동국제약(동국제약그룹) 언급 없음. 전체 목록 원문은 확인하지 못함 (잠정 판단)",
+    "estimatedStartingSalary": 4700,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4700,
+        5400
+      ],
+      "baseRangeManwon": [
+        4200,
+        4500
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4700,
+            5400
+          ],
+          "note": "진천 생산본부, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4700,
+            5400
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4800,
+            5500
+          ],
+          "note": "중앙연구소 석사 R&D"
+        }
+      },
+      "sources": [
+        {
+          "name": "rank365(대졸초임 4,300)",
+          "year": "2026",
+          "figure": "4,300만원",
+          "url": "https://rank365.co.kr/동국제약-연봉-대졸-신입-초봉-실-수령액은-얼마/"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,253)",
+          "year": "2026",
+          "figure": "4,253만원",
+          "url": "https://job.jobzorro.kr/company/c/동국제약/"
+        },
+        {
+          "name": "2026 제약·바이오 신입 초봉 Top30 블로그(추정 4,500~4,600)",
+          "year": "2026",
+          "figure": "4,500~4,600만원",
+          "url": "https://m.blog.naver.com/branderq/224428136905"
+        },
+        {
+          "name": "코멘토(석사는 학사보다 2년 경력 인정)",
+          "year": "2021",
+          "figure": "석사 2년 인정",
+          "url": "https://comento.kr/job-questions/동국제약/연구·실험·기술/제약회사에서_연구직_등_석사이상_지원가능한_직무가_학사이상_지원가능한_직무보다_연봉이_더_높은가요-266206"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 대졸초임 4,000만원대~4,500만원 + 성과급 합산 4,700~5,400만원으로 추정. 석사는 2년 경력 인정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "제일약품": {
     "company": "제일약품",
-    "startingSalary": "약 4,011만원 (자소설닷컴, 공공데이터 기반 추정치)",
+    "startingSalary": "약 4,600만~5,300만원 (석사 신입·기본급+성과급 추정, 2026)",
     "avgSalary": "약 5,899만원 (자소설닷컴, 공공데이터 기반 추정치)",
     "talentPhilosophy": "확인 불가 (공식 홈페이지 인재상 미확인)",
     "benefits": "확인 불가 (접근 가능한 출처 없음)",
@@ -589,11 +2850,76 @@
     "recommendTier": "B",
     "recommendReason": "초봉 4천만원 경계선 수준, 평판·복지 데이터 미확인으로 보수적으로 B",
     "companySize": "중견기업",
-    "companySizeNote": "제일약품은 제일파마홀딩스 계열. 2026년 공시대상기업집단 지정 현황 기사에서 언급 없음. 전체 목록 원문은 확인하지 못함 (잠정 판단)"
+    "companySizeNote": "제일약품은 제일파마홀딩스 계열. 2026년 공시대상기업집단 지정 현황 기사에서 언급 없음. 전체 목록 원문은 확인하지 못함 (잠정 판단)",
+    "estimatedStartingSalary": 4600,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4600,
+        5300
+      ],
+      "baseRangeManwon": [
+        4100,
+        4400
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4600,
+            5300
+          ],
+          "note": "주사제·고형제 생산, 수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4600,
+            5300
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4700,
+            5400
+          ],
+          "note": "혁신신약 약리 석사 이상 신입"
+        }
+      },
+      "sources": [
+        {
+          "name": "rank365(신입 초봉 4,200, 대졸초임 3,700)",
+          "year": "2026",
+          "figure": "4,200만원",
+          "url": "https://rank365.co.kr/제일약품㈜-연봉-대졸-신입-초봉-실-수령액은-얼마/"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,031)",
+          "year": "2026",
+          "figure": "4,031만원",
+          "url": "https://job.jobzorro.kr/company/c/제일약품/"
+        },
+        {
+          "name": "인크루트(대졸초임 3,480)",
+          "year": "2026",
+          "figure": "3,480만원",
+          "url": "https://www.incruit.com/company/1691361599/salary"
+        },
+        {
+          "name": "Pre:View 채용공고(2026.12 제일약품 혁신신약 약리 석사 이상 신입)",
+          "year": "2026",
+          "figure": "회사 내규",
+          "url": "https://pre-view.me/jobs/jeil-pharm-2026-12"
+        }
+      ],
+      "year": "2026",
+      "note": "공식 초봉 미공개. 신입 초봉 3,480~4,300만원 + 성과급 합산 4,600~5,300만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "코오롱생명과학": {
     "company": "코오롱생명과학",
-    "startingSalary": "확인 불가 (자소설닷컴에 신입 연봉 정보 수집 중으로만 표기)",
+    "startingSalary": "약 4,600만~5,300만원 (석사 신입·기본급+성과급 추정, 2022~2026)",
     "avgSalary": "약 5,929만원 (자소설닷컴, 공공데이터 기반 추정치)",
     "talentPhilosophy": "확인 불가 (코오롱그룹 공통 인재상 여부도 미확인)",
     "benefits": "확인 불가 (접근 가능한 출처 없음)",
@@ -605,11 +2931,70 @@
     "recommendTier": "B",
     "recommendReason": "코오롱그룹 계열 안정성은 있으나 초봉·평점 미확인, 평균연봉도 추정치 수준이라 보수적으로 B",
     "companySize": "대기업",
-    "companySizeNote": "코오롱그룹 계열 (2026년 지정 순위·자산은 확인 못함, 기존 지정 이력 기반 잠정 판단. 원문 확인 필요)"
+    "companySizeNote": "코오롱그룹 계열 (2026년 지정 순위·자산은 확인 못함, 기존 지정 이력 기반 잠정 판단. 원문 확인 필요)",
+    "estimatedStartingSalary": 4600,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4600,
+        5300
+      ],
+      "baseRangeManwon": [
+        4000,
+        4400
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4600,
+            5300
+          ],
+          "note": "음성·오송 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4600,
+            5300
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4700,
+            5400
+          ],
+          "note": "석사 연구직"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 4,098, 2022년 기준)",
+          "year": "2022",
+          "figure": "4,098만원",
+          "url": "https://www.jobkorea.co.kr/company/1756272/salary"
+        },
+        {
+          "name": "인크루트(대졸초임 3,890)",
+          "year": "2026",
+          "figure": "3,890만원",
+          "url": "https://www.incruit.com/company/1045008/salary"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,085)",
+          "year": "2026",
+          "figure": "4,085만원",
+          "url": "https://job.jobzorro.kr/company/c/코오롱생명과학/"
+        }
+      ],
+      "year": "2022~2026",
+      "note": "공식 초봉 미공개. 신입 초봉 3,890~4,098만원 + 성과급 합산 4,600~5,300만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "휴젤": {
     "company": "휴젤",
-    "startingSalary": "약 3,907만원 (자소설닷컴 추정치)",
+    "startingSalary": "약 5,200만~5,900만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 5,951만원 (자소설닷컴) ~ 6,478만원 (인크루트 표기)",
     "talentPhilosophy": "확인 불가 (자소설닷컴·인크루트 기업정보에 인재상 없음, 공식 홈페이지 미확인)",
     "benefits": "확인 불가 (잡플래닛 복지 페이지 접속 실패, 인크루트·자소설닷컴에 항목 없음)",
@@ -621,11 +3006,76 @@
     "recommendTier": "B",
     "recommendReason": "보툴리눔 톡신 분야 상장 중견 제약사로 안정성은 있으나 초봉 추정 3,907만원, 평균 약 6,000만원대로 A 대비 낮고 평판 데이터 확인 불가",
     "companySize": "중견기업",
-    "companySizeNote": "2026년 공정위 공시대상기업집단 지정 현황(102개 집단, 2026-04-29 발표) 보도에서 휴젤 및 소속 그룹 언급 없음. 전체 명단은 직접 확인하지 못함. 자소설닷컴 기업형태 '중견기업' 표기 참고"
+    "companySizeNote": "2026년 공정위 공시대상기업집단 지정 현황(102개 집단, 2026-04-29 발표) 보도에서 휴젤 및 소속 그룹 언급 없음. 전체 명단은 직접 확인하지 못함. 자소설닷컴 기업형태 '중견기업' 표기 참고",
+    "estimatedStartingSalary": 5200,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5200,
+        5900
+      ],
+      "baseRangeManwon": [
+        4600,
+        4900
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5200,
+            5900
+          ],
+          "note": "춘천·원창 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5200,
+            5900
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5300,
+            6000
+          ],
+          "note": "석사 R&D"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 4,500, 2025년 기준)",
+          "year": "2025",
+          "figure": "4,500만원",
+          "url": "https://www.jobkorea.co.kr/company/16151785/salary"
+        },
+        {
+          "name": "인크루트(대졸초임 3,980)",
+          "year": "2026",
+          "figure": "3,980만원",
+          "url": "https://www.incruit.com/company/6237376/salary"
+        },
+        {
+          "name": "머니샐러리(신입 기본급 4,800 + 평균 인센티브 900)",
+          "year": "2026",
+          "figure": "5,700만원",
+          "url": "https://www.moneysalary.com/salary-db/hugel"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,126)",
+          "year": "2026",
+          "figure": "4,126만원",
+          "url": "https://job.jobzorro.kr/company/c/휴젤/"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 신입사원 초봉 4,500만원(잡코리아)~4,000만원대 + 성과급 합산 5,200~5,900만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "안국약품": {
     "company": "안국약품",
-    "startingSalary": "약 3,521만원 (자소설닷컴 추정치)",
+    "startingSalary": "약 4,200만~4,900만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 5,417만원 (자소설닷컴)",
     "talentPhilosophy": "확인 불가 (검색 결과에서 공식 인재상 확인 안 됨)",
     "benefits": "장기근속 포상(5/10/20/30년 황금열쇠), 경조금 최대 100만원·유급 경조휴가 최대 5일, 동호회 지원, 부서별 교육예산, 배우자 출산휴가 10일 유급, 임신·육아 유연근무와 유급 수유시간, 출산축하금, 대학 학자금, 영업·마케팅 인센티브, 내근직 cheer-Up 인센티브 (데일리팜 2024-07 기사 기준)",
@@ -637,11 +3087,76 @@
     "recommendTier": "B",
     "recommendReason": "중견 제약사로 복지 제도는 갖췄으나 초봉 약 3,500만원, 평균 약 5,400만원으로 낮은 편이고 평판·근속 지표도 부진",
     "companySize": "중견기업",
-    "companySizeNote": "2026년 공정위 공시대상기업집단 지정 보도에서 안국약품 및 소속 그룹 언급 없음. 전체 명단은 직접 확인하지 못함. 자소설닷컴 기업형태 '중견기업' 표기 참고"
+    "companySizeNote": "2026년 공정위 공시대상기업집단 지정 보도에서 안국약품 및 소속 그룹 언급 없음. 전체 명단은 직접 확인하지 못함. 자소설닷컴 기업형태 '중견기업' 표기 참고",
+    "estimatedStartingSalary": 4200,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4200,
+        4900
+      ],
+      "baseRangeManwon": [
+        3700,
+        4100
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4200,
+            4900
+          ],
+          "note": "안성 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4200,
+            4900
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4300,
+            5000
+          ],
+          "note": "석사 연구직"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 4,160, 2025년 기준)",
+          "year": "2025",
+          "figure": "4,160만원",
+          "url": "https://www.jobkorea.co.kr/company/1751150/salary"
+        },
+        {
+          "name": "인크루트(대졸초임 3,030)",
+          "year": "2026",
+          "figure": "3,030만원",
+          "url": "https://www.incruit.com/company/1686223876/salary"
+        },
+        {
+          "name": "rank365(대졸초임 3,169)",
+          "year": "2026",
+          "figure": "3,169만원",
+          "url": "https://rank365.co.kr/안국약품-연봉-대졸-신입-초봉-실-수령액은-얼마/"
+        },
+        {
+          "name": "2026 제약·바이오 신입 초봉 Top30 블로그(추정 4,300~4,400)",
+          "year": "2026",
+          "figure": "4,300~4,400만원",
+          "url": "https://m.blog.naver.com/branderq/224428136905"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 신입 초봉 3,030~4,160만원으로 출처 편차가 크며, 성과급 포함 4,200~4,900만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "삼진제약": {
     "company": "삼진제약",
-    "startingSalary": "약 4,451만원 (자소설닷컴 추정치)",
+    "startingSalary": "약 5,600만~6,300만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 6,847만원 (자소설닷컴) ~ 8,189만원 (인크루트 표기). 데일리팜은 8,000만원 이상으로 보도(2025년 기준 추정)",
     "talentPhilosophy": "확인 불가 (자소설닷컴·인크루트에 인재상 없음, 공식 홈페이지 미확인)",
     "benefits": "건강검진 지원, 무료진료 지정병원, 의료비·체력단련비, 경조사 지원금, 통신비, 명절선물·귀향비, 자사제품 할인, 자녀 학자금, 콘도·휴양시설, 통근버스, 주차 지원, 야근·특근 수당, 인센티브, 퇴직연금, 장기근속 포상, 식사·구내식당, 어린이집 지원, 대학원·어학·자격증 지원 등 총 45개 (잡플래닛 복지 페이지, 복지 평점 3.5점 / 74건). 인크루트 배지 '복지 끝판왕', '주거 고민 NO'(직원대출·주택자금·사원아파트)",
@@ -653,11 +3168,76 @@
     "recommendTier": "A",
     "recommendReason": "5개사 중 초봉(약 4,450만원)·평균연봉(약 7,000~8,000만원대)·근속연수(12.2년)가 가장 우수하고 복지 항목 풍부. 다만 잡플래닛 3.1로 평판은 평범",
     "companySize": "중견기업",
-    "companySizeNote": "2026년 공정위 공시대상기업집단 지정 보도에서 삼진제약 및 소속 그룹 언급 없음. 전체 명단은 직접 확인하지 못함. 자소설닷컴 기업형태 '중견기업' 표기 참고"
+    "companySizeNote": "2026년 공정위 공시대상기업집단 지정 보도에서 삼진제약 및 소속 그룹 언급 없음. 전체 명단은 직접 확인하지 못함. 자소설닷컴 기업형태 '중견기업' 표기 참고",
+    "estimatedStartingSalary": 5600,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5600,
+        6300
+      ],
+      "baseRangeManwon": [
+        5000,
+        5400
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5600,
+            6300
+          ],
+          "note": "마포·화성 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5600,
+            6300
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5700,
+            6400
+          ],
+          "note": "연구소 석사 R&D"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 4,087, 2025년 기준)",
+          "year": "2025",
+          "figure": "4,087만원",
+          "url": "https://www.jobkorea.co.kr/company/1396412/salary"
+        },
+        {
+          "name": "인크루트(대졸초임 5,210)",
+          "year": "2026",
+          "figure": "5,210만원",
+          "url": "https://www.incruit.com/company/123564/salary"
+        },
+        {
+          "name": "rank365(대졸초임 5,500)",
+          "year": "2026",
+          "figure": "5,500만원",
+          "url": "https://rank365.co.kr/삼진제약㈜-연봉-대졸-초봉-실-수령액-급여-총정리/"
+        },
+        {
+          "name": "스레드 정리(삼진제약 연봉 4,800 + α, 호봉제)",
+          "year": "2025",
+          "figure": "4,800만원+α",
+          "url": "https://www.threads.com/@operator24hr/post/DKcF8HJTTlj/"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 호봉제로 신입 4,800~5,500만원, 석사 가산 반영 기본급 5,000~5,400만원 + 성과급 합산 5,600~6,300만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "신풍제약": {
     "company": "신풍제약",
-    "startingSalary": "약 4,011만원 (자소설닷컴 추정치)",
+    "startingSalary": "약 4,800만~5,500만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 6,172만원 (자소설닷컴) ~ 6,715만원 (인크루트 표기)",
     "talentPhilosophy": "확인 불가 (인크루트 공고·자소설닷컴에 인재상 없음)",
     "benefits": "주5일, 반차, 리프레시 휴가, 여름휴가, 보건휴가, 육아휴직·남성 출산휴가, 자기개발·직무교육·도서구입비·사내 외국어교육, 인센티브, 우수사원·장기근속 포상, 직원대출, 대학 학자금, 차량유류비, 건강검진, 경조사 지원, 명절선물, 회사 전용 사옥 (인크루트 2026-10 공고 기재 기준)",
@@ -669,11 +3249,76 @@
     "recommendTier": "B",
     "recommendReason": "상장 중견 제약사로 안정성은 있으나 초봉 약 4,000만원, 평균 6,000만원대로 A 대비 낮고 평판 데이터 확인 불가",
     "companySize": "중견기업",
-    "companySizeNote": "2026년 공정위 공시대상기업집단 지정 보도에서 신풍제약 및 소속 그룹 언급 없음. 전체 명단은 직접 확인하지 못함. 자소설닷컴 기업형태 '중견기업' 표기 참고"
+    "companySizeNote": "2026년 공정위 공시대상기업집단 지정 보도에서 신풍제약 및 소속 그룹 언급 없음. 전체 명단은 직접 확인하지 못함. 자소설닷컴 기업형태 '중견기업' 표기 참고",
+    "estimatedStartingSalary": 4800,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4800,
+        5500
+      ],
+      "baseRangeManwon": [
+        4200,
+        4500
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4600,
+            5300
+          ],
+          "note": "안산 API생산팀: 대졸 1년차 3,600→1년 후 4,600 이상 공고 명시"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4800,
+            5500
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4900,
+            5600
+          ],
+          "note": "연구본부 합성·제제연구 석사 이상 신입"
+        }
+      },
+      "sources": [
+        {
+          "name": "인크루트(대졸초임 4,580)",
+          "year": "2026",
+          "figure": "4,580만원",
+          "url": "https://www.incruit.com/company/190467/salary"
+        },
+        {
+          "name": "디맨드 채용공고(신풍제약 API생산팀 신입: 대졸 1년차 3,600 → 1년 후 4,600 이상)",
+          "year": "2026",
+          "figure": "3,600→4,600만원",
+          "url": "https://www.dmand.co.kr/jd/detail/229480"
+        },
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 2,880, 2025년 — 생산직 포함)",
+          "year": "2025",
+          "figure": "2,880만원",
+          "url": "https://www.jobkorea.co.kr/company/1405936/salary"
+        },
+        {
+          "name": "오픈샐러리 채용공고(연구본부 합성·제제연구 석사↑ 신입)",
+          "year": "2026",
+          "figure": "초임 4,580만원",
+          "url": "https://www.opensalary.com/company/?c=1391296"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 대졸 초임 4,580만원(인크루트)과 생산직 공고(대졸 1년차 3,600→1년 후 4,600 이상)를 종합. 석사 연구직 기본급 4,200~4,500만원 + 성과급 합산 4,800~5,500만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "부광약품": {
     "company": "부광약품",
-    "startingSalary": "확인 불가 (자소설닷컴에 신입 연봉 수집 중으로 표기)",
+    "startingSalary": "약 4,300만~5,000만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 5,241만원 (자소설닷컴, 공공데이터 기준)",
     "talentPhilosophy": "열정(Passion): 맡은 업무에 역량을 쏟는 적극적 인재 / 품성(Personality): 바른 인품을 갖춘 인재 / 창의성(Creative): 새로운 일에 도전하는 인재 / 합리성(Reasonable): 논리적·과학적으로 계획하고 행동하는 인재 (인비온 공고에 기재된 회사 인재상)",
     "benefits": "임직원 상해보험, 가족돌봄휴가, 공동연차일, 대출·자녀 학자금, 출산·초등 입학 축하금, 누진제 퇴직금, 영업직 성과 인센티브, 장기근속·우수직원 포상, 복지포인트, 종합건강검진, 경조사 지원, e-러닝, 콘도 이용·할인, 본사·안산공장 구내식당, 안산공장 사택, 통근버스, 건강관리실, 유연근로시간제(본사·영업), EAP (인비온 공고 기재 기준)",
@@ -685,11 +3330,76 @@
     "recommendTier": "B",
     "recommendReason": "상장 중견 제약사로 복지 제도는 충실하나 평균연봉 약 5,200만원으로 낮고 초봉·평판 확인 불가",
     "companySize": "중견기업",
-    "companySizeNote": "2026년 공정위 공시대상기업집단 지정 보도에서 부광약품 및 소속 그룹 언급 없음. 전체 102개 집단 명단은 직접 확인하지 못함. 자소설닷컴은 '대기업'으로 표기하나 공정위 지정 근거는 확인 못함"
+    "companySizeNote": "2026년 공정위 공시대상기업집단 지정 보도에서 부광약품 및 소속 그룹 언급 없음. 전체 102개 집단 명단은 직접 확인하지 못함. 자소설닷컴은 '대기업'으로 표기하나 공정위 지정 근거는 확인 못함",
+    "estimatedStartingSalary": 4300,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4300,
+        5000
+      ],
+      "baseRangeManwon": [
+        3600,
+        4000
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4300,
+            5000
+          ],
+          "note": "안산 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4300,
+            5000
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4400,
+            5100
+          ],
+          "note": "석사 연구직"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 3,975, 2025년 기준)",
+          "year": "2025",
+          "figure": "3,975만원",
+          "url": "https://www.jobkorea.co.kr/company/1351952/salary"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 3,503)",
+          "year": "2026",
+          "figure": "3,503만원",
+          "url": "https://job.jobzorro.kr/company/c/부광약품/"
+        },
+        {
+          "name": "인크루트(대졸초임 3,470)",
+          "year": "2026",
+          "figure": "3,470만원",
+          "url": "https://www.incruit.com/company/1685032094/salary"
+        },
+        {
+          "name": "2026 제약·바이오 신입 초봉 Top30 블로그(추정 4,300~4,400)",
+          "year": "2026",
+          "figure": "4,300~4,400만원",
+          "url": "https://m.blog.naver.com/branderq/224428136905"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 신입 초봉 3,470~3,975만원 + 성과급 합산 4,300~5,000만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "명인제약": {
     "company": "명인제약",
-    "startingSalary": "약 4,425만원 (자소설닷컴, 공공데이터 기반 초봉) / 회장 발언 기준 대졸 초임 5,616만원, 주임 6,156만원, 대리 6,750만원 (데일리팜 2025-09-16, 면허수당 등 별도)",
+    "startingSalary": "약 5,200만~5,800만원 (석사 신입 공식 공고 확인·성과급 포함 상단은 추정, 2026)",
     "avgSalary": "약 6,484만원 (자소설닷컴, 공공데이터 기반)",
     "talentPhilosophy": "확인 불가 (공식 인재상 페이지 접근/확인 못함). 2025-09 IPO 간담회에서 우수 인재 확보와 글로벌 확장을 상장 목적으로 언급",
     "benefits": "5년마다 전 직원 여행(2025년 창립 40주년 크루즈), 매년 7월 1일 급여 인상, 면허수당(약사, 석박사 등), 내부 영업인력 직접 영업(CSO 미사용), 배당성향 약 20% (데일리팜 기사 기준). 잡플래닛 복지 세부 항목은 접근 실패로 확인 불가",
@@ -701,11 +3411,71 @@
     "recommendTier": "A",
     "recommendReason": "초봉·평균연봉이 중견 제약 중 상위권이고 상장 추진 중이나, 평점과 인재상을 확인하지 못해 잠정 판단",
     "companySize": "중견기업",
-    "companySizeNote": "2026년 공정위 공시대상기업집단(자산 5조원 이상, 102개) 대상 그룹이 아닌 것으로 판단(자산 규모상 해당 없음 추정, 지정 목록 전문은 직접 확인 못함). 자소설닷컴 기업형태 중견기업"
+    "companySizeNote": "2026년 공정위 공시대상기업집단(자산 5조원 이상, 102개) 대상 그룹이 아닌 것으로 판단(자산 규모상 해당 없음 추정, 지정 목록 전문은 직접 확인 못함). 자소설닷컴 기업형태 중견기업",
+    "estimatedStartingSalary": 5200,
+    "estimatedStartingSalaryStatus": "확인",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5200,
+        5800
+      ],
+      "baseRangeManwon": [
+        5180,
+        5500
+      ],
+      "status": "확인",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5200,
+            5700
+          ],
+          "note": "화성 KGMP공장, 대졸 초임 5,184 기준"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5200,
+            5800
+          ],
+          "note": "대졸 초임 5,184 + 석사수당 별도"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5300,
+            5900
+          ],
+          "note": "석·박사 수당 별도 지급"
+        }
+      },
+      "sources": [
+        {
+          "name": "명인제약 공식 급여수준(2026년 7월 기준 대졸사원 초임 연봉 51,840,000원, 주임 5,832만·대리 6,372만, 퇴직금·석박사 수당 별도)",
+          "year": "2026",
+          "figure": "5,184만원",
+          "url": "https://roadaily.co.kr/myung-in-pharm-recruitment-nov-14-2026-no-open-notice/"
+        },
+        {
+          "name": "고용24 채용공고(2026 하반기: 대졸 초임 5,814만원, 전문대졸 5,004만원, 퇴직금 별도)",
+          "year": "2026",
+          "figure": "5,814만원",
+          "url": "https://ctelab.kr/job/work24-open-181397/"
+        },
+        {
+          "name": "잡코리아 기업리뷰(신입사원 초봉 5,004, 성과급 0회 응답 66.6%)",
+          "year": "2026",
+          "figure": "5,004만원",
+          "url": "https://www.jobkorea.co.kr/review/serviceview?ucoNo=1712420"
+        }
+      ],
+      "year": "2026",
+      "note": "명인제약이 급여수준 페이지에 대졸 초임 5,184만원(2026-07)을 공개하며 석·박사 수당 별도. 성과급은 통상 지급되지 않는 편(응답 66.6% 0회)이라 총액 5,200~5,800만원으로 추정.",
+      "statusNote": "공식 급여수준 페이지 '대졸사원 초임 51,840,000원'(2026-07) 확인. 석·박사 수당 별도, 성과급 포함 상단은 추정"
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "대원제약": {
     "company": "대원제약",
-    "startingSalary": "약 4,437만원 (자소설닷컴, 공공데이터 기반 초봉)",
+    "startingSalary": "약 5,400만~6,100만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 6,501만원 (자소설닷컴) / 5,008만원 (잡플래닛 586건, 최고 6,719만원)",
     "talentPhilosophy": "확인 불가 (공식 인재상 페이지 확인 못함)",
     "benefits": "잡플래닛 등록 복지 64개 항목(지원제도, 연차/휴가, 교통/출퇴근, 교육/자기계발, 의료/건강, 급여/보상, 근무환경 분야), 본인 학자금 지원과 자기계발비 지원 사용 사례 언급. 세부 항목 명칭은 확인 못함",
@@ -717,11 +3487,76 @@
     "recommendTier": "B",
     "recommendReason": "연봉은 중견 제약 중간 수준이고 잡플래닛 평점 3.0으로 A 대비 평판이 낮음",
     "companySize": "중견기업",
-    "companySizeNote": "2026년 공정위 공시대상기업집단(자산 5조원 이상) 대상 그룹이 아닌 것으로 판단(자산 규모상 해당 없음 추정, 지정 목록 전문은 직접 확인 못함). 자소설닷컴 기업형태 중견기업"
+    "companySizeNote": "2026년 공정위 공시대상기업집단(자산 5조원 이상) 대상 그룹이 아닌 것으로 판단(자산 규모상 해당 없음 추정, 지정 목록 전문은 직접 확인 못함). 자소설닷컴 기업형태 중견기업",
+    "estimatedStartingSalary": 5400,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5400,
+        6100
+      ],
+      "baseRangeManwon": [
+        4900,
+        5200
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5400,
+            6100
+          ],
+          "note": "음성 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5400,
+            6100
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5500,
+            6200
+          ],
+          "note": "석사 연구직"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 4,833, 2025년 기준)",
+          "year": "2025",
+          "figure": "4,833만원",
+          "url": "https://www.jobkorea.co.kr/company/1479003/salary"
+        },
+        {
+          "name": "인크루트(대졸초임 5,360)",
+          "year": "2026",
+          "figure": "5,360만원",
+          "url": "https://www.incruit.com/company/24513895/salary"
+        },
+        {
+          "name": "kkra-info 48개사 QC 연봉 비교(플랫폼 신입 초봉 5,000)",
+          "year": "2026",
+          "figure": "5,000만원",
+          "url": "https://kkra-info.tistory.com/31"
+        },
+        {
+          "name": "2026 제약·바이오 신입 초봉 Top30 블로그(추정 4,400~4,500)",
+          "year": "2026",
+          "figure": "4,400~4,500만원",
+          "url": "https://m.blog.naver.com/branderq/224428136905"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 신입사원 초봉 4,833~5,360만원 + 성과급 합산 5,400~6,100만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "종근당건강": {
     "company": "종근당건강",
-    "startingSalary": "약 4,310만원 (자소설닷컴, 공공데이터 기반 초봉)",
+    "startingSalary": "약 5,000만~5,700만원 (석사 신입·기본급+성과급 추정, 2026)",
     "avgSalary": "약 6,630만원 (자소설닷컴)",
     "talentPhilosophy": "확인 불가 (공식 인재상 페이지 확인 못함)",
     "benefits": "잡플래닛 복지 54개 항목, 복지 평점 3.8 (99건). 건강검진, 사내 병원, 자녀 학자금, 사택/기숙사, 통근버스, 자율·탄력 근무, 재택근무, 성과급, 장기근속 휴가, 자기계발비, 대학원·유학 지원, 구내식당 등",
@@ -733,11 +3568,70 @@
     "recommendTier": "B",
     "recommendReason": "연봉은 중견 수준 상위이고 복지 평점은 양호(3.8)하나 전체 평점과 인재상을 확인하지 못해 A로 올리지 않음",
     "companySize": "중견기업",
-    "companySizeNote": "종근당그룹은 2026년 공정위 공시대상기업집단(자산 5조원 이상) 대상이 아닌 것으로 판단(자산 규모상 해당 없음 추정, 지정 목록 전문은 직접 확인 못함). 자소설닷컴 기업형태 중견기업"
+    "companySizeNote": "종근당그룹은 2026년 공정위 공시대상기업집단(자산 5조원 이상) 대상이 아닌 것으로 판단(자산 규모상 해당 없음 추정, 지정 목록 전문은 직접 확인 못함). 자소설닷컴 기업형태 중견기업",
+    "estimatedStartingSalary": 5000,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5000,
+        5700
+      ],
+      "baseRangeManwon": [
+        4500,
+        4900
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5000,
+            5700
+          ],
+          "note": "공장 생산, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5000,
+            5700
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5100,
+            5800
+          ],
+          "note": "건강기능식품 R&D 석사"
+        }
+      },
+      "sources": [
+        {
+          "name": "인크루트(대졸초임 5,560)",
+          "year": "2026",
+          "figure": "5,560만원",
+          "url": "https://www.incruit.com/company/1564151/salary"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,454)",
+          "year": "2026",
+          "figure": "4,454만원",
+          "url": "https://job.jobzorro.kr/company/c/종근당건강/"
+        },
+        {
+          "name": "rank365(대졸초임 4,450)",
+          "year": "2026",
+          "figure": "4,450만원",
+          "url": "https://rank365.co.kr/종근당건강-연봉-대졸-신입-초봉-실-수령액은-얼마/"
+        }
+      ],
+      "year": "2026",
+      "note": "공식 초봉 미공개. 신입 초봉 4,450~5,560만원 + 성과급 합산 5,000~5,700만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "셀트리온스킨큐어": {
     "company": "셀트리온스킨큐어",
-    "startingSalary": "약 4,000만원 (자소설닷컴)",
+    "startingSalary": "약 4,300만~4,900만원 (석사 신입·기본급+성과급 추정, 2022~2026)",
     "avgSalary": "약 5,367만원 (자소설닷컴, 월 약 447만원)",
     "talentPhilosophy": "개별 인재상 확인 불가. 셀트리온그룹 공통 인재상(창의성, 원칙준수, 도전정신, 세계제일주의)은 셀트리온 항목 참고",
     "benefits": "확인 불가 (자소설닷컴·검색 결과에 복지 정보 없음)",
@@ -749,11 +3643,70 @@
     "recommendTier": "B",
     "recommendReason": "셀트리온그룹 계열 안정성은 있으나 소규모 법인이고 초봉 약 4,000만원 수준에 평판 데이터가 없음",
     "companySize": "대기업",
-    "companySizeNote": "셀트리온그룹 계열사로 그룹과 함께 공시대상기업집단에 소속(셀트리온 항목과 동일 근거: 2025~2026년 공정위 지정). 자소설닷컴 기업형태 대기업. 법인 단독 지정은 아니고 그룹 소속 기준"
+    "companySizeNote": "셀트리온그룹 계열사로 그룹과 함께 공시대상기업집단에 소속(셀트리온 항목과 동일 근거: 2025~2026년 공정위 지정). 자소설닷컴 기업형태 대기업. 법인 단독 지정은 아니고 그룹 소속 기준",
+    "estimatedStartingSalary": 4300,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4300,
+        4900
+      ],
+      "baseRangeManwon": [
+        3800,
+        4200
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4300,
+            4900
+          ],
+          "note": "생산·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4300,
+            4900
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4400,
+            5000
+          ],
+          "note": "화장품 R&D"
+        }
+      },
+      "sources": [
+        {
+          "name": "인크루트(대졸초임 4,200)",
+          "year": "2026",
+          "figure": "4,200만원",
+          "url": "https://www.incruit.com/company/1677360001/salary"
+        },
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 3,300, 2022년 기준)",
+          "year": "2022",
+          "figure": "3,300만원",
+          "url": "https://www.jobkorea.co.kr/company/44210262/salary"
+        },
+        {
+          "name": "K-비즈인(2025 사업보고서 평균 4,947, 직원 106명)",
+          "year": "2026",
+          "figure": "4,947만원(평균)",
+          "url": "https://kbizin.com/company/00394583"
+        }
+      ],
+      "year": "2022~2026",
+      "note": "공식 초봉 미공개. 신입 초봉 3,300~4,200만원 + 성과급 합산 4,300~4,900만원으로 추정. 셀트리온그룹 화장품 계열사."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "일동제약": {
     "company": "일동제약",
-    "startingSalary": "약 4,912만원 (자소설닷컴, 공공데이터 기반 초봉)",
+    "startingSalary": "약 5,300만~5,900만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 7,082만원 (자소설닷컴)",
     "talentPhilosophy": "확인 불가 (공식 인재상 페이지 확인 못함)",
     "benefits": "확인 불가 (잡플래닛 복지 페이지 접근 실패)",
@@ -765,11 +3718,76 @@
     "recommendTier": "A",
     "recommendReason": "이번 조사 5곳 중 초봉·평균연봉이 가장 높고 상장 중견 제약사이나, 평판 데이터를 확인하지 못해 잠정 판단",
     "companySize": "중견기업",
-    "companySizeNote": "일동제약 소속 그룹은 2026년 공정위 공시대상기업집단(자산 5조원 이상) 대상이 아닌 것으로 판단(자산 규모상 해당 없음 추정, 지정 목록 전문은 직접 확인 못함). 자소설닷컴 기업형태 중견기업"
+    "companySizeNote": "일동제약 소속 그룹은 2026년 공정위 공시대상기업집단(자산 5조원 이상) 대상이 아닌 것으로 판단(자산 규모상 해당 없음 추정, 지정 목록 전문은 직접 확인 못함). 자소설닷컴 기업형태 중견기업",
+    "estimatedStartingSalary": 5300,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5300,
+        5900
+      ],
+      "baseRangeManwon": [
+        4900,
+        5200
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5300,
+            5900
+          ],
+          "note": "오송 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5300,
+            5900
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5400,
+            6000
+          ],
+          "note": "분석연구 석사 이상 신입 채용"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 5,023, 2025년 기준)",
+          "year": "2025",
+          "figure": "5,023만원",
+          "url": "https://www.jobkorea.co.kr/company/42174636/salary"
+        },
+        {
+          "name": "rank365(대졸초임 4,975)",
+          "year": "2026",
+          "figure": "4,975만원",
+          "url": "https://rank365.co.kr/일동제약-연봉-대졸-초봉-실-수령액-급여-총정리/"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,567)",
+          "year": "2026",
+          "figure": "4,567만원",
+          "url": "https://job.jobzorro.kr/company/c/일동제약/"
+        },
+        {
+          "name": "사람인 채용공고(2026년 6월 분석연구 수시, 석사 이상 신입)",
+          "year": "2026",
+          "figure": "면접 후 결정",
+          "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=54278930"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 신입사원 초봉 4,975~5,023만원(잡코리아·rank365) + 성과급 합산 5,300~5,900만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "GC녹십자그룹": {
     "company": "GC녹십자그룹",
-    "startingSalary": "약 3,353만원 (잡코리아 2025년 기준 신입사원 초봉; 직군·고용형태별 상이)",
+    "startingSalary": "약 4,200만~4,900만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 7,323만원 (잡코리아 2025년 기준, 계약직 포함·임원 제외) / 약 7,300만원 (GC 지속가능경영보고서 2024년 GC녹십자 임직원 1인당 평균 임금)",
     "talentPhilosophy": "GC의 미션인 인류의 건강한 삶에 기여하고, 창의·도전, 봉사·배려, 정도·투명, 인간존중의 핵심가치를 실천하며 직무전문성을 갖춘 인재 (GC 공식 채용·그룹 소개)",
     "benefits": "출퇴근 셔틀버스·무상 주차, 사내 카페·휴게공간, 사내 병원·건강검진, 직장어린이집, 구내식당, 주택자금·학자금 지원, PC-off·보상휴가, 유연근무 및 교육·학위 지원 등 (GC녹십자 공식 복리후생·2026 지속가능경영보고서)",
@@ -781,11 +3799,69 @@
     "companySizeNote": "2025년 공정거래위원회 공시대상기업집단 92개 공개 목록에서 GC녹십자그룹은 확인되지 않아 본 프로젝트 기준으로 중견기업 분류 (공정위 2025년 지정 결과 및 중견기업 범위 해설 자료 기준)",
     "source": "GC 공식 그룹 소개 https://recruit.gccorp.com/kor/about/introduction; GC녹십자 공식 채용·G Culture https://recruit.gccorp.com/kor/culture/edu/gc-biopharma; GC녹십자 공식 복리후생 https://recruit.gccorp.com/kor/culture/benefits/gc-biopharma; 잡코리아 연봉 https://www.jobkorea.co.kr/company/1963426/Salary; GC 2026 지속가능경영보고서 https://m.gccorp.com/eng/pdf/GC_Sustainability_Report_2026_kor.pdf; 공정위 지정 현황 요약 https://www.mme.or.kr/download/2026%EB%85%84_%EC%A4%91%EA%B2%AC%EA%B8%B0%EC%97%85_%EB%B2%94%EC%9C%84%ED%95%B4%EC%84%A4.pdf",
     "lastUpdated": "2026-12-04",
-    "note": "GC녹십자그룹은 그룹 단위로 조사했으며 연봉 수치는 핵심 법인인 GC녹십자 자료다. 그룹 전체 평균으로 오인하지 않도록 주의. 문화 평점은 확인 불가."
+    "note": "GC녹십자그룹은 그룹 단위로 조사했으며 연봉 수치는 핵심 법인인 GC녹십자 자료다. 그룹 전체 평균으로 오인하지 않도록 주의. 문화 평점은 확인 불가.",
+    "estimatedStartingSalary": 4200,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4200,
+        4900
+      ],
+      "baseRangeManwon": [
+        3600,
+        4000
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4200,
+            4900
+          ],
+          "note": "생산·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4200,
+            4900
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4300,
+            5000
+          ],
+          "note": "석사 R&D"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 기업리뷰·기업정보(GC녹십자 신입사원 초봉 3,227, 2025)",
+          "year": "2025",
+          "figure": "3,227만원",
+          "url": "https://www.jobkorea.co.kr/Review/ServiceView?ucoNo=1963426"
+        },
+        {
+          "name": "인크루트(녹십자 대졸초임 3,910)",
+          "year": "2026",
+          "figure": "3,910만원",
+          "url": "https://www.incruit.com/company/2909249/salary"
+        },
+        {
+          "name": "기존 companies.json 조사(잡코리아 2025 기준 신입 초봉 3,353)",
+          "year": "2025",
+          "figure": "3,353만원"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "그룹 차원의 별도 초봉 공시는 없고 주력 계열사 녹십자 기준 신입 초봉 3,227~3,910만원. 석사 기본급 3,600~4,000만원 + 성과급 합산 4,200~4,900만원으로 추정. 계열사별(GC녹십자·GC셀·GC녹십자웰빙 등) 수치는 각 항목 참조."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "이연제약": {
     "company": "이연제약",
-    "startingSalary": "약 3,500만~3,514만원 (잡코리아 기업정보·연봉 페이지, 2025~2026 표시 기준; 직무별 상이)",
+    "startingSalary": "약 4,300만~5,000만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 7,636만원 (잡코리아·사람인 2025년 추정, 계약직 포함·임원 제외) / 8,667만원 (인크루트 2024년 공시자료 기반)",
     "talentPhilosophy": "BEST REYON: 바이오·케미칼 의약품 전문성, 환자 건강에 기여하는 책임감, 신뢰받는 제약기업을 지향하며 주인의식·도전정신·커뮤니케이션·고객지향을 실천하는 인재 (이연제약 공식 기업이념/비전)",
     "benefits": "채용·복리후생의 공식 세부 목록은 제한적으로 확인됨. 잡플래닛·블라인드 리뷰에서 공장 기준 중식·석식, 기숙사, 여름휴가 언급이 확인되나 전사 공통 적용 여부는 확인 불가.",
@@ -797,11 +3873,70 @@
     "companySizeNote": "잡코리아 기업정보가 중견기업으로 분류하며, 2025년 공정위 공시대상기업집단 공개 목록에서 이연그룹은 확인되지 않음",
     "source": "이연제약 공식 기업이념/비전 https://www.reyonpharm.co.kr/koMobile/about/vision.do; 이연제약 공식 윤리경영 https://www.reyonpharm.co.kr/ko/about/anticorruption01.do; 잡코리아 기업정보 https://www.jobkorea.co.kr/Company/1482845/Info; 잡코리아 연봉 https://www.jobkorea.co.kr/company/1482845/salary; 사람인 연봉 https://www.saramin.co.kr/zf_user/salaries/total-salary/view?csn=dVlMWUIvQWtEQUhqbUNWZ1Z2ZHZ0Zz09; 인크루트 연봉 https://www.incruit.com/company/375516/salary; 블라인드 리뷰 https://www.teamblind.com/kr/company/%EC%9D%B4%EC%97%B0%EC%A0%9C%EC%95%BD/reviews",
     "lastUpdated": "2026-12-04",
-    "note": "연봉 출처별 집계 기준과 기준연도가 달라 범위로 기록함. 공식 홈페이지에서 복리후생의 전사 세부목록은 확인하지 못함."
+    "note": "연봉 출처별 집계 기준과 기준연도가 달라 범위로 기록함. 공식 홈페이지에서 복리후생의 전사 세부목록은 확인하지 못함.",
+    "estimatedStartingSalary": 4300,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4300,
+        5000
+      ],
+      "baseRangeManwon": [
+        3700,
+        4100
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4300,
+            5000
+          ],
+          "note": "충주 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4300,
+            5000
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4400,
+            5100
+          ],
+          "note": "석사 연구직"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 3,500, 2025년 기준)",
+          "year": "2025",
+          "figure": "3,500만원",
+          "url": "https://www.jobkorea.co.kr/company/1482845/salary"
+        },
+        {
+          "name": "인크루트(대졸 초봉 4천만원대, 평균 8,667)",
+          "year": "2026",
+          "figure": "4,000만원대",
+          "url": "https://lab.incruit.com/inc/14254/salary"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 3,985)",
+          "year": "2026",
+          "figure": "3,985만원",
+          "url": "https://job.jobzorro.kr/company/c/이연제약/"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 신입 초봉 3,500~4,100만원 + 성과급 합산 4,300~5,000만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "바이넥스": {
     "company": "바이넥스",
-    "startingSalary": "약 2,620만원 (인크루트 대졸초임연봉, 2024년 자료; 직무·사업장별 상이)",
+    "startingSalary": "약 3,800만~4,400만원 (석사 신입·기본급+성과급 추정, 2021~2026)",
     "avgSalary": "약 4,902만~4,938만원 (인크루트 2024년 평균연봉 및 2025년 사업보고서 기반 자료)",
     "talentPhilosophy": "자기 분야의 전문성과 책임감을 갖추고, 열린 사고와 올바른 마인드로 소통·협력해 공동 목표를 달성하는 인재 (바이넥스 공식 인재상)",
     "benefits": "경조사·휴가 지원, 건강검진, 우수·장기근속 포상, 명절·직원 선물, 콘도·기숙사, 사이버연수원, 사내동호회 지원 (바이넥스 공식 복리후생)",
@@ -813,11 +3948,76 @@
     "companySizeNote": "2025년 공정위 공시대상기업집단 공개 목록에서 바이넥스 소속 그룹은 확인되지 않으며, 코스닥 상장 개별 중견기업으로 분류",
     "source": "바이넥스 공식 인재상 https://www.bi-nex.com/recruitmentInfomation/idealTalent; 바이넥스 공식 복리후생 https://www.bi-nex.com/recruitmentInfomation/benefits; 인크루트 연봉 https://www.incruit.com/company/6456697/salary; 사업보고서 기반 평균연봉 https://salary.classup.io/company/053030; 잡플래닛 리뷰 https://www.jobplanet.co.kr/companies/76293/reviews/%EB%B0%94%EC%9D%B4%EB%84%A5%EC%8A%A4; 블라인드 리뷰 https://www.teamblind.com/kr/company/%EB%B0%94%EC%9D%B4%EB%84%A5%EC%8A%A4/reviews",
     "lastUpdated": "2026-12-04",
-    "note": "초봉은 인크루트 대졸초임 자료 기준으로 4천만원 미만이며, 프로젝트의 대시보드 분류 규칙 적용 시 low-salary 후보가 될 수 있음."
+    "note": "초봉은 인크루트 대졸초임 자료 기준으로 4천만원 미만이며, 프로젝트의 대시보드 분류 규칙 적용 시 low-salary 후보가 될 수 있음.",
+    "estimatedStartingSalary": 3800,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        3800,
+        4400
+      ],
+      "baseRangeManwon": [
+        3300,
+        3700
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            3800,
+            4400
+          ],
+          "note": "송도·제천 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            3800,
+            4400
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            3900,
+            4500
+          ],
+          "note": "석사 연구직"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 3,928, 2021년 기준)",
+          "year": "2021",
+          "figure": "3,928만원",
+          "url": "https://www.jobkorea.co.kr/company/1570208/salary"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 3,278)",
+          "year": "2026",
+          "figure": "3,278만원",
+          "url": "https://job.jobzorro.kr/company/c/바이넥스/"
+        },
+        {
+          "name": "rank365(대졸초임 3,000, 평균 4,720)",
+          "year": "2026",
+          "figure": "3,000만원",
+          "url": "https://rank365.co.kr/바이넥스-연봉-대졸-신입-초봉-실-수령액은-얼마/"
+        },
+        {
+          "name": "인크루트(신입 3,000, 평균 4,902)",
+          "year": "2026",
+          "figure": "3,000만원",
+          "url": "https://lab.incruit.com/inc/171641/salary"
+        }
+      ],
+      "year": "2021~2026",
+      "note": "공식 초봉 미공개. 대졸 초임 3,000~3,900만원 + 성과급 합산 3,800~4,400만원으로 추정. 업계 하위권 수준."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "JW중외제약": {
     "company": "JW중외제약",
-    "startingSalary": "확인 불가 (신입 초봉 공개 자료 못 찾음)",
+    "startingSalary": "약 5,000만~5,700만원 (석사 신입·기본급+성과급 추정, 2019~2026)",
     "avgSalary": "블라인드 연봉정보 전체 직군 중앙값 5,159만원 (블라인드 연봉정보, 범위 2,606만~9,491만원, 2026-12-14 조회, 전 연차 포함)",
     "talentPhilosophy": "확인 불가",
     "benefits": "JW 공고 기준: 퇴직금 누진제(5년 근무 시 1년 가산), 직원 대출, 자녀 학자금, 단체상해보험, 리조트 회원권, 자기개발 교육",
@@ -829,11 +4029,76 @@
     "recommendTier": "정보부족",
     "recommendReason": "초봉·인재상 확인 불가, 추후 company-profiler로 보강 필요",
     "companySize": "확인 불가",
-    "companySizeNote": "공정위 대기업집단 지정 여부 직접 확인 못함"
+    "companySizeNote": "공정위 대기업집단 지정 여부 직접 확인 못함",
+    "estimatedStartingSalary": 5000,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5000,
+        5700
+      ],
+      "baseRangeManwon": [
+        4500,
+        4800
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5000,
+            5700
+          ],
+          "note": "당진·시화 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5000,
+            5700
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5100,
+            5800
+          ],
+          "note": "신약·제제연구센터, 석사 이상 모집"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 4,534, 2025년 기준)",
+          "year": "2025",
+          "figure": "4,534만원",
+          "url": "https://www.jobkorea.co.kr/company/1904742/salary"
+        },
+        {
+          "name": "코멘토 JW그룹 채용설명회(신입 연봉 4,150, 연구직 석사 이상)",
+          "year": "2019",
+          "figure": "4,150만원",
+          "url": "https://comento.kr/job-questions/jw/제약/jw-181689"
+        },
+        {
+          "name": "2026 제약·바이오 신입 초봉 Top30 블로그(추정 4,600~4,800)",
+          "year": "2026",
+          "figure": "4,600~4,800만원",
+          "url": "https://m.blog.naver.com/branderq/224428136905"
+        },
+        {
+          "name": "kkra-info 48개사 QC 연봉 비교(플랫폼 신입 초봉 4,534)",
+          "year": "2026",
+          "figure": "4,534만원",
+          "url": "https://kkra-info.tistory.com/31"
+        }
+      ],
+      "year": "2019~2026",
+      "note": "공식 초봉 미공개. 호봉제로 신입 초봉 4,150~4,800만원, 석사 연구직 가산 반영 시 기본급 4,500~4,800만원 + 성과급 합산 5,000~5,700만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "JW생명과학": {
     "company": "JW생명과학",
-    "startingSalary": "확인 불가 (신입 초봉 공개 자료 못 찾음)",
+    "startingSalary": "약 4,000만~4,600만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "블라인드 연봉정보 전체 직군 중앙값 확인 불가 (블라인드 페이지 없음) (JW중외제약 계열, 2026-12-14 조회, 전 연차 포함)",
     "talentPhilosophy": "확인 불가",
     "benefits": "JW 공고 기준: 퇴직금 누진제(5년 근무 시 1년 가산), 직원 대출, 자녀 학자금, 단체상해보험, 리조트 회원권, 자기개발 교육",
@@ -845,11 +4110,64 @@
     "recommendTier": "정보부족",
     "recommendReason": "초봉·인재상 확인 불가, 추후 company-profiler로 보강 필요",
     "companySize": "확인 불가",
-    "companySizeNote": "공정위 대기업집단 지정 여부 직접 확인 못함"
+    "companySizeNote": "공정위 대기업집단 지정 여부 직접 확인 못함",
+    "estimatedStartingSalary": 4000,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4000,
+        4600
+      ],
+      "baseRangeManwon": [
+        3400,
+        3800
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4000,
+            4600
+          ],
+          "note": "당진 수액 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4000,
+            4600
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4200,
+            4800
+          ],
+          "note": "당진 수액연구센터 석사 연구직"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉·대졸초임 3,200, 2025년 기준)",
+          "year": "2025",
+          "figure": "3,200만원",
+          "url": "https://www.jobkorea.co.kr/company/1506813/salary"
+        },
+        {
+          "name": "인크루트(대졸초임 3,540)",
+          "year": "2026",
+          "figure": "3,540만원",
+          "url": "https://www.incruit.com/company/2203076/salary"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 신입사원 초봉 3,200~3,540만원 + JW그룹 성과급을 합산해 4,000~4,600만원으로 추정. 당진 수액연구센터 제제연구는 석사 이상 모집."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "메디톡스": {
     "company": "메디톡스",
-    "startingSalary": "확인 불가 (신입 초봉 공개 자료 못 찾음)",
+    "startingSalary": "약 4,600만~5,400만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "블라인드 연봉정보 전체 직군 중앙값 5,229만원 (블라인드 연봉정보, 범위 2,553만~1.3억원, 2026-12-14 조회, 전 연차 포함)",
     "talentPhilosophy": "확인 불가",
     "benefits": "확인 불가",
@@ -861,11 +4179,76 @@
     "recommendTier": "정보부족",
     "recommendReason": "초봉·인재상 확인 불가, 추후 company-profiler로 보강 필요",
     "companySize": "확인 불가",
-    "companySizeNote": "공정위 대기업집단 지정 여부 직접 확인 못함"
+    "companySizeNote": "공정위 대기업집단 지정 여부 직접 확인 못함",
+    "estimatedStartingSalary": 4600,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4600,
+        5400
+      ],
+      "baseRangeManwon": [
+        4000,
+        4400
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4600,
+            5400
+          ],
+          "note": "오송·청주 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4600,
+            5400
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4700,
+            5500
+          ],
+          "note": "배양공정·단백질 분석개발 신입, 석사 이상"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 3,375, 2025년 기준)",
+          "year": "2025",
+          "figure": "3,375만원",
+          "url": "https://www.jobkorea.co.kr/company/1786346/salary"
+        },
+        {
+          "name": "인크루트(대졸초임 3,690)",
+          "year": "2026",
+          "figure": "3,690만원",
+          "url": "https://www.incruit.com/company/6093490/salary"
+        },
+        {
+          "name": "머니샐러리(신입 기본급 4,700 + 평균 인센티브 850)",
+          "year": "2026",
+          "figure": "5,550만원",
+          "url": "https://www.moneysalary.com/salary-db/medytox"
+        },
+        {
+          "name": "링커리어 채용공고(2026 연구개발 신입/경력, 학사·석사 이상)",
+          "year": "2026",
+          "figure": "회사 내규",
+          "url": "https://linkareer.com/activity/358544"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 신입 초봉 3,375~3,690만원(플랫폼)과 머니샐러리 추정 5,550만원을 종합, 석사 기본급 4,000~4,400만원 + 성과급 합산 4,600~5,400만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "비티젠": {
     "company": "비티젠",
-    "startingSalary": "확인 불가 (신입 초봉 공개 자료 못 찾음)",
+    "startingSalary": "약 4,300만~5,000만원 (석사 신입·기본급+성과급 추정, 2019~2026)",
     "avgSalary": "확인 불가",
     "talentPhilosophy": "확인 불가",
     "benefits": "확인 불가",
@@ -877,11 +4260,70 @@
     "recommendTier": "정보부족",
     "recommendReason": "초봉·인재상 확인 불가, 추후 보강 필요",
     "companySize": "중견기업",
-    "companySizeNote": "사람인 기업형태: 중견기업, 1000대기업"
+    "companySizeNote": "사람인 기업형태: 중견기업, 1000대기업",
+    "estimatedStartingSalary": 4300,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4300,
+        5000
+      ],
+      "baseRangeManwon": [
+        3800,
+        4200
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4300,
+            5000
+          ],
+          "note": "생산·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4300,
+            5000
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4400,
+            5100
+          ],
+          "note": "석사 연구직"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 3,700, 2019년 기준)",
+          "year": "2019",
+          "figure": "3,700만원",
+          "url": "https://www.jobkorea.co.kr/company/16153411/salary"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 3,890, 생산직 비중 40%)",
+          "year": "2026",
+          "figure": "3,890만원",
+          "url": "https://job.jobzorro.kr/company/c/비티젠/"
+        },
+        {
+          "name": "잡플래닛(사용자 입력 평균 4,415, 166건)",
+          "year": "2026",
+          "figure": "4,415만원",
+          "url": "https://www.jobplanet.co.kr/companies/316768/salaries/비티젠"
+        }
+      ],
+      "year": "2019~2026",
+      "note": "공식 초봉 미공개. 신입 초봉 3,700~3,890만원 + 성과급 합산 4,300~5,000만원으로 추정. 동아제약그룹 계열사."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "한국콜마": {
     "company": "한국콜마",
-    "startingSalary": "확인 불가 (공식 초봉 미공개; 잡코리아 대졸초임 3,474만원, 연봉인덱스 3,778만원, Zorro 신입 추정 4,997만원, 잡플래닛 평균연봉 4,261만원 등 출처 상이)",
+    "startingSalary": "약 4,600만~5,400만원 (석사 신입·기본급+성과급 추정, 2022~2026)",
     "avgSalary": "약 6,335만원 (잡코리아 2024) / 약 6,464만원 (잡플래닛 국민연금 기준) / 약 7,349만원 (2025 사업보고서 1인 평균급여)",
     "talentPhilosophy": "콜마그룹 인재상 'We the Kolmar Professionals' — Principle(원칙과 프로세스 준수·책임감 있는 행동), Respect(타인 관점·다양성 존중, 신뢰·협력 기반 소통), Operation(변화에 유연하게 대처, 목표 달성을 위해 끝까지 최선). 핵심가치 4성(창조성·합리성·적극성·자주성)·5행(독서·겸손·우보·적선·근검) (콜마그룹 채용사이트 경영철학·인재상)",
     "benefits": "출산축하금 첫째·둘째 각 1,000만원·셋째 2,000만원(최대 4,000만원), 육아휴직 첫 달 통상임금 100% 지급, 미취학아동 교육수당 월 19만원, 자녀 학자금, 사내 어린이집, 유연근무·시차출퇴근·PC오프제, 선택적 복리후생, 사택·기숙사·통근버스, 콘도, 사내 헬스장, 북카페·전자도서관, 어학·자기계발비 지원 등 (이데일리 2025-11 보도·잡플래닛 복지정보)",
@@ -893,11 +4335,75 @@
     "recommendTier": "B",
     "recommendReason": "2026년 공시대상기업집단(대기업) 화장품 ODM 대표기업으로 복지·출산지원은 강점이나, 초봉이 출처별 3,474만~5,000만원으로 상이하고 잡플래닛 평점 2.7(1,194건)로 낮아 B",
     "companySize": "대기업",
-    "companySizeNote": "2026년 공정거래위원회 공시대상기업집단(한국콜마/콜마그룹) 신규 지정 — 공정자산 약 5조 2,430억원, 2026-04-29 발표·5-01 효력 (공정위 보도자료·포인트데일리 보도). 사람인·잡코리아 기업형태 표기는 중견기업."
+    "companySizeNote": "2026년 공정거래위원회 공시대상기업집단(한국콜마/콜마그룹) 신규 지정 — 공정자산 약 5조 2,430억원, 2026-04-29 발표·5-01 효력 (공정위 보도자료·포인트데일리 보도). 사람인·잡코리아 기업형태 표기는 중견기업.",
+    "estimatedStartingSalary": 4600,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4600,
+        5400
+      ],
+      "baseRangeManwon": [
+        4000,
+        4400
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4600,
+            5400
+          ],
+          "note": "세종·부천 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4600,
+            5400
+          ],
+          "note": "기본급+성과급(목표 200% 변동)"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4700,
+            5500
+          ],
+          "note": "화장품·의약품 R&D 석사"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 3,778)",
+          "year": "2026",
+          "figure": "3,778만원"
+        },
+        {
+          "name": "JOB문가(한국콜마 2022 채용연계형 인턴 공고: 정규직 초봉 4,400만원 이상 안내, 성과급 목표 월 기본급 200%)",
+          "year": "2026",
+          "figure": "4,400만원",
+          "url": "https://job.sgmgpick.com/kolmar-group-entry-salary-bonus-benefits-2026/"
+        },
+        {
+          "name": "초봉인덱스(신입 영끌 약 5,150만원 추정)",
+          "year": "2026",
+          "figure": "5,150만원",
+          "url": "https://www.chobongindex.com/blog/한국콜마-연봉"
+        },
+        {
+          "name": "연봉인덱스(신입 초봉 3,778~5,150, 직급별 신입 5,150)",
+          "year": "2026",
+          "figure": "5,150만원",
+          "url": "https://www.yeonbongindex.com/blog/한국콜마-연봉-555/"
+        }
+      ],
+      "year": "2022~2026",
+      "note": "공식 초봉 미공개. 잡코리아 신입 초봉 3,778만원과 2022년 공고 기준 정규직 초봉 4,400만원 이상, 영끌 추정 5,150만원을 종합해 석사 기본급 4,000~4,400만원 + 성과급 합산 4,600~5,400만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "경보제약": {
     "company": "경보제약",
-    "startingSalary": "약 4,760만원 (잡코리아 대졸초임 기준; Zorro 신입 추정 4,313만원)",
+    "startingSalary": "약 5,000만~5,700만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 7,465만원 (잡코리아 2025) / 약 7,184만원 (인크루트 공시 기준) / 약 6,243만원 (직행 국민연금 추정)",
     "talentPhilosophy": "1) 올바른 가치관과 긍정적 사고의 소유자로서 창의·혁신·근면 성실한 사람 2) 투철한 목표의식으로 열정과 패기로 가득한 사람 3) 진취적이고 끊임없는 노력과 도전으로 미래를 준비하는 사람. 인재경영 핵심가치: 인화단결·근면성실·창의개발 (경보제약 공식 인재상)",
     "benefits": "자녀 장학금 전액 지원(고등학교~대학교), 선택적 복리후생(복지포인트), 기숙사·콘도 지원, 사이버 어학과정, 우수사원·장기근속자 연수, 통근버스(아산·천안), 사내식당 중식 제공, 경조사비·경조휴가, 명절·창립기념일·근로자의날 기념품, 사내 동호회·사우회, 연 1회 건강검진 (경보제약 공식 복리후생·사람인)",
@@ -909,11 +4415,76 @@
     "recommendTier": "B",
     "recommendReason": "대졸 초봉 4,760만원(잡코리아)으로 상위권이고 ADC CDMO로 확장 중이나, 잡플래닛 평점 2.6(419건)·경영진/워라밸 평가 낮음과 2025년 이익 급감을 반영해 B",
     "companySize": "중견기업",
-    "companySizeNote": "사람인·잡코리아·캐치·인크루트 기업형태 중견기업, 코스피 상장(214390); 2026년 공시대상기업집단 해당 없음."
+    "companySizeNote": "사람인·잡코리아·캐치·인크루트 기업형태 중견기업, 코스피 상장(214390); 2026년 공시대상기업집단 해당 없음.",
+    "estimatedStartingSalary": 5000,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5000,
+        5700
+      ],
+      "baseRangeManwon": [
+        4400,
+        4800
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5000,
+            5700
+          ],
+          "note": "아산 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5000,
+            5700
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5100,
+            5800
+          ],
+          "note": "석사 연구직"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 4,760, 2025년 기준)",
+          "year": "2025",
+          "figure": "4,760만원",
+          "url": "https://www.jobkorea.co.kr/company/1942890/salary"
+        },
+        {
+          "name": "인크루트(대졸초임 3,840)",
+          "year": "2026",
+          "figure": "3,840만원",
+          "url": "https://www.incruit.com/company/2636140/salary"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,313)",
+          "year": "2026",
+          "figure": "4,313만원",
+          "url": "https://job.jobzorro.kr/company/c/경보제약/"
+        },
+        {
+          "name": "kkra-info 48개사 QC 연봉 비교(플랫폼 신입 초봉 4,740)",
+          "year": "2026",
+          "figure": "4,740만원",
+          "url": "https://kkra-info.tistory.com/31"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 신입사원 초봉 4,740~4,760만원(잡코리아·kkra) + 성과급 합산 5,000~5,700만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "코오롱제약": {
     "company": "코오롱제약",
-    "startingSalary": "약 4,200만원 (잡코리아 대졸초임 기준; 자소설닷컴 4,588만원)",
+    "startingSalary": "약 5,200만~5,900만원 (석사 신입·기본급+성과급 추정, 2022~2026)",
     "avgSalary": "약 7,058만원 (자소설닷컴) / 약 8,217만원 (인크루트 공시 기준) / 9,639만원 (사람인 2025 리뷰 — 표본 적음)",
     "talentPhilosophy": "도전정신과 책임감을 중요시하는 인재 — 70여년 제약 외길 전통을 이어갈 실전형 인재 (코오롱그룹 공식 블로그 채용 소개)",
     "benefits": "자녀 학자금, 경조사비, 통신비, 명절 선물·귀향비, 콘도, 자사제품 할인 / 유연·탄력근무, 통근버스, 주차·유류비 / 인센티브·성과급, 우리사주, 퇴직연금, 장기근속·우수사원 포상 / 구내식당·카페테리아, 어린이집, 안마실, 어학·자격증·대학원·도서 지원 등 (잡플래닛 복지정보 48개 항목)",
@@ -925,11 +4496,76 @@
     "recommendTier": "B",
     "recommendReason": "코오롱그룹 계열 대기업·대졸 초봉 4,200만원·잡플래닛 3.2(워라밸 3.6)으로 양호하나 2025년 영업·순손실과 경영진 평점 2.3·낮은 성장성으로 B",
     "companySize": "대기업",
-    "companySizeNote": "잡코리아·인크루트·잡플래닛 기업형태 대기업; 코오롱그룹(코오롱생명과학과 동일 그룹) 계열사."
+    "companySizeNote": "잡코리아·인크루트·잡플래닛 기업형태 대기업; 코오롱그룹(코오롱생명과학과 동일 그룹) 계열사.",
+    "estimatedStartingSalary": 5200,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5200,
+        5900
+      ],
+      "baseRangeManwon": [
+        4600,
+        5000
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5200,
+            5900
+          ],
+          "note": "대전 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5200,
+            5900
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5300,
+            6000
+          ],
+          "note": "연구소 석사 R&D"
+        }
+      },
+      "sources": [
+        {
+          "name": "인크루트(대졸초임 6,910, 신규입사자 평균 8,095)",
+          "year": "2026",
+          "figure": "6,910만원",
+          "url": "http://www.incruit.com/company/2423264/salary/"
+        },
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 4,200, 2022년 기준)",
+          "year": "2022",
+          "figure": "4,200만원",
+          "url": "https://www.jobkorea.co.kr/company/1835720/salary"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,751)",
+          "year": "2026",
+          "figure": "4,751만원",
+          "url": "https://job.jobzorro.kr/company/c/코오롱제약/"
+        },
+        {
+          "name": "자소설닷컴(초봉 4,588, 공공데이터)",
+          "year": "2026",
+          "figure": "4,588만원",
+          "url": "https://jasoseol.com/companies/2027"
+        }
+      ],
+      "year": "2022~2026",
+      "note": "공식 초봉 미공개. 2022년 신입 초봉 4,200만원, 2026년 플랫폼 추정 4,588~6,910만원으로 편차가 큼. 석사 기본급 4,600~5,000만원 + 성과급 합산 5,200~5,900만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "GC셀": {
     "company": "GC셀",
-    "startingSalary": "확인 불가 (공식 초봉 미공개; 인크루트 대졸초임 2,800만원, 블라인드 재직자 신입 3천만원대 초중반~후반 언급, 신규입사자 평균 4,778만원)",
+    "startingSalary": "약 4,800만~5,600만원 (석사 신입·기본급+성과급 추정, 2023~2025)",
     "avgSalary": "약 4,903만원 (2025 사업보고서 1인 평균급여) / 약 4,893만원 (사람인 2025) / 약 4,608만원 (자소설닷컴)",
     "talentPhilosophy": "확인 불가 (GC셀 별도 공식 인재상 자료 미확인)",
     "benefits": "건강검진·의료비·체력단련비 지원, 자녀 학자금, 경조사비, 명절 선물·귀향비, 콘도, 사택·기숙사, 통근버스·주차비·유류비 지원, 인센티브·성과급, 우리사주, 퇴직연금, 구내식당·카페테리아, 어린이집, 어학·자격증·대학원·도서 지원 등 (잡플래닛 복지정보 58개 항목, 복지 평점 3.8)",
@@ -941,11 +4577,76 @@
     "recommendTier": "B",
     "recommendReason": "GC그룹 계열 중견기업으로 복지 평점은 높으나 초봉이 3천만원대(인크루트 2,800만원·재직자 언급)이고 잡플래닛 2.3·영업손실 지속으로 평판·성장성 모두 낮아 B",
     "companySize": "중견기업",
-    "companySizeNote": "사람인·캐치 기업형태 중견기업(코스닥 144510); 잡플래닛은 중소기업 표기. GC그룹은 대기업집단 미지정(GC녹십자 프로필과 동일 기준)."
+    "companySizeNote": "사람인·캐치 기업형태 중견기업(코스닥 144510); 잡플래닛은 중소기업 표기. GC그룹은 대기업집단 미지정(GC녹십자 프로필과 동일 기준).",
+    "estimatedStartingSalary": 4800,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4800,
+        5600
+      ],
+      "baseRangeManwon": [
+        4300,
+        5000
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4800,
+            5400
+          ],
+          "note": "세포치료제 GMP 생산, 교대·수당 포함"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4900,
+            5600
+          ],
+          "note": "시험법 분석 석사 신입 약 5,000"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5000,
+            5700
+          ],
+          "note": "석사 신입 4,300~5,000"
+        }
+      },
+      "sources": [
+        {
+          "name": "블라인드 재직자(석사 신입 시험법 분석 '5,000 정도')",
+          "year": "2025",
+          "figure": "5,000만원",
+          "url": "https://www.teamblind.com/kr/post/지씨셀-시험법-분석-vhq56j1a"
+        },
+        {
+          "name": "블라인드(석사 신입 4,300이라는 언급)",
+          "year": "2023",
+          "figure": "4,300만원",
+          "url": "https://www.teamblind.com/kr/tag/GCCELL"
+        },
+        {
+          "name": "블라인드 재직자(초봉 3천 초반 — 영업·물류 기준, 연구직과 차이)",
+          "year": "2025",
+          "figure": "3,000만원대 초반",
+          "url": "https://www.teamblind.com/kr/post/GC셀-초봉-질문-HF5N5S1z"
+        },
+        {
+          "name": "인크루트(대졸초임 2,800 / 신규입사자 평균 4,778)",
+          "year": "2026",
+          "figure": "2,800만원",
+          "url": "https://www.incruit.com/company/1656326468/salary"
+        }
+      ],
+      "year": "2023~2025",
+      "note": "공식 초봉 미공개. 직무별 편차가 크며 연구·분석직 석사 신입 4,300~5,000만원, 성과급 합산 4,800~5,600만원으로 추정. 영업·물류 직군은 3천만원대 초반이라는 증언도 있음."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "유바이오로직스": {
     "company": "유바이오로직스",
-    "startingSalary": "확인 불가 (공식 초봉 미공개; 잡플래닛 사용자 평균 3,703만원, 블라인드 연봉정보 4,057만원, 2025 사업보고서 1인 평균급여 6,066만원)",
+    "startingSalary": "약 4,300만~5,000만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 6,085만원 (사람인 2025) / 약 6,065만원 (잡코리아 2025) / 6,066만원 (2025 사업보고서)",
     "talentPhilosophy": "확인 불가 (공식 인재상 자료 미확인)",
     "benefits": "중식 무료 제공, 자율복장, 연차 등 — 상세 복지 목록 확인 제한 (잡코리아 기업소개·사람인)",
@@ -957,11 +4658,69 @@
     "recommendTier": "B",
     "recommendReason": "석사 연구직 적합도는 높고 2025년 평균급여 6,066만원으로 양호하나, 사람인·잡코리아·캐치 기업형태가 중소기업이라 사용자 기준(대기업·초봉 4천 이상 중견)에서 제외 대상",
     "companySize": "중소기업",
-    "companySizeNote": "사람인·잡코리아·캐치 기업형태 중소기업, 1000대기업, 코스닥 상장(206650) — 매출 1,491억(2025)으로 중소기업 매출 기준 이내."
+    "companySizeNote": "사람인·잡코리아·캐치 기업형태 중소기업, 1000대기업, 코스닥 상장(206650) — 매출 1,491억(2025)으로 중소기업 매출 기준 이내.",
+    "estimatedStartingSalary": 4300,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4300,
+        5000
+      ],
+      "baseRangeManwon": [
+        3800,
+        4300
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4300,
+            5000
+          ],
+          "note": "전북 완주 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4300,
+            5000
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4400,
+            5100
+          ],
+          "note": "백신연구소 석사 이상 신입(2026.12 공고)"
+        }
+      },
+      "sources": [
+        {
+          "name": "유바이오로직스 채용공고(2026.12 백신연구소 연구개발 신입, 석사 이상, 연봉 미공개)",
+          "year": "2026",
+          "figure": "회사 내규",
+          "url": "https://eubiologics.recruiter.co.kr/career/jobs/137184"
+        },
+        {
+          "name": "잡플래닛·블라인드(사용자 평균 3,703, 연봉정보 4,057 — 기존 조사)",
+          "year": "2025",
+          "figure": "3,703~4,057만원"
+        },
+        {
+          "name": "K-비즈인(2025 사업보고서 1인 평균급여 6,066, 전 직원 평균)",
+          "year": "2026",
+          "figure": "6,066만원(평균)",
+          "url": "https://kbizin.com/company/206650"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 중소기업으로 플랫폼 신입 추정 3,700~4,100만원, 석사 연구직 가산을 반영해 기본급 3,800~4,300만원 + 성과급 합산 4,300~5,000만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "일양약품": {
     "company": "일양약품",
-    "startingSalary": "약 4,766만원 (잡코리아 대졸초임 기준; rank365 4,996만원)",
+    "startingSalary": "약 4,800만~5,500만원 (석사 신입 공식 공고 확인·성과급 포함 상단은 추정, 2025~2026)",
     "avgSalary": "약 8,466만원 (잡코리아 2025) / 약 7,678만원 (인크루트 공시 기준) / 8,431만원 (사람인 2025 리뷰)",
     "talentPhilosophy": "확인 불가 (공식 인재상 페이지 미확인)",
     "benefits": "건강검진·의료비 지원, 자녀 학자금, 사택·기숙사, 명절 선물·귀향비, 통신비, 통근버스·유류비·주차 지원, 인센티브·성과급, 퇴직연금, 연차수당, 구내식당·카페테리아, 어린이집, 어학·자격증·도서구입비 지원 등 (잡플래닛 복지정보 47개 항목)",
@@ -973,11 +4732,71 @@
     "recommendTier": "B",
     "recommendReason": "대졸 초봉 4,766만원·평균연봉 8,466만원으로 보상은 상위권이나 잡플래닛 2.4(633건)·경영진 평가 1.9로 조직문화 평판이 낮아 B",
     "companySize": "중견기업",
-    "companySizeNote": "사람인·잡코리아·캐치·인크루트 기업형태 중견기업, 코스피 상장(007570); 2026년 공시대상기업집단 미지정."
+    "companySizeNote": "사람인·잡코리아·캐치·인크루트 기업형태 중견기업, 코스피 상장(007570); 2026년 공시대상기업집단 미지정.",
+    "estimatedStartingSalary": 4800,
+    "estimatedStartingSalaryStatus": "확인",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4800,
+        5500
+      ],
+      "baseRangeManwon": [
+        4000,
+        4300
+      ],
+      "status": "확인",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4300,
+            5000
+          ],
+          "note": "분당·진천 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4800,
+            5500
+          ],
+          "note": "기본급+성과급(별도)"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4800,
+            5500
+          ],
+          "note": "공식 공고: 신입연구원 초임연봉 4,000만원 수준(식대·상여·성과금 별도)"
+        }
+      },
+      "sources": [
+        {
+          "name": "일양약품 2026 3분기 채용공고(일반신입 대졸 초임 3,700, 신입연구원 초임 4,000만원 수준, 식대·상여·성과금 별도)",
+          "year": "2026",
+          "figure": "4,000만원",
+          "url": "https://linkareer.com/activity/358182"
+        },
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 4,766, 2025년 기준)",
+          "year": "2025",
+          "figure": "4,766만원",
+          "url": "https://www.jobkorea.co.kr/company/1871114/salary"
+        },
+        {
+          "name": "rank365(대졸초임 4,996)",
+          "year": "2026",
+          "figure": "4,996만원",
+          "url": "https://rank365.co.kr/일양약품-연봉-대졸-초봉-실-수령액-급여-총정리/"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 채용공고에 신입연구원 초임연봉 4,000만원 수준(식대·상여·성과금 별도)이 명시. 여기에 성과급을 합산해 4,800~5,500만원으로 추정.",
+      "statusNote": "공식 채용공고 '신입연구원 초임연봉 4,000만원 수준(식대·상여·성과금 별도)'(2026) 확인. 성과급 포함 상단은 추정"
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "옵투스제약": {
     "company": "옵투스제약",
-    "startingSalary": "확인 불가 (출처 상이: 잡코리아 대졸초임 5,000만원, 자소설닷컴 3,164만원, Zorro 신입 추정 4,029만원)",
+    "startingSalary": "약 4,800만~5,500만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 5,375만원 (잡코리아 2025) / 약 4,937만원 (잡플래닛 국민연금 기준) / 5,082만원 (블라인드 연봉정보)",
     "talentPhilosophy": "확인 불가 (공식 인재상 자료 미확인)",
     "benefits": "건강검진·의료비, 선택적 복리후생·복지포인트, 경조사비, 명절 선물·귀향비, 자녀 학자금, 사택·기숙사, 통근버스·주차·유류비, 자율·탄력근무, 인센티브·성과급, 우리사주, 퇴직연금, 구내식당·카페테리아, 수면실·안마실, 어학·자격증·도서 지원 (잡플래닛 복지정보 43개 항목, 복지 평점 3.7)",
@@ -989,11 +4808,64 @@
     "recommendTier": "B",
     "recommendReason": "재무 안정성·복지 평점은 양호하나 기업규모·초봉 출처가 상충(중견/중소, 초봉 3,164만~5,000만원)하고 잡플래닛 2.7로 낮아 보수적으로 B",
     "companySize": "중견기업",
-    "companySizeNote": "사람인·캐치·잡플래닛 기업형태 중견기업, 코스닥 상장(131030); 잡코리아·rank365는 중소기업으로 표기(출처 혼재)."
+    "companySizeNote": "사람인·캐치·잡플래닛 기업형태 중견기업, 코스닥 상장(131030); 잡코리아·rank365는 중소기업으로 표기(출처 혼재).",
+    "estimatedStartingSalary": 4800,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4800,
+        5500
+      ],
+      "baseRangeManwon": [
+        4300,
+        4800
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4800,
+            5500
+          ],
+          "note": "생산·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4800,
+            5500
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4900,
+            5600
+          ],
+          "note": "석사 연구직"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 5,000, 2025년 기준)",
+          "year": "2025",
+          "figure": "5,000만원",
+          "url": "https://www.jobkorea.co.kr/company/16152098/salary"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,029, 평균 5,375)",
+          "year": "2026",
+          "figure": "4,029만원",
+          "url": "https://job.jobzorro.kr/company/c/옵투스제약/"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 잡코리아 신입 초봉 5,000만원과 조로 추정 4,029만원으로 편차가 큼. 석사 기본급 4,300~4,800만원 + 성과급 합산 4,800~5,500만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "대화제약": {
     "company": "대화제약",
-    "startingSalary": "확인 못 함",
+    "startingSalary": "약 3,900만~4,500만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "확인 못 함",
     "talentPhilosophy": "인재상 'LEADER': Listen(소통), Ethics(윤리성), Ardor(열정), Decision(결정), Execute(실행력), Role&Responsibility(역할과책임) (채용공고 원문)",
     "benefits": "확인 못 함",
@@ -1005,11 +4877,64 @@
     "recommendTier": "B",
     "recommendReason": "중견 제약사이나 초봉·평판·복지 정보가 확인되지 않아 보수적으로 B",
     "companySize": "중견기업",
-    "companySizeNote": "사람인 채용공고 기업정보 및 공고 원문('사원수 약 380명의 코스닥 상장 중견기업') 기준"
+    "companySizeNote": "사람인 채용공고 기업정보 및 공고 원문('사원수 약 380명의 코스닥 상장 중견기업') 기준",
+    "estimatedStartingSalary": 3900,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        3900,
+        4500
+      ],
+      "baseRangeManwon": [
+        3400,
+        3800
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            3900,
+            4500
+          ],
+          "note": "생산·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            3900,
+            4500
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4000,
+            4600
+          ],
+          "note": "석사 연구직"
+        }
+      },
+      "sources": [
+        {
+          "name": "조로의 JOB연구소(신입 추정 3,333, 2025 사업보고서 평균 4,787)",
+          "year": "2026",
+          "figure": "3,333만원",
+          "url": "https://job.jobzorro.kr/company/c/대화제약/"
+        },
+        {
+          "name": "K-비즈인(2025 사업보고서 1인 평균 4,787, 직원 369명)",
+          "year": "2026",
+          "figure": "4,787만원(평균)",
+          "url": "https://kbizin.com/company/067080"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 신입 추정 3,333만원 + 성과급 합산 3,900~4,500만원으로 추정. 업계 하위권."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   },
   "삼양바이오팜": {
     "company": "삼양바이오팜",
-    "startingSalary": "확인 못 함",
+    "startingSalary": "약 5,000만~5,700만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
     "avgSalary": "약 7,806만원 (2025년 사업보고서 1인 평균 급여, 임원 제외·성과급 포함. 직원 407명·평균 근속 9.1년 기준)",
     "talentPhilosophy": "삼양그룹 인재상: 스스로 몰입하는 성실함, 열린 마음으로 소통하는 유연함, 자신의 역량을 적극적으로 성장시킬 줄 아는 주도성 (삼양그룹 채용 홈페이지). 삼양인 6가지 자질: 판단력, 새로운 시각과 탐구심, 용기와 도전정신, 책임의식, 신뢰, 소통과 협력 (recruit-samyang.com)",
     "benefits": "확인 못 함",
@@ -1021,6 +4946,502 @@
     "recommendTier": "B",
     "recommendReason": "삼양그룹 계열 코스피 상장 중견기업이나 신입 초봉이 확인되지 않고 평판·복지 자료도 확인되지 않아 보수적으로 B",
     "companySize": "중견기업",
-    "companySizeNote": "사람인·캐치 기업정보 기업형태 중견기업(코스피 상장). 삼양그룹은 2026년 공시대상기업집단(자산 7.4조원, 72위)으로 지정."
+    "companySizeNote": "사람인·캐치 기업정보 기업형태 중견기업(코스피 상장). 삼양그룹은 2026년 공시대상기업집단(자산 7.4조원, 72위)으로 지정.",
+    "estimatedStartingSalary": 5000,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5000,
+        5700
+      ],
+      "baseRangeManwon": [
+        4500,
+        4800
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            5000,
+            5700
+          ],
+          "note": "생산·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            5000,
+            5700
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5100,
+            5800
+          ],
+          "note": "석사 R&D"
+        }
+      },
+      "sources": [
+        {
+          "name": "조로의 JOB연구소(신입 추정 4,567, 2025 사업보고서 평균 7,806)",
+          "year": "2026",
+          "figure": "4,567만원",
+          "url": "https://job.jobzorro.kr/company/c/삼양바이오팜/"
+        },
+        {
+          "name": "K-비즈인(2025 사업보고서 1인 평균 7,806, 직원 407명)",
+          "year": "2026",
+          "figure": "7,806만원(평균)",
+          "url": "https://kbizin.com/company/0120G0"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 초봉 미공개. 신입 추정 4,567만원 + 성과급 합산 5,000~5,700만원으로 추정. 삼양홀딩스 바이오팜그룹."
+    },
+    "masterSalaryUpdated": "2026-12-21"
+  },
+  "에스티팜": {
+    "company": "에스티팜",
+    "startingSalary": "약 4,700만~5,400만원 (석사 신입·기본급+성과급 추정, 2024~2026)",
+    "avgSalary": "약 6,790만원 (2025 사업보고서 1인 평균·잡코리아)",
+    "talentPhilosophy": "동아쏘시오그룹 공통 인재상 준용(도전·소통·신뢰). 에스티팜 별도 인재상 자료 확인 제한",
+    "benefits": "동아쏘시오그룹 계열 복지 준용(건강검진·학자금·경조사 등). 상세 항목 확인 제한",
+    "cultureRating": "확인 불가 (잡플래닛 별도 평점 자료 미확인)",
+    "cultureNote": "확인 불가 (후기 표본 부족). 현직자 언급상 초봉 4천 안팎·복지가 동아ST보다 낮음",
+    "source": "잡코리아, 블라인드, 머니샐러리, 조로의 JOB연구소, 동아쏘시오그룹 공식 채용사이트",
+    "lastUpdated": "2026-12-21",
+    "note": "코스닥 상장, 동아쏘시오그룹 계열 올리고핵산 원료의약품(CDMO) 전문기업. 경기 시흥·화성 공장, 직원 약 1,560명(2025 사업보고서), 2025 매출 약 2,800억원",
+    "recommendTier": "B",
+    "recommendReason": "동아쏘시오그룹 계열 CDMO로 석사 R&D 적합도 높고 성과급 포함 초봉 4,700~5,400만원 수준이나, 현직자 언급상 초봉 4천 안팎·복지가 동아ST보다 낮아 B",
+    "companySize": "중견기업",
+    "companySizeNote": "잡코리아·인크루트 기업형태 중견기업, 코스닥 상장(동아쏘시오그룹 계열)",
+    "estimatedStartingSalary": 4700,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4700,
+        5400
+      ],
+      "baseRangeManwon": [
+        4100,
+        4500
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4700,
+            5400
+          ],
+          "note": "시흥·화성 공장, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4700,
+            5400
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4800,
+            5500
+          ],
+          "note": "올리고 R&D 석사"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 4,547, 2025년 기준)",
+          "year": "2025",
+          "figure": "4,547만원",
+          "url": "https://www.jobkorea.co.kr/company/44417654/salary"
+        },
+        {
+          "name": "블라인드 현직자(초봉 4천 안팎, 4중반, 석사 별도 수당 없음, 주임 월급 300 미만)",
+          "year": "2024",
+          "figure": "4,000~4,500만원",
+          "url": "https://www.teamblind.com/kr/post/에스티팜-초봉-및-복지-아시는-분-vR3rN6Rc"
+        },
+        {
+          "name": "머니샐러리(신입 기본급 4,100 + 평균 인센티브 500)",
+          "year": "2026",
+          "figure": "4,600만원",
+          "url": "https://www.moneysalary.com/salary-db/st-pharm"
+        },
+        {
+          "name": "조로의 JOB연구소(사원 1~3년차 4,774)",
+          "year": "2026",
+          "figure": "4,774만원",
+          "url": "https://job.jobzorro.kr/salary/co/에스티팜/"
+        }
+      ],
+      "year": "2024~2026",
+      "note": "공식 초봉 미공개. 대졸 초봉 4,000~4,550만원(현직자 언급), 석사 별도 수당 없음. 성과급 합산 4,700~5,400만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
+  },
+  "씨젠": {
+    "company": "씨젠",
+    "startingSalary": "약 5,000만~5,800만원 (석사 신입·기본급+성과급 추정, 2018~2026)",
+    "avgSalary": "약 9,658만원 (잡코리아 2025) / 9,659만원 (2025 사업보고서 1인 평균, 직원 822명)",
+    "talentPhilosophy": "확인 불가 (공식 인재상 자료 미확인)",
+    "benefits": "확인 불가 (상세 복지 목록 미확인)",
+    "cultureRating": "확인 불가 (잡플래닛 별도 평점 자료 미확인)",
+    "cultureNote": "확인 불가 (후기 표본 부족)",
+    "source": "잡코리아, 인크루트, 머니샐러리, 블라인드, K-비즈인(2025 사업보고서), 씨젠 공식 채용사이트",
+    "lastUpdated": "2026-12-21",
+    "note": "코스닥 상장, 분자진단(Real-time PCR) 전문기업. 서울 송파 본사·강원 원주 공장, 직원 822명(2025 사업보고서). 2026.12 스캔 대상으로 신규 등재",
+    "recommendTier": "B",
+    "recommendReason": "코스닥 상장 분자진단 기업으로 석사 R&D 적합도·2025 1인 평균급여(9,659만원)는 높으나, 신입 초봉 3,850~4,800만원대·업황 변동성·평판 자료 부족으로 B",
+    "companySize": "중견기업",
+    "companySizeNote": "잡코리아·인크루트 기업형태 중견기업, 코스닥 상장",
+    "estimatedStartingSalary": 5000,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        5000,
+        5800
+      ],
+      "baseRangeManwon": [
+        4500,
+        4800
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4600,
+            5300
+          ],
+          "note": "생산·교대수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4800,
+            5500
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5000,
+            5800
+          ],
+          "note": "연구개발 석사 4,000~4,300(2018) → 현재 상향 추정"
+        }
+      },
+      "sources": [
+        {
+          "name": "잡코리아 연봉정보(신입사원 초봉 3,850, 2025년 기준)",
+          "year": "2025",
+          "figure": "3,850만원",
+          "url": "https://www.jobkorea.co.kr/company/16153372/salary"
+        },
+        {
+          "name": "블라인드(씨젠 연구개발 석사 초봉 4,000~4,300 언급, 2018)",
+          "year": "2018",
+          "figure": "4,000~4,300만원",
+          "url": "https://www.teamblind.com/kr/post/씨젠-연구개발-연봉-몇-RcGrXFD0"
+        },
+        {
+          "name": "머니샐러리(신입 기본급 4,800 + 평균 인센티브 800)",
+          "year": "2026",
+          "figure": "5,600만원",
+          "url": "https://www.moneysalary.com/salary-db/seegene"
+        },
+        {
+          "name": "인크루트(대졸 초봉 4천만원대, 평균 8,072)",
+          "year": "2026",
+          "figure": "4,000만원대",
+          "url": "https://lab.incruit.com/inc/27976/salary"
+        }
+      ],
+      "year": "2018~2026",
+      "note": "공식 초봉 미공개. 신입사원 초봉 3,850만원(잡코리아)과 연구개발 석사 4,000~4,300만원대 언급을 토대로 기본급 4,500~4,800만원 + 성과급 합산 5,000~5,800만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
+  },
+  "동아제약": {
+    "company": "동아제약",
+    "startingSalary": "약 4,800만~5,400만원 (석사 신입·기본급+성과급 추정, 2023~2026)",
+    "avgSalary": "약 1억 2,800만원 (2024 사업보고서 1인 평균, 직원 77명) / 약 7,313만원 (국민연금 추정, 연봉도감)",
+    "talentPhilosophy": "동아쏘시오그룹 공통 인재상 준용(도전·소통·신뢰). 동아제약 별도 인재상 자료 확인 제한",
+    "benefits": "동아쏘시오그룹 계열 복지 준용(학자금·건강검진·경조사·사내대출 등). 상세 항목 확인 제한",
+    "cultureRating": "확인 불가 (잡플래닛 별도 평점 자료 미확인)",
+    "cultureNote": "확인 불가 (후기 표본 부족)",
+    "source": "머니샐러리, 코멘토, 스레드, 연봉도감, 캐치, 동아쏘시오그룹 공식 채용사이트",
+    "lastUpdated": "2026-12-21",
+    "note": "동아쏘시오그룹 계열 OTC·건강기능식품·음료(박카스) 중심 제약기업. 서울 동대문 본사, 2024 사업보고서 직원 77명(분할 후 법인 기준). 2026.12 스캔 대상으로 신규 등재",
+    "recommendTier": "B",
+    "recommendReason": "그룹 계열 안정성·석사 초봉 5천 안팎이나 OTC·건기식 중심으로 바이오 R&D·생산 직무 비중이 작고 공고가 주로 경력직이라 B",
+    "companySize": "중견기업",
+    "companySizeNote": "동아쏘시오그룹 계열, 잡코리아 기업형태 중견기업",
+    "estimatedStartingSalary": 4800,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4800,
+        5400
+      ],
+      "baseRangeManwon": [
+        4300,
+        4500
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            4800,
+            5400
+          ],
+          "note": "생산·교대수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4800,
+            5400
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4900,
+            5500
+          ],
+          "note": "연구소 약효평가 등 석사 신입"
+        }
+      },
+      "sources": [
+        {
+          "name": "머니샐러리(신입 기본급 4,500 + 평균 인센티브 750)",
+          "year": "2026",
+          "figure": "5,250만원",
+          "url": "https://www.moneysalary.com/salary-db/donga-pharmaceutical"
+        },
+        {
+          "name": "코멘토 답변(석사 초봉 5.0, 대졸 4,100 수준)",
+          "year": "2023",
+          "figure": "5,000만원",
+          "url": "https://comento.kr/job-questions/모든회사/모든직무/동아제약품질연봉-483623"
+        },
+        {
+          "name": "스레드 정리(동아제약 신입 3,700~4,200 + 성과금 100만원)",
+          "year": "2025",
+          "figure": "4,200만원",
+          "url": "https://www.threads.com/@operator24hr/post/DKcF8HJTTlj/"
+        },
+        {
+          "name": "캐치 채용공고(연구소 약효평가 석사 이상 신입)",
+          "year": "2026",
+          "figure": "연봉 미공개",
+          "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/571271"
+        }
+      ],
+      "year": "2023~2026",
+      "note": "공식 초봉 미공개. 대졸 3,700~4,500만원, 석사 5,000만원 수준이라는 언급과 머니샐러리 추정을 종합해 4,800~5,400만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
+  },
+  "코오롱티슈진": {
+    "company": "코오롱티슈진",
+    "startingSalary": "약 4,800만~5,800만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
+    "avgSalary": "약 1억 6,595만원 (2025 사업보고서 1인 평균, 직원 58명 — 전 직급 평균으로 신입 초봉 아님)",
+    "talentPhilosophy": "확인 불가 (공식 인재상 자료 미확인)",
+    "benefits": "확인 불가 (상세 복지 목록 미확인)",
+    "cultureRating": "확인 불가 (잡플래닛 별도 평점 자료 미확인)",
+    "cultureNote": "확인 불가 (후기 표본 부족)",
+    "source": "금융감독원 DART 2025 사업보고서, 오늘의종목, 연봉리그, 코오롱그룹 공식 채용사이트",
+    "lastUpdated": "2026-12-21",
+    "note": "코오롱그룹 계열 바이오텍(코스닥 950160), 골관절염 유전자치료제 개발. 직원 58명·평균 근속 3.3년. 2026.12 스캔 대상으로 신규 등재",
+    "recommendTier": "정보부족",
+    "recommendReason": "직원 58명 소규모 바이오텍으로 공개 초봉·평판 자료가 없어 등급 판단 보류(평균연봉 1억 6천만원대는 경력·박사 비중 영향)",
+    "companySize": "중견기업",
+    "companySizeNote": "코오롱그룹 계열 코스닥 상장사, 직원 58명 규모",
+    "estimatedStartingSalary": 4800,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4800,
+        5800
+      ],
+      "baseRangeManwon": [
+        4300,
+        5000
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": null,
+        "qcAnalysis": {
+          "rangeManwon": [
+            4800,
+            5600
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5000,
+            5800
+          ],
+          "note": "석·박사 중심 소규모 바이오텍"
+        }
+      },
+      "sources": [
+        {
+          "name": "오늘의종목·연봉리그(2025 사업보고서 1인 평균 1억 5,581~1억 6,595, 직원 58명 — 전 직급 평균으로 신입 초봉 아님)",
+          "year": "2026",
+          "figure": "1억 6,595만원(평균)",
+          "url": "https://todaystk.kr/stock/950160/salary"
+        },
+        {
+          "name": "코오롱제약·코오롱생명과학 신입 초봉(그룹 내 비교 참고, 4,100~6,910)",
+          "year": "2026",
+          "figure": "4,100~6,910만원"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "공식 신입 초봉 자료 없음. 직원 58명 소규모 바이오텍으로 경력·박사 비중이 높아 평균연봉(1억 6천만원대)이 신입 초봉과 무관. 그룹 내 코오롱제약·코오롱생명과학 수준을 참고해 석사 신입 기본급 4,300~5,000만원 + 성과급 합산 4,800~5,800만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
+  },
+  "CJ바이오사이언스": {
+    "company": "CJ바이오사이언스",
+    "startingSalary": "약 4,200만~4,900만원 (석사 신입·기본급+성과급 추정, 2025~2026)",
+    "avgSalary": "약 4,553만원 (자소설닷컴 공공데이터) / 약 6,777만원 (인크루트 평균)",
+    "talentPhilosophy": "CJ그룹 공통 인재상 준용(정직·열정·창의). 별도 인재상 자료 확인 제한",
+    "benefits": "CJ그룹 계열 복지 준용(복지포인트·계열사 할인 등). 상세 항목 확인 제한",
+    "cultureRating": "확인 불가 (잡플래닛 별도 평점 자료 미확인)",
+    "cultureNote": "확인 불가 (후기 표본 부족)",
+    "source": "자소설닷컴, 인크루트, CJ그룹 공식 채용사이트(recruit.cj.net)",
+    "lastUpdated": "2026-12-21",
+    "note": "CJ제일제당 계열 마이크로바이옴 기반 신약 개발·마이크로바이옴 분석 기업(구 천랩). 서울 중구 본사. 2026.12 스캔 대상으로 신규 등재",
+    "recommendTier": "B",
+    "recommendReason": "CJ그룹 계열 마이크로바이옴 신약개발사로 석사 연구직 적합도는 높으나, 공공데이터 초봉 2,988만원·평균 4,553만원으로 처우가 낮고 소규모라 B",
+    "companySize": "중견기업",
+    "companySizeNote": "CJ그룹 계열, 인크루트 기업형태 대기업 표기·직원 수백 명 이하 규모",
+    "estimatedStartingSalary": 4200,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        4200,
+        4900
+      ],
+      "baseRangeManwon": [
+        3500,
+        4000
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": null,
+        "qcAnalysis": {
+          "rangeManwon": [
+            4200,
+            4800
+          ],
+          "note": "기본급+성과급"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4300,
+            4900
+          ],
+          "note": "OMICS·약리·CMC·Bioinformatics 석사 연구직"
+        }
+      },
+      "sources": [
+        {
+          "name": "자소설닷컴(초봉 2,988, 평균 4,553, 공공데이터)",
+          "year": "2026",
+          "figure": "2,988만원",
+          "url": "https://jasoseol.com/companies/14060"
+        },
+        {
+          "name": "인크루트(씨제이바이오사이언스 평균 6,777, 연구개발업·대기업)",
+          "year": "2026",
+          "figure": "6,777만원(평균)",
+          "url": "https://lab.incruit.com/inc/6109249/salary"
+        }
+      ],
+      "year": "2025~2026",
+      "note": "신규 등재(스캔 대상). 공식 초봉 미공개. 마이크로바이옴 신약 개발사로 공공데이터 초봉 2,988만원, 평균 4,553만원. 석사 연구직 기본급 3,500~4,000만원 + CJ 성과급 합산 4,200~4,900만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
+  },
+  "CJ제일제당(BIO)": {
+    "company": "CJ제일제당(BIO)",
+    "startingSalary": "약 6,200만~6,700만원 (석사 신입·기본급+성과급 추정, 2022~2023)",
+    "avgSalary": "약 6,614만원 (자소설닷컴 CJ제일제당(BIO) 공공데이터)",
+    "talentPhilosophy": "CJ그룹 공통 인재상 준용(정직·열정·창의)",
+    "benefits": "CJ 계열사 할인, 복지포인트(약 100~200만원), 해외 호텔 복지 등 (현직자 언급)",
+    "cultureRating": "확인 불가 (부문별 별도 평점 미확인)",
+    "cultureNote": "확인 불가 (부문별 후기 표본 부족)",
+    "source": "블라인드 현직자, 코멘토, 자소설닷컴, CJ제일제당 공식 채용사이트(recruit.cj.net)",
+    "lastUpdated": "2026-12-21",
+    "note": "CJ제일제당 BIO사업부문(발효 기반 아미노산·동물영양·식품소재·바이오소재). 서울 중구 본사·인천 송도 BIO 연구소. 2026.12 스캔 대상으로 신규 등재",
+    "recommendTier": "A",
+    "recommendReason": "CJ 대기업 계열 BIO 부문, 현직자 언급 석사 계약연봉 5,100만원 + 인센 15~20%로 성과급 포함 6,200~6,700만원, 석사 연구직 비중 높아 A",
+    "companySize": "대기업",
+    "companySizeNote": "CJ그룹 계열 대기업(CJ제일제당 BIO사업부문)",
+    "estimatedStartingSalary": 6200,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "totalRangeManwon": [
+        6200,
+        6700
+      ],
+      "baseRangeManwon": [
+        5100,
+        5300
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            6000,
+            6700
+          ],
+          "note": "발효·생산, 교대·수당 포함 시 상단"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            6100,
+            6700
+          ],
+          "note": "기본급+인센 15~20%"
+        },
+        "rnd": {
+          "rangeManwon": [
+            6200,
+            6700
+          ],
+          "note": "석사 계약연봉 5,100 + 복지포인트 100 + 인센 1,100~1,500"
+        }
+      },
+      "sources": [
+        {
+          "name": "블라인드 현직자(석사 계약연봉 5,100 + 복지포인트 100 + 인센 15~20% 1,100~1,500 → 6,200~6,600; 바이오 대졸 4,700~4,900)",
+          "year": "2023",
+          "figure": "6,200~6,600만원",
+          "url": "https://www.teamblind.com/kr/post/CJ-제일제당-바이오-초봉-5DihO3Pj"
+        },
+        {
+          "name": "코멘토(2020 신입 연구직 5,000, 학사 4,400·석사 4,600~4,800)",
+          "year": "2022",
+          "figure": "5,000만원",
+          "url": "https://comento.kr/job-questions/cj제일제당/모든직무/cj제일제당_bio_rd_초봉-372799"
+        },
+        {
+          "name": "자소설닷컴 CJ제일제당(BIO)(초봉 4,299, 평균 6,614, 공공데이터)",
+          "year": "2026",
+          "figure": "4,299만원",
+          "url": "https://jasoseol.com/companies/14064"
+        }
+      ],
+      "year": "2022~2023",
+      "note": "신규 등재(스캔 대상). CJ제일제당 BIO사업부문 기준 현직자 다수가 석사 계약연봉 5,100만원, 인센 15~20%를 언급. 기본급 5,100~5,300만원 + 성과급·복지포인트 합산 6,200~6,700만원으로 추정."
+    },
+    "masterSalaryUpdated": "2026-12-21"
   }
 }

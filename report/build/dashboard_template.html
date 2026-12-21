@@ -331,6 +331,37 @@ function InfoRow(props) {
   );
 }
 
+function masterRoleRange(role) {
+  if (!role || !role.rangeManwon) return null;
+  var r = role.rangeManwon;
+  return r[0].toLocaleString() + "만~" + r[1].toLocaleString() + "만원" + (role.note ? " (" + role.note + ")" : "");
+}
+function masterSalarySummary(info) {
+  var ms = info && info.masterSalary;
+  if (!ms || !ms.totalRangeManwon) return null;
+  var t = ms.totalRangeManwon, b = ms.baseRangeManwon || [];
+  return t[0].toLocaleString() + "만~" + t[1].toLocaleString() + "만원 [" + ms.status + "]" + (b.length === 2 ? " · 기본급 " + b[0].toLocaleString() + "만~" + b[1].toLocaleString() + "만원" : "") + (ms.year ? " · " + ms.year : "");
+}
+function masterSalaryByRole(info) {
+  var ms = info && info.masterSalary;
+  if (!ms || !ms.byRole) return null;
+  var labels = { production: "생산", qcAnalysis: "분석·QC", rnd: "R&D" };
+  return ["production", "qcAnalysis", "rnd"].map(function (k) {
+    var v = masterRoleRange(ms.byRole[k]);
+    return v ? labels[k] + " " + v : null;
+  }).filter(Boolean).join(" / ") || null;
+}
+function masterSalarySources(info) {
+  var ms = info && info.masterSalary;
+  if (!ms || !ms.sources || !ms.sources.length) return null;
+  return ms.sources.map(function (s) { return s.name + "(" + s.year + ") " + s.figure; }).join(" | ");
+}
+function masterSalaryNote(info) {
+  var ms = info && info.masterSalary;
+  if (!ms) return null;
+  return (ms.statusNote ? ms.statusNote + " — " : "") + (ms.note || "");
+}
+
 function CompanyModal(props) {
   const info = window.__COMPANY_INFO__[props.company];
   const tier = info && info.recommendTier;
@@ -346,7 +377,10 @@ function CompanyModal(props) {
         : null,
       info
         ? h("div", null,
-            h(InfoRow, { label: "초봉", value: info.startingSalary }),
+            h(InfoRow, { label: "석사 신입 초봉", value: masterSalarySummary(info) || info.startingSalary }),
+            h(InfoRow, { label: "석사 초봉·직무별", value: masterSalaryByRole(info) }),
+            h(InfoRow, { label: "석사 초봉 출처", value: masterSalarySources(info) }),
+            h(InfoRow, { label: "석사 초봉 기준", value: masterSalaryNote(info) }),
             h(InfoRow, { label: "평균연봉", value: info.avgSalary }),
             h(InfoRow, { label: "인재상", value: info.talentPhilosophy }),
             h(InfoRow, { label: "복지", value: info.benefits }),
@@ -388,7 +422,7 @@ function PostingRow(props) {
           props.cls.emp === "experience_intern" ? h("span", { className: "tag" }, "체험형 인턴") : null,
           props.cls.emp === "fixed_term" ? h("span", { className: "tag" }, "계약직") : null,
           props.cls.emp === "intern_unknown" ? h("span", { className: "tag hl" }, "인턴(전환 여부 확인 필요)") : null,
-          h("span", { className: "tag" + (props.cls.salaryNum === null ? " hl" : "") }, props.cls.salaryNum === null ? "연봉 미확인" : "초봉 약 " + props.cls.salaryNum.toLocaleString() + "만원(추정)"),
+          h("span", { className: "tag" + (props.cls.salaryNum === null ? " hl" : ""), title: "석사 신입 초봉(기본급+성과급) 기준" }, props.cls.salaryNum === null ? "연봉 미확인" : "석사 초봉 약 " + props.cls.salaryNum.toLocaleString() + "만원" + (props.cls.salaryStatus === "확인" ? "(확인)" : "(추정)")),
           props.app
             ? h("span", { className: "tag st-" + props.app.status.replace(/\s+/g, "-") }, "내 지원: " + props.app.status)
             : null
@@ -449,6 +483,7 @@ function CompanyGroup(props) {
         onClick: e => { e.stopPropagation(); props.onSelectCompany(props.company); }
       }, tier + "등급") : null,
       info && info.companySize ? h("span", { className: "badge badge-secondary", title: info.companySizeNote || "" }, info.companySize) : null,
+      info && info.masterSalary && info.masterSalary.totalRangeManwon ? h("span", { className: "badge badge-secondary", title: "석사 신입 초봉(기본급+성과급, " + info.masterSalary.status + ") — 클릭해 상세 보기", onClick: e => { e.stopPropagation(); props.onSelectCompany(props.company); } }, "석사 초봉 " + info.masterSalary.totalRangeManwon[0].toLocaleString() + "~" + info.masterSalary.totalRangeManwon[1].toLocaleString() + "만 [" + info.masterSalary.status + "]") : null,
       hasNew ? h(Badge, { kind: "new", icon: "●", title: "신규 공고 있음" }, "신규") : null,
       hasRecent ? h(Badge, { kind: "recent", icon: "●", title: "최근(1~3일 이내) 등록된 공고 있음" }, "최근") : null,
       h("span", { className: "group-count" }, postings.length + "건"),
