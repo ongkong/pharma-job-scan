@@ -10298,6 +10298,10 @@ function classifyPosting(p, info) {
   if (NONBIO_EXCL.test(job) && !isCore && !MIXED.test(job)) reasons.push("영업·마케팅·RA·약사·경영지원 직무");
 
   if (/파트타임|파트타이머|아르바이트|단순생산|생산보조|보조직|포장지원|이물검사/.test(job + " " + et)) reasons.push("보조직·파트타임");
+  var isMultiTrack = /부문별|각\s*부문|직무별\s*상이|인재DB|상시채용\(인재/.test(title + " " + req + " " + jf) && !/생산직|공무/.test(title);
+  var FIELD_OP = /생산직|생산기능|생산지원|생산기술팀\(OP\)|생산기술\(.*포장|\(OP\)|설비관리\s*운전|설비운전|공무팀|공무기술|기술지원부|보관관리|입출고|포장\s*공정|포장\)|기술사원|이천\s*창고|물류·출고|생산·공정\(건강기능식품\s*OP\)|생산\(주사제|생산\(의약품\s*제조|생산\(일회용|연질생산|API\s*생산|API생산팀|완제공정|완제\s*생산/;
+  if (!isMultiTrack && FIELD_OP.test(job + " " + title)) reasons.push("현장 생산·설비·공무·물류직");
+  if (!isMultiTrack && /4조\s*3교대|3교대|2교대|교대근무|지게차/.test(req + " " + et + " " + desc)) reasons.push("교대·현장 오퍼레이터");
   var convertible = /전환|채용\s*연계/.test(et + " " + title + " " + desc + " " + noteTxt) && !/전환\s*(불가|없)/.test(et + " " + noteTxt);
   var isIntern = /인턴/.test(et + " " + title);
   var emp = "regular";
@@ -10305,8 +10309,9 @@ function classifyPosting(p, info) {
   else if (/계약직|기간제/.test(et + " " + title) && !/정규직/.test(et)) emp = "fixed_term";
   if (/경력/.test(et) && !/신입|무관/.test(et)) reasons.push("경력직 전용");
   var eduTxt = String(p.requiredQualifications || "") + " " + title;
-  if (/전문학사|초대졸/.test(req) && /(?:^|[^전문])학사\s*(?:학위\s*)?이상\s*(?:소지자(?:는)?\s*)?지원\s*불가/.test(req) && !/부문별|각\s*부문|직무별\s*상이/.test(title + " " + req)) reasons.push("학사 이상 지원 불가");
-  if (/전문학사|초대졸|고졸|전문대|2~3년제/.test(eduTxt) && !/학사|대졸|석사|박사|대학원/.test(eduTxt.replace(/전문학사|초대졸|전문대졸?/g, "")) && !/부문|연구소/.test(title)) reasons.push("전문학사 이하 학력 모집");
+  var cleanEdu = eduTxt.replace(/대졸\s*\(2[,·~]3년제?\)/g, "전문학사").replace(/전문학사|초대졸|전문대졸?/g, "").replace(/학사\s*이상\s*(?:포함|지원\s*가능)/g, "");
+  if (/전문학사|초대졸/.test(req) && /(?:^|[^전문])학사\s*(?:학위\s*)?이상\s*(?:소지자(?:는)?\s*)?지원\s*불가/.test(req) && !isMultiTrack) reasons.push("학사 이상 지원 불가");
+  if (/전문학사|초대졸|고졸|고교\s*(?:이상|졸업)|고등학교\s*졸업|전문대|2~3년제|대졸\s*\(2[,·~]3년제?\)|학력\s*무관/.test(eduTxt) && !/4년제|학사|석사|박사|대학원/.test(cleanEdu) && !isMultiTrack && !/연구소/.test(title)) reasons.push("고졸·전문학사 이하 모집");
 
   if (/보훈대상|보훈\s*(?:대상자|특채)|장애인\s*(?:채용|전형)|취업보호대상자?\s*(?:한정|전용)/.test(title)) reasons.push("보훈·장애인 대상 한정 모집");
 
@@ -10776,6 +10781,10 @@ function App() {
   };
 
   const sortFn = (a, b) => {
+    if (sortBy === "deadline") {
+      const dd = nearestDeadline(a) - nearestDeadline(b);
+      return dd !== 0 ? dd : a.company.localeCompare(b.company, "ko");
+    }
     if (sortBy === "company") return a.company.localeCompare(b.company, "ko");
     if (sortBy === "new") {
       const rank = g => {
@@ -10811,15 +10820,7 @@ function App() {
       renderGroups(groups)
     );
   };
-  const renderDeadlineList = () => {
-    const groups = new Map();
-    for (const p of active.filter(passes).sort(byDeadline)) {
-      const key = JSON.stringify([calendarDay(p.deadline), p.company]);
-      if (!groups.has(key)) groups.set(key, { key, company:p.company, postings:[] });
-      groups.get(key).postings.push(p);
-    }
-    return renderGroups(Array.from(groups.values()));
-  };
+  const renderDeadlineList = () => renderGroups(buildGroups(active.filter(passes)));
   const unreachable = data.unreachable || [];
 
   return h("div", null,

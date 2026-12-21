@@ -695,6 +695,10 @@ function App() {
   };
 
   const sortFn = (a, b) => {
+    if (sortBy === "deadline") {
+      const dd = nearestDeadline(a) - nearestDeadline(b);
+      return dd !== 0 ? dd : a.company.localeCompare(b.company, "ko");
+    }
     if (sortBy === "company") return a.company.localeCompare(b.company, "ko");
     if (sortBy === "new") {
       const rank = g => {
@@ -730,15 +734,7 @@ function App() {
       renderGroups(groups)
     );
   };
-  const renderDeadlineList = () => {
-    const groups = new Map();
-    for (const p of active.filter(passes).sort(byDeadline)) {
-      const key = JSON.stringify([calendarDay(p.deadline), p.company]);
-      if (!groups.has(key)) groups.set(key, { key, company:p.company, postings:[] });
-      groups.get(key).postings.push(p);
-    }
-    return renderGroups(Array.from(groups.values()));
-  };
+  const renderDeadlineList = () => renderGroups(buildGroups(active.filter(passes)));
   const unreachable = data.unreachable || [];
 
   return h("div", null,
