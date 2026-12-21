@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-21",
   "statuses": [
     "관심",
     "작성중",
@@ -281,12 +281,12 @@
       "id": "sdbiosensor-mdx-dev-202611",
       "company": "SD바이오센서",
       "role": "[수원] 분자진단 개발 연구원 채용",
-      "status": "결과 대기",
+      "status": "불합격",
       "appliedDate": "2026-12-04",
       "deadline": null,
       "nextEvents": [],
       "postingId": "jobkorea-50379354",
-      "memo": "",
+      "memo": "서류 탈락",
       "recordDate": "2026-12-04",
       "recordNumber": 19
     },
@@ -335,6 +335,54 @@
       "memo": "서류 결과 대기",
       "recordDate": "2026-12-09",
       "recordNumber": 22
+    },
+    {
+      "id": "dongkuk-central-analysis-20261216",
+      "company": "동국제약",
+      "role": "중앙연구소 분석연구 (석사, 과천)",
+      "status": "결과 대기",
+      "appliedDate": "2026-12-16",
+      "deadline": "2026-12-17",
+      "deadlineTime": "23:59",
+      "nextEvents": [
+        {
+          "label": "AI역량검사",
+          "date": "2026-12-18",
+          "dateEnd": "2026-12-21"
+        }
+      ],
+      "postingId": "saramin-55771421",
+      "memo": "서류 결과 대기",
+      "recordDate": "2026-12-16",
+      "recordNumber": 23
+    },
+    {
+      "id": "boryung-central-analysis-20261220",
+      "company": "보령",
+      "role": "중앙연구소 분석연구 담당자 (신입/경력, 수원 광교)",
+      "status": "결과 대기",
+      "appliedDate": "2026-12-20",
+      "deadline": "2026-12-20",
+      "deadlineTime": null,
+      "nextEvents": [],
+      "postingId": null,
+      "memo": "서류 결과 대기",
+      "recordDate": "2026-12-20",
+      "recordNumber": 24
+    },
+    {
+      "id": "yuhan-product-analysis-intern-20261220",
+      "company": "유한양행",
+      "role": "중앙연구소 제품분석팀 인턴 (석사, 수원)",
+      "status": "결과 대기",
+      "appliedDate": "2026-12-20",
+      "deadline": "2026-12-21",
+      "deadlineTime": "10:00",
+      "nextEvents": [],
+      "postingId": null,
+      "memo": "서류 결과 대기",
+      "recordDate": "2026-12-20",
+      "recordNumber": 25
     }
   ]
 }
