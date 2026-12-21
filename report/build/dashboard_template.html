@@ -170,6 +170,8 @@
   .tag.hl { background: var(--status-warning-bg); color: #8a5a00; border-color: transparent; }
   .tag.ok { color: var(--text-primary); }
   .section-title { font-size: 15px; font-weight: 600; margin: 26px 0 8px; }
+  .section-title.section-divider { padding-bottom: 6px; border-bottom: 1px solid var(--gridline); }
+  .section-title.section-pool-title { border-bottom: 2px solid var(--border); }
   .section-sub { font-size: 12.5px; color: var(--text-secondary); font-weight: 400; margin-left: 6px; }
   .excl-list { font-size: 12.5px; color: var(--text-secondary); line-height: 1.7; margin: 8px 0 0 18px; }
   .deadline-chip { font-size: 11.5px; font-variant-numeric: tabular-nums; padding: 2px 8px; border-radius: 999px; background: var(--page-plane); border: 1px solid var(--border); color: var(--text-secondary); white-space: nowrap; }
@@ -727,14 +729,18 @@ function App() {
       })))
     : h("div", { className:"empty" }, "조건에 맞는 공고가 없습니다.");
 
-  const renderSection = (title, sub, groups, always) => {
+  const renderSection = (title, sub, groups, always, extraClass) => {
     if (groups.length === 0 && !always) return null;
     return h("div", { key: title },
-      h("div", { className: "section-title" }, title, " ", h("span", { className: "section-sub" }, groups.reduce((n, g) => n + g.postings.length, 0) + "건" + (sub ? " · " + sub : ""))),
+      h("div", { className: "section-title" + (extraClass ? " " + extraClass : "") }, title, " ", h("span", { className: "section-sub" }, groups.reduce((n, g) => n + g.postings.length, 0) + "건" + (sub ? " · " + sub : ""))),
       renderGroups(groups)
     );
   };
-  const renderDeadlineList = () => renderGroups(buildGroups(active.filter(passes)));
+  const renderDeadlineList = () => [
+    renderSection("정규직 · 수시 채용", "바이오 생산·공정개발·분석/QC·R&D + 인접직무", buildGroups(sectionRows("main")), true, "section-divider"),
+    renderSection("상시 채용 · 인재풀 등록형", "마감 없는 상시 채용·인재풀", buildGroups(sectionRows("pool")), false, "section-divider section-pool-title"),
+    renderSection("후순위 (비바이오 R&D)", "화학 합성·제형·화장품/식품 소재 연구 등", buildGroups(sectionRows("low")), false, "section-divider")
+  ];
   const unreachable = data.unreachable || [];
 
   return h("div", null,
