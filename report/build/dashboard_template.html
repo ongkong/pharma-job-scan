@@ -354,7 +354,10 @@ function masterSalaryRecognition(info) {
   var ms = info && info.masterSalary;
   if (!ms) return null;
   var head = ms.masterRecognition ? "인정 확인" : "확인 안 됨";
-  return head + (ms.masterRecognitionNote ? " — " + ms.masterRecognitionNote : "");
+  var note = ms.masterRecognitionNote || "";
+  if (!note) return head;
+  if (note.indexOf(head) === 0) return note;
+  return head + " — " + note;
 }
 function masterSalaryByRole(info) {
   var ms = info && info.masterSalary;
