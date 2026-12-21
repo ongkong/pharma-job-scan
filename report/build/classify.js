@@ -1,5 +1,21 @@
 // 공고 분류 규칙 (2026-11-09 사용자 기준). 대시보드에 인라인되고 Node에서도 테스트 가능.
+function startingSalaryRange(info) {
+  // 신입 기본급(계약 연봉, 성과급 별도) 범위 [하한, 상한] (만원)
+  var ms = info && info.masterSalary;
+  if (ms && Array.isArray(ms.baseRangeManwon) && ms.baseRangeManwon.length === 2) {
+    var lo = Number(ms.baseRangeManwon[0]), hi = Number(ms.baseRangeManwon[1]);
+    if (Number.isFinite(lo) && Number.isFinite(hi)) return [lo, hi];
+  }
+  if (info && Array.isArray(info.estimatedStartingSalaryRange) && info.estimatedStartingSalaryRange.length === 2) {
+    var rlo = Number(info.estimatedStartingSalaryRange[0]), rhi = Number(info.estimatedStartingSalaryRange[1]);
+    if (Number.isFinite(rlo) && Number.isFinite(rhi)) return [rlo, rhi];
+  }
+  return null;
+}
 function startingSalaryAmount(info) {
+  // 4,000만원 기준 판정에는 신입 기본급(성과급 별도) 범위의 중앙값을 사용
+  var range = startingSalaryRange(info);
+  if (range) return Math.round((range[0] + range[1]) / 2);
   if (info && Number.isFinite(info.estimatedStartingSalary)) return info.estimatedStartingSalary;
   const salary = String(info && info.startingSalary || "").split(/[（(]/)[0];
   if (/미확인|확인\s*(불가|안)|정보\s*없/.test(salary)) return null;
@@ -19,7 +35,7 @@ function classifyPosting(p, info) {
   var MIXED = /생산|품질|연구|개발|바이오|\bQC\b|\bQA\b/i;
 
   if (p.excluded && !["fixed-term", "low-salary"].includes(p.excluded)) {
-    var map = { "non-science": "영업·마케팅·경영지원 등 제외 직무", "small-company": "중소기업", "low-salary": "초봉 4천만원 미만", "associate-only": "전문학사 이하 모집(학사 이상은 경력만)", "no-verified-fit": "세부 직무·지원 자격 미확인" };
+    var map = { "non-science": "영업·마케팅·경영지원 등 제외 직무", "small-company": "중소기업", "low-salary": "기본급 4천만원 미만", "associate-only": "전문학사 이하 모집(학사 이상은 경력만)", "no-verified-fit": "세부 직무·지원 자격 미확인" };
     reasons.push(map[p.excluded] || "제외 표시");
   }
   if (NONBIO_EXCL.test(job) && !isCore && !MIXED.test(job)) reasons.push("영업·마케팅·RA·약사·경영지원 직무");
@@ -45,7 +61,7 @@ function classifyPosting(p, info) {
   var pool = /상시|인재\s*풀|Talent\s*Pool/i.test(title + " " + jf + " " + et + " " + noteTxt);
 
   var salaryNum = Number.isFinite(p.annualSalaryManwon) ? p.annualSalaryManwon : startingSalaryAmount(info);
-  if (salaryNum !== null && salaryNum < 4000) reasons.push("초봉 4천만원 미만(" + salaryNum + "만원 추정)");
+  if (salaryNum !== null && salaryNum < 4000) reasons.push("기본급 4천만원 미만(" + salaryNum + "만원 추정)");
 
   var track = "adjacent";
   var NONBIO_RND = /화장품|식품|합성|제제|제형|소재|화학/;
@@ -70,6 +86,6 @@ function classifyPosting(p, info) {
   var companyFit = isLargeCompany || isResearchRole || salaryVerified;
   var recommend = (section === "main" || section === "pool") && track === "core" && companyFit;
   var salaryStatus = info && info.masterSalary ? info.masterSalary.status : null;
-  return { recommend: recommend, section: section, reasons: reasons, track: track, emp: emp, pool: pool, master: master, newgrad: newgrad, salaryNum: salaryNum, salaryStatus: salaryStatus };
+  return { recommend: recommend, section: section, reasons: reasons, track: track, emp: emp, pool: pool, master: master, newgrad: newgrad, salaryNum: salaryNum, salaryRange: startingSalaryRange(info), salaryStatus: salaryStatus };
 }
-if (typeof module !== "undefined") module.exports = { classifyPosting, startingSalaryAmount };
+if (typeof module !== "undefined") module.exports = { classifyPosting, startingSalaryAmount, startingSalaryRange };
