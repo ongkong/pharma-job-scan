@@ -1,29 +1,29 @@
 {
-  "lastUpdated": "2026-12-22",
+  "lastUpdated": "2026-12-23",
   "unreachable": [
     {
-      "company": "LG화학(생명과학)",
-      "note": "careers.lg.com/apply는 JS로 목록을 그리는 SPA라 직접 목록 판독 제한. gmpai 채용달력·검색 기준 생명과학 계열 진행 공고는 여수공장 공정지원 계약직(현장, ~12/31, 현장직 제외 대상)·[상시접수] LG화학 상시 인재등록(전 직무) 2건뿐."
-    },
-    {
       "company": "셀트리온",
-      "note": "recruit.celltrion.com 도메인 접속 불가(연결 오류 지속). celltrion.recruiter.co.kr은 정상 확인(진행 중 0건)."
-    },
-    {
-      "company": "롯데바이오로직스",
-      "note": "인턴 전용 lottebiologics.career.greetinghr.com 페이지 없음(404). 롯데그룹 채용사이트(recruit.lotte.co.kr) 진행 공고 18건 중 롯데바이오로직스 공고 없음."
-    },
-    {
-      "company": "에스티팜",
-      "note": "applydongasocio.career.greetinghr.com에 에스티팜 공고 없음(비티젠·용마로지스·디에이아이만 노출)."
+      "note": "recruit.celltrion.com 도메인 접속 불가(DNS 확인 실패). celltrion.recruiter.co.kr API는 정상 확인(진행 중 0건)."
     },
     {
       "company": "삼성바이오에피스(자체)",
-      "note": "www.samsungbioepis.com SSL 연결 오류로 직접 접속 불가. 삼성커리어스(삼성바이오에피스 필터)에서 진행 중 공고 없음 확인, gmpai 달력에도 진행 공고 없음."
+      "note": "www.samsungbioepis.com SSL 연결 오류로 직접 접속 불가. 삼성커리어스(삼성바이오에피스 필터) 기준 진행 중 0건."
     },
     {
-      "company": "한독·삼양그룹(일부)",
-      "note": "careers.handok.com(목록 JS 로드)·samyang Workday API(HTTP 429)는 직접 목록 판독 제한 → gmpai 채용달력(한독 7건·삼양 2건)으로 대체 확인, 적합 신규 없음."
+      "company": "롯데바이오로직스(인턴)",
+      "note": "lottebiologics.career.greetinghr.com 404. 롯데그룹 채용사이트(recruit.lotte.co.kr) 진행 중 공고 중 롯데바이오로직스 공고 0건."
+    },
+    {
+      "company": "LG화학(생명과학)",
+      "note": "careers.lg.com/apply는 JS로 목록을 그리는 SPA라 직접 목록 판독 제한. gmpai 채용달력 기준 생명과학 계열 진행 공고는 여수공장 공정지원 계약직(현장, ~12/31, 현장직 제외 대상)·[상시접수] LG화학 상시 인재등록(전 직무) 2건뿐."
+    },
+    {
+      "company": "한독",
+      "note": "careers.handok.com은 목록을 JS로 로드해 직접 판독 제한 → gmpai 채용달력(한독 공고: 생산기획팀 육아휴직 대체 계약직 ~12/27 등)으로 대체 확인, 적합 신규 없음."
+    },
+    {
+      "company": "삼양그룹",
+      "note": "samyang Workday API HTTP 429 → gmpai 채용달력 기준 삼양바이오팜 CQC 분석개발팀 분석지원 계약직(기존 등재) 확인, 적합 신규 없음."
     },
     {
       "company": "JW홀딩스(recruiter API)",
@@ -31,11 +31,11 @@
     },
     {
       "company": "인스타그램(the_pharma_recruit, bio_jungsuk)",
-      "note": "로그인·차단으로 직접 확인 못 함. 대신 공개 Threads @bio_jungsuk(휴온스 신입/경력, 중앙백신연구소 등)·LinkedIn the_pharma_recruit(12/17 휴온스)과 gmpai 달력으로 대체 확인."
+      "note": "로그인·차단으로 직접 확인 못 함. 대신 LinkedIn the_pharma_recruit(최신 공개글 12/17)와 gmpai 채용달력으로 대체 확인."
     },
     {
       "company": "잡코리아·캐치",
-      "note": "잡코리아 HTTPS 연결 타임아웃·캐치 HTTP 403으로 키워드 검색 직접 확인 불가. 사람인 키워드 검색(웹)·gmpai 채용달력으로 대체."
+      "note": "잡코리아 HTTPS 연결 타임아웃·캐치 HTTP 403으로 키워드 검색 직접 확인 불가. 사람인 키워드 검색(제약·바이오·QC·분석·생산·공정)·gmpai 채용달력으로 대체."
     }
   ],
   "postings": [
@@ -8331,8 +8331,8 @@
       "processSchedule": null,
       "source": "secondary",
       "sourceLabel": "사람인",
-      "status": "confirmed",
-      "note": "2026-12-21 신규 확인. 사람인 공고(rec_idx=55843389, 접수 2026-12-16~2026-12-22 23:59, D-1). 통합공고 중 횡성공장 QA·QC가 신입/경력·학사↑로 확인되어 등재(영업·약사·경력 전용 부문 제외).",
+      "status": "closed_or_missing",
+      "note": "2026-12-21 신규 확인. 사람인 공고(rec_idx=55843389, 접수 2026-12-16~2026-12-22 23:59, D-1). 통합공고 중 횡성공장 QA·QC가 신입/경력·학사↑로 확인되어 등재(영업·약사·경력 전용 부문 제외). | 2026-12-23 스캔: 마감일 경과로 마감 처리.",
       "firstSeen": "2026-12-21",
       "isNew": false,
       "addedBy": "claude"
@@ -8554,7 +8554,7 @@
       "status": "confirmed",
       "note": "2026-12-22 스캔: 공식 채용사이트(recruiter 138063) 원문 이미지·gmpai 채용달력·서치잡 교차확인. 12~1월 정기 수시 공고(접수 2026-12-21~2027-01-03 23:59). [신입] 석사 이상, 연구직(석사) 5,000만원 이상. 센서 개발자·물질 개발자 2개 포지션을 1개 공고로 모집. 포트폴리오(PPT) 필수.",
       "firstSeen": "2026-12-22",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -8576,7 +8576,7 @@
       "status": "confirmed",
       "note": "2026-12-22 신규 게시(오늘 10:15 오픈) 공식(GreetingHR 249288) 원문 확인. 경력 무관(신입 지원 가능), 계약직 8개월, 강원 춘천 휴젤 연구소. 마감일 미표기(상시·조기 마감 가능). 특허 분석 지원·국책과제·연구소 관리 업무로 바이오 R&D(연구·QC·공정) 핵심 실험 직무는 아닌 지원·기획 성격.",
       "firstSeen": "2026-12-22",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -8598,9 +8598,97 @@
       "status": "confirmed",
       "note": "2026-12-22 스캔: 공식(recruiter 137896) 원문 확인. 화장품 연구 실험 보조 직무로 학력 '전문학사 이하' 모집 → 학사·석사 지원 대상 아님(associate-only).",
       "firstSeen": "2026-12-22",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude",
       "excluded": "associate-only"
+    },
+    {
+      "id": "skbioscience-R262790",
+      "company": "SK바이오사이언스",
+      "title": "배양·정제 공정 보조 계약직 채용",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262790",
+      "jobFunction": "배양·정제 공정 보조 (생산·공정 / Tech R&D)",
+      "employmentType": "신입 (Entry-Level) / 계약직 1년 (비전환 직무 체험형)",
+      "location": "인천 송도",
+      "requiredQualifications": "학력: 학사 이상 ('27년 2월 졸업 예정자 포함). 생명과학 관련 전공(생물학, 생화학, 분자생물학, 미생물학 등) 및 관련 교과목 이수, 배양·정제 관련 전공 지식.",
+      "preferredQualifications": "원문 우대사항 별도 표기 없음.",
+      "jobDescription": "미생물 배양·정제 공정 수행 및 실험 보조, 실험 데이터 및 관련 문서 관리. 근무지 인천 송도, 계약기간 1년(정규직 전환을 전제로 하지 않는 직무 체험형 계약직). 전형: 서류전형 > 면접전형 > 채용검진 > 입사. 지원기간 2026-12-22~2027-01-04 23:59.",
+      "postedDate": "2026-12-22",
+      "deadline": "2027-01-04 23:59",
+      "processSchedule": "서류전형 → 면접전형 → 채용검진 → 입사",
+      "source": "official",
+      "sourceLabel": "SK Careers 공식 채용사이트 (R262790)",
+      "status": "confirmed",
+      "note": "2026-12-23 스캔: SK Careers 공식 상세(R262790) 확인. 2026-12-22 게시(접수 12-22~2027-01-04 23:59), Entry-Level·계약직 1년(정규직 전환 비전제 직무 체험형), 인천 송도. SK 계열 다른 회사 전형 진행 중이면 지원 불가(SK그룹 내 타 채용 공고 중복지원 불가).",
+      "firstSeen": "2026-12-23",
+      "isNew": true,
+      "addedBy": "claude"
+    },
+    {
+      "id": "kyongbo-138167",
+      "company": "경보제약",
+      "title": "[경보제약] 2026년 12월 2차 신입/경력 수시채용(12.22~1.3) — QC(미생물) 신입/경력 계약직",
+      "url": "https://kyongbo.recruiter.co.kr/career/jobs/138167",
+      "jobFunction": "QC(미생물) — 클린룸 환경 모니터링·제조용수/압축가스 샘플링·검체 관리 (품질관리)",
+      "employmentType": "신입/경력 / 계약직 1년 (부문별 상이)",
+      "location": "충남 아산",
+      "requiredQualifications": "부문별 상이. [QC(미생물) 신입/경력 계약직] 학력: 전문학사 이상(학사·석사 지원 가능). 전공: 생물·미생물·생명공학·제약 등 관련 전공. 클린룸 갱의 및 무균 작업 환경 근무 가능자. 계약직 1년.",
+      "preferredQualifications": "미생물 실험실 실습, 인턴 또는 관련 업무 경험자, 인근 거주자 및 즉시 출근 가능자.",
+      "jobDescription": "QC(미생물) 신입/경력 계약직 — 클린룸 제조 구역 환경 모니터링 샘플링 및 부유입자 측정, 제조용수 및 제조용 압축가스 현장 샘플링, 모니터링 샘플 채취 기록서 작성 및 검체 관리. 근무지 충남 아산, 계약직 1년. 그 외 부문: 경영기획(경력 8년 이상), CSO영업(신입/경력·계약직), ADC생산기획(경력), ADC설비(경력·전문학사 이상), ADC BD(경력), QC(미생물)(경력 2~5년). 접수 2026-12-22~2027-01-03 24:00. 전형: 서류전형 → AI역량검사 → 면접전형 → 건강검진·평판조회 → 최종합격.",
+      "postedDate": "2026-12-22",
+      "deadline": "2027-01-04 00:00:59",
+      "processSchedule": "서류전형 → AI 역량검사 → 면접전형 → 건강검진·평판조회 → 최종합격",
+      "source": "official",
+      "sourceLabel": "경보제약 공식 채용사이트(recruiter 138167 공고 이미지 원문 확인)",
+      "status": "confirmed",
+      "note": "2026-12-23 스캔: 공식 recruiter 138167 공고 이미지 원문 확인(2026-12-22 게시, 접수 ~2027-01-03 24:00). 부문별 수시채용 중 지원 가능 부문은 QC(미생물) 신입/경력 계약직(전문학사 이상, 아산, 계약직 1년) — 나머지 부문은 경력 또는 영업.",
+      "firstSeen": "2026-12-23",
+      "isNew": true,
+      "addedBy": "claude"
+    },
+    {
+      "id": "saramin-55891206",
+      "company": "보령바이오파마",
+      "title": "[보령바이오파마] 생산본부 QC1팀 (육아휴직 대체자)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55891206",
+      "jobFunction": "QC1팀 — 시험접수·시험기록서 발행·시험 규격서/방법서 개정·문서관리 (품질관리)",
+      "employmentType": "계약직 13개월 (육아휴직 대체) / 경력무관(신입 포함)",
+      "location": "충북 진천군 광혜원면 사동길 2 (보령바이오파마)",
+      "requiredQualifications": "학력: 고교졸업 이상(학사·석사 지원 가능). 경력: 경력 무관(신입 포함).",
+      "preferredQualifications": "원문 우대사항 별도 표기 없음.",
+      "jobDescription": "보령바이오파마 생산본부 QC1팀 (육아휴직 대체자) — ERP, 시험접수 및 통보, 시험기록서 발행, 시험 규격서·방법서 재개정, 문서관리 및 담당 기타 업무. 고용형태: 계약직 13개월, 급여: 면접 후 결정, 근무요일·시간: 주 5일(월~금) 08:00~17:00. 접수 2026-12-21 10:00~2027-01-03 24:00. 제출서류: 자사양식 이력서. 전형: 서류전형 → 1차면접 → 최종합격.",
+      "postedDate": "2026-12-21",
+      "deadline": "2027-01-03 23:59",
+      "processSchedule": "서류전형 → 1차면접 → 최종합격",
+      "source": "secondary",
+      "sourceLabel": "사람인 (rec_idx 55891206)",
+      "status": "confirmed",
+      "note": "2026-12-23 스캔: 사람인 상세(rec_idx 55891206) 원문 확인(등록일 12-21, 접수 12-21 10:00~2027-01-03 23:59). 고교졸업 이상(학사·석사 지원 가능)·경력무관(신입 포함), 계약직 13개월(육아휴직 대체), 충북 진천. 시험 기록·문서관리 등 QC 지원(행정) 성격.",
+      "firstSeen": "2026-12-23",
+      "isNew": true,
+      "addedBy": "claude"
+    },
+    {
+      "id": "saramin-55900983",
+      "company": "보령바이오파마",
+      "title": "[보령바이오파마] 생산본부 VC팀 채용 공고(계약직)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55900983",
+      "jobFunction": "생산본부 VC팀 — 세포 배양(Bioreactor)·단백질 분리정제(UF, FPLC)·GMP 유지관리 (생산·공정)",
+      "employmentType": "신입 / 계약직 12개월",
+      "location": "충북 진천군 광혜원면 사동길 2 (보령바이오파마)",
+      "requiredQualifications": "신입. 학력: 대학교졸업(4년) 이상(석사 포함). 전공: 유전·바이오·생명·화학·생화학·제약 등 관련 전공.",
+      "preferredQualifications": "미생물 및 동물세포 배양, 정제 경험자 우대.",
+      "jobDescription": "생산본부 VC팀 — 세포 배양 공정(Bioreactor 및 배양 공정), 단백질 분리 정제(UF, FPLC 및 정제 공정), GMP 유지 관리. 고용형태: 계약직 12개월, 급여: 면접 후 결정, 근무지: 충북 진천군 광혜원면 사동길 2. 접수 2026-12-22 08:00~2027-01-03 24:00. 제출서류: 사람인 온라인 이력서. 전형: 서류전형 → 1차면접 → 최종합격.",
+      "postedDate": "2026-12-22",
+      "deadline": "2027-01-03 23:59",
+      "processSchedule": "서류전형 → 1차면접 → 최종합격",
+      "source": "secondary",
+      "sourceLabel": "사람인 (rec_idx 55900983)",
+      "status": "confirmed",
+      "note": "2026-12-23 스캔: 사람인 상세(rec_idx 55900983) 원문 확인(등록일 12-22, 접수 12-22 08:00~2027-01-03 23:59). 신입, 대졸(4년) 이상, 계약직 12개월, 충북 진천. 배양·정제·GMP 업무로 석사 지원 가능.",
+      "firstSeen": "2026-12-23",
+      "isNew": true,
+      "addedBy": "claude"
     }
   ],
   "excludedNote": "excluded=non-science: 문과 직무(총무/인사/영업/마케팅/구매/IR 등)는 사용자 요청(2026-11-09)으로 대시보드에서 숨김. 삭제 아님."
