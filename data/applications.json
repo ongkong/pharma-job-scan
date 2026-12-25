@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-25",
   "statuses": [
     "관심",
     "작성중",
@@ -268,7 +268,7 @@
       "id": "lotte-qc-analysis-202611",
       "company": "롯데바이오로직스",
       "role": "2026년 11월 롯데바이오로직스 QC Analysis 계약직 채용",
-      "status": "결과 대기",
+      "status": "불합격",
       "appliedDate": "2026-12-01",
       "deadline": null,
       "nextEvents": [],
@@ -383,6 +383,31 @@
       "memo": "서류 결과 대기",
       "recordDate": "2026-12-20",
       "recordNumber": 25
+    },
+    {
+      "id": "gcbiopharma-production-planning-intern-20261223",
+      "company": "GC녹십자",
+      "role": "생산기획 채용전제형 인턴 (청주 바이오플랜트)",
+      "status": "지원완료",
+      "appliedDate": "2026-12-23",
+      "deadline": "2027-01-03",
+      "deadlineTime": "23:59",
+      "nextEvents": [
+        {
+          "label": "AI역검",
+          "date": "2027-01-08",
+          "dateEnd": "2027-01-10"
+        },
+        {
+          "label": "직무면접",
+          "date": "2027-01-19",
+          "dateEnd": "2027-01-21"
+        }
+      ],
+      "postingId": "gcbiopharma-3055",
+      "memo": "서류 결과 대기, 1/3 23:59까지 지원서 수정 가능",
+      "recordDate": "2026-12-23",
+      "recordNumber": 26
     }
   ]
 }
