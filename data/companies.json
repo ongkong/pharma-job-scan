@@ -5709,5 +5709,348 @@
       "masterRecognitionNote": "확인 안 됨(석사 가산 미반영)"
     },
     "masterSalaryUpdated": "2026-12-26"
+  },
+  "알테오젠": {
+    "company": "알테오젠",
+    "startingSalary": "석사 신입 연봉 4,600만원 (신입은 3개월 인턴 단기계약 후 정규직, 인턴 기간 연봉의 90%) — 공식 채용공고 기준",
+    "avgSalary": "약 14,911만원 (2025 사업보고서 1인 평균 급여, 직원 161명) — 전 직원 평균이며 신입 초봉 아님",
+    "talentPhilosophy": "확인 못 함 (공식 인재상 문구 미확인)",
+    "benefits": "확인 못 함 (공고에 복리후생 상세 미기재)",
+    "cultureRating": "확인 못 함",
+    "cultureNote": "확인 못 함",
+    "source": "알테오젠 공식 채용공고(alteogen.com/kr/sub/careers/recruit.php, 2026-03 R&D 연구원·2026-12 RA그룹), 케이잡스 알테오젠 채용 정리(2026-12-03), DART 2025 사업보고서",
+    "lastUpdated": "2026-12-28",
+    "note": "코스닥 상장(196170) 바이오 신약개발사(ALT-B4 SC 제형변환 플랫폼 등). 본사·연구소 대전 유성구, 서울 연구소·사무소. 공채 시즌 없이 수시채용. 2026-12-28 기준 진행 중 공고 없음(12월 RA그룹·정보보안 공고 12-13 마감).",
+    "recommendTier": "A",
+    "recommendReason": "석사 신입 연봉 4,600만원(공식 공고 확인)으로 초봉 4천 기준 충족. 다만 전기화학 바이오센서 배경과 직접 겹치는 직무는 제한적이고 현재 진행 중 적합 공고 없음",
+    "companySize": "중견기업",
+    "companySizeNote": "코스닥 상장, 2025년 매출 2,028억원·직원 161명(사업보고서). 공시대상기업집단 미지정",
+    "estimatedStartingSalary": 4600,
+    "estimatedStartingSalaryStatus": "확인",
+    "masterSalary": {
+      "baseRangeManwon": [
+        4600,
+        4600
+      ],
+      "status": "확인",
+      "byRole": {
+        "production": null,
+        "qcAnalysis": null,
+        "rnd": {
+          "rangeManwon": [
+            4600,
+            4600
+          ],
+          "note": "석사 신입 기준, 공식 공고 명시"
+        }
+      },
+      "sources": [
+        {
+          "name": "알테오젠 공식 채용공고(신약개발 R&D 연구원 모집, 2026-03) — '연봉 4,600만원(석사 신입기준)'",
+          "year": "2026",
+          "figure": "4,600만원",
+          "url": "https://www.invione.com/jobs/recruitment/open/detail/157390"
+        },
+        {
+          "name": "케이잡스 알테오젠 채용(2026-12 RA그룹 공고 기준 석사 신입 연봉 4,600만원)",
+          "year": "2026",
+          "figure": "4,600만원",
+          "url": "https://kjobs.co.kr/company-jobs/group/alteogen"
+        }
+      ],
+      "year": "2026",
+      "note": "성과급 별도 여부는 공고에 명시 안 됨. 신입은 3개월 인턴 단기계약(연봉 90%) 후 정규직 전환.",
+      "masterRecognition": true,
+      "masterRecognitionNote": "석사 신입 기준 금액으로 공고에 명시"
+    },
+    "masterSalaryUpdated": "2026-12-28",
+    "estimatedStartingSalaryRange": [
+      4600,
+      4600
+    ]
+  },
+  "에이비엘바이오": {
+    "company": "에이비엘바이오",
+    "startingSalary": "대졸 초임 약 5,000만원 (인크루트 2026) / 신입 기본급 추정 4,300만원·영끌 4,850만원 (머니샐러리 2026-09 추정) — 공식 초봉 미공개, 추정",
+    "avgSalary": "약 12,406만원 (2025 사업보고서 1인 평균 급여, 직원 108명) — 전 직원 평균이며 신입 초봉 아님",
+    "talentPhilosophy": "확인 못 함 (공식 인재상 문구 미확인)",
+    "benefits": "확인 못 함 (공고에 복리후생 상세 미기재)",
+    "cultureRating": "확인 못 함",
+    "cultureNote": "확인 못 함",
+    "source": "인크루트(대졸초임 5,000, 2026), 머니샐러리(2026-09 추정), 조로의 JOB연구소(2026-12-21 신입 추정 5,159), DART 2025 사업보고서, ABL Bio 공식 GreetingHR 채용사이트",
+    "lastUpdated": "2026-12-28",
+    "note": "코스닥 상장(298380) 이중항체(GRAB) 플랫폼 신약개발사. 서울 강남구 봉은사로 456. 공채 시즌 없이 포지션별 수시채용, 2026-12-28 기준 진행 중 공고는 R&D 상시모집(인재풀, 경력 무관) 1건.",
+    "recommendTier": "A",
+    "recommendReason": "대졸 초임 추정 5,000만원(인크루트 2026)으로 기준 충족, R&D 상시모집으로 인재풀 등록 가능. 다만 초봉이 추정치이고 직무별 세부 조건은 포지션 공고 확인 필요",
+    "companySize": "중견기업",
+    "companySizeNote": "코스닥 상장, 2025년 매출 약 1,400억원대·직원 108명(사업보고서). 공시대상기업집단 미지정",
+    "estimatedStartingSalary": 4700,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "baseRangeManwon": [
+        4400,
+        5000
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": null,
+        "qcAnalysis": null,
+        "rnd": {
+          "rangeManwon": [
+            4400,
+            5000
+          ],
+          "note": "석사 연구직 기준 추정"
+        }
+      },
+      "sources": [
+        {
+          "name": "인크루트(에이비엘바이오 대졸초임연봉)",
+          "year": "2026",
+          "figure": "5,000만원",
+          "url": "https://www.incruit.com/company/1685258347/salary"
+        },
+        {
+          "name": "머니샐러리(신입 기본급 추정 4,300·총 연봉 추정 4,850)",
+          "year": "2026",
+          "figure": "기본급 4,300만원",
+          "url": "https://www.moneysalary.com/salary-db/abl-bio"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정)",
+          "year": "2026",
+          "figure": "5,159만원",
+          "url": "https://job.jobzorro.kr/company/c/%EC%97%90%EC%9D%B4%EB%B9%84%EC%97%98%EB%B0%94%EC%9D%B4%EC%98%A4/"
+        }
+      ],
+      "year": "2026",
+      "note": "성과급 별도 여부 출처마다 상이. 공식 초봉 미공개.",
+      "masterRecognition": false,
+      "masterRecognitionNote": "확인 안 됨(석사 가산 미반영)"
+    },
+    "masterSalaryUpdated": "2026-12-28",
+    "estimatedStartingSalaryRange": [
+      4400,
+      5000
+    ]
+  },
+  "아모레퍼시픽": {
+    "company": "아모레퍼시픽",
+    "startingSalary": "신입 기본급 추정 약 4,800만원 (머니샐러리 2026-09 추정) / 4,600만원 (키미 2026-12 추정) / 4,860만원 (조로의 JOB연구소 2026-12 추정) — 공식 초봉 미공개(2026 신입 초봉 공식 금액 확인 불가)",
+    "avgSalary": "공시 1인 평균 1억 200만원 (2025 사업보고서, 직원 4,748명, 평균 근속 13.7년) — 전 직원 평균이며 신입 초봉 아님",
+    "talentPhilosophy": "확인 못 함 (공식 인재상 문구 미확인)",
+    "benefits": "확인 못 함 (공고에 복리후생 상세 미기재)",
+    "cultureRating": "확인 못 함",
+    "cultureNote": "확인 못 함",
+    "source": "머니샐러리(2026-09 추정), 키미 기업정보(2026-12-27 추정), 조로의 JOB연구소(2026-12-20 추정), DART 2025 사업보고서, 아모레퍼시픽 공식 채용(careers.apgroup.com)",
+    "lastUpdated": "2026-12-28",
+    "note": "화장품·뷰티 대기업. '화장품사 규칙' 적용으로 연구·분석·QC 직무만 편입 대상. 공식 채용 careers.apgroup.com. 2026-12-28 기준 진행 중 공고는 경력직(글로벌 마케팅·커머셜·GTM·EMEA 사업개발 등) 위주 — 2026 하반기 신입 품질관리(QC/QA)는 12-06 마감, 소재연구(석사)는 11-20 마감, 뷰티제조 신입은 11-20 마감.",
+    "recommendTier": "A",
+    "recommendReason": "화장품 대기업으로 신입 기본급 추정 4,600~4,860만원(추정)으로 기준 충족, 2026 하반기에도 신입 QC/QA·소재연구(석사) 공고를 낸 이력 확인. 현재 진행 중 적합 신입 공고 없음(0건)",
+    "companySize": "대기업",
+    "companySizeNote": "코스피 상장(090430), 2025년 매출 4.2조원대·직원 4,748명(사업보고서)",
+    "estimatedStartingSalary": 4800,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "baseRangeManwon": [
+        4600,
+        4860
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": null,
+        "qcAnalysis": {
+          "rangeManwon": [
+            4600,
+            4860
+          ],
+          "note": "성과급 제외 기본급 추정"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4600,
+            4860
+          ],
+          "note": "성과급 제외 기본급 추정"
+        }
+      },
+      "sources": [
+        {
+          "name": "머니샐러리(신입 기본급 추정 4,800·총 연봉 추정 5,300)",
+          "year": "2026",
+          "figure": "기본급 4,800만원",
+          "url": "https://www.moneysalary.com/salary-db/amorepacific"
+        },
+        {
+          "name": "키미 기업정보(대졸 신입 초봉 추정)",
+          "year": "2026",
+          "figure": "4,600만원",
+          "url": "https://company.kyminfo.com/company/amorepacific/"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정)",
+          "year": "2026",
+          "figure": "4,860만원",
+          "url": "https://job.jobzorro.kr/company/c/%EC%95%84%EB%AA%A8%EB%A0%88%ED%8D%BC%EC%8B%9C%ED%94%BD/"
+        }
+      ],
+      "year": "2026",
+      "note": "모두 민간 추정치. 공식 초봉·사업보고서 초봉 항목 없음.",
+      "masterRecognition": false,
+      "masterRecognitionNote": "확인 안 됨(석사 가산 미반영)"
+    },
+    "masterSalaryUpdated": "2026-12-28",
+    "estimatedStartingSalaryRange": [
+      4600,
+      4860
+    ]
+  },
+  "LG생활건강": {
+    "company": "LG생활건강",
+    "startingSalary": "대졸 초임 6,570만원 (인크루트 2026) / 신입 기본급 추정 5,500만원·영끌 6,900만원 (머니샐러리 2026-09) — 공식 초봉 미공개, 추정",
+    "avgSalary": "공시 1인 평균 8,634만원 (2025 사업보고서, 직원 4,013명, 평균 근속 15.1년) — 전 직원 평균이며 신입 초봉 아님",
+    "talentPhilosophy": "확인 못 함 (공식 인재상 문구 미확인)",
+    "benefits": "확인 못 함 (공고에 복리후생 상세 미기재)",
+    "cultureRating": "확인 못 함",
+    "cultureNote": "확인 못 함",
+    "source": "인크루트(대졸초임 6,570, 2026), 머니샐러리(2026-09 추정), 조로의 JOB연구소(2026-12-22 추정), DART 2025 사업보고서, LG생활건강 채용안내(lghnh.com/recruit)",
+    "lastUpdated": "2026-12-28",
+    "note": "화장품·생활용품 대기업. '화장품사 규칙' 적용으로 연구·분석·QC 직무만 편입 대상. 공식 채용 안내 lghnh.com/recruit(지원 사이트 apply.lg.com은 이 환경에서 DNS 조회 불가). 2026-12-27 외부 스캔 기록 기준 신규 공고 없음 — 최근 신입 공고는 2026 하반기 신입사원(09-01 마감)·HR 신입(11-12), 진행 중 적합 신입 공고 없음.",
+    "recommendTier": "A",
+    "recommendReason": "화장품 대기업으로 대졸 초임 6,570만원(인크루트 2026)·기본급 추정 5,500만원으로 기준 충족. 다만 현재 진행 중 적합 신입 공고 없음(0건)",
+    "companySize": "대기업",
+    "companySizeNote": "코스피 상장(051900), 2025년 매출 6조원대·직원 4,013명(사업보고서). LG그룹 계열",
+    "estimatedStartingSalary": 5500,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "baseRangeManwon": [
+        5500,
+        6570
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": null,
+        "qcAnalysis": {
+          "rangeManwon": [
+            5500,
+            6570
+          ],
+          "note": "성과급 제외 기본급 추정"
+        },
+        "rnd": {
+          "rangeManwon": [
+            5500,
+            6570
+          ],
+          "note": "성과급 제외 기본급 추정"
+        }
+      },
+      "sources": [
+        {
+          "name": "인크루트(LG생활건강 대졸초임연봉)",
+          "year": "2026",
+          "figure": "6,570만원",
+          "url": "https://www.incruit.com/company/1683334654/salary"
+        },
+        {
+          "name": "머니샐러리(신입 기본급 추정 5,500·총 연봉 추정 6,900)",
+          "year": "2026",
+          "figure": "기본급 5,500만원",
+          "url": "https://www.moneysalary.com/salary-db/lg-hnh"
+        },
+        {
+          "name": "조로의 JOB연구소(신입 추정)",
+          "year": "2026",
+          "figure": "5,467만원",
+          "url": "https://job.jobzorro.kr/company/c/%EC%97%98%EC%A7%80%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95/"
+        }
+      ],
+      "year": "2026",
+      "note": "출처 편차 있음(인크루트 6,570 vs 머니샐러리 기본급 5,500 vs 조로 5,467). 성과급 포함 여부 불명.",
+      "masterRecognition": false,
+      "masterRecognitionNote": "확인 안 됨(석사 가산 미반영)"
+    },
+    "masterSalaryUpdated": "2026-12-28",
+    "estimatedStartingSalaryRange": [
+      5500,
+      6570
+    ]
+  },
+  "코스맥스": {
+    "company": "코스맥스",
+    "startingSalary": "대졸 초임 5,070만원 (인크루트 2026) / 신입 기본급 추정 4,600만원·영끌 5,300만원 (머니샐러리 2026-09) — 직군 편차 큼: 2026-07 물류팀 A직군 신입 공고 연봉 3,760만원(고졸↑) 사례 있음",
+    "avgSalary": "공시 1인 평균 7,795만원 (2025 사업보고서, 직원 1,565명, 평균 근속 6.5년) — 전 직원 평균이며 신입 초봉 아님",
+    "talentPhilosophy": "확인 못 함 (공식 인재상 문구 미확인)",
+    "benefits": "확인 못 함 (공고에 복리후생 상세 미기재)",
+    "cultureRating": "확인 못 함",
+    "cultureNote": "확인 못 함",
+    "source": "인크루트(대졸초임 5,070, 2026), 머니샐러리(2026-09 추정), DART 2025 사업보고서, 코스맥스그룹 공식 채용(cosmax.recruiter.co.kr)",
+    "lastUpdated": "2026-12-28",
+    "note": "화장품 ODM 1위 기업(코스피 192820). '화장품사 규칙' 적용으로 연구·분석·QC 직무만 편입 대상. 공식 채용 cosmax.recruiter.co.kr. 2026-12-27 마감 '코스맥스㈜ 품질본부 신입사원 채용'은 전문대 기졸업자(전문학사) 대상·평택/화성 근무여서 대상 아님. 2026-12-28 기준 진행 중 적합 신입 공고 없음.",
+    "recommendTier": "A",
+    "recommendReason": "화장품 ODM 대기업(코스피)·대졸 초임 5,070만원(인크루트 2026)으로 기준 충족, 품질본부 신입 등 QC 신입 채용 이력 확인. 다만 직군 편차 크고 현재 진행 중 적합 신입 공고 없음",
+    "companySize": "중견기업",
+    "companySizeNote": "코스피 상장(192820), 2025년 매출 2조원대·직원 1,565명(사업보고서). 사람인·채용사이트 기업형태 중견기업 표기. 공시대상기업집단 미지정",
+    "estimatedStartingSalary": 4800,
+    "estimatedStartingSalaryStatus": "추정",
+    "masterSalary": {
+      "baseRangeManwon": [
+        4600,
+        5070
+      ],
+      "status": "추정",
+      "byRole": {
+        "production": {
+          "rangeManwon": [
+            3760,
+            5070
+          ],
+          "note": "물류/생산 A직군 신입 공고 3,760만원(2026-07, 고졸↑) 사례 있음 — 직군 편차 큼"
+        },
+        "qcAnalysis": {
+          "rangeManwon": [
+            4600,
+            5070
+          ],
+          "note": "성과급 제외 기본급 추정"
+        },
+        "rnd": {
+          "rangeManwon": [
+            4600,
+            5070
+          ],
+          "note": "성과급 제외 기본급 추정"
+        }
+      },
+      "sources": [
+        {
+          "name": "인크루트(코스맥스 대졸초임연봉)",
+          "year": "2026",
+          "figure": "5,070만원",
+          "url": "https://www.incruit.com/company/1684784724/salary"
+        },
+        {
+          "name": "머니샐러리(신입 기본급 추정 4,600·총 연봉 추정 5,300)",
+          "year": "2026",
+          "figure": "기본급 4,600만원",
+          "url": "https://www.moneysalary.com/salary-db/cosmax"
+        },
+        {
+          "name": "인크루트 채용공고(코스맥스 물류팀 A직군 신입, 연봉 3,760만원, 2026-07, 고졸↑)",
+          "year": "2026",
+          "figure": "3,760만원",
+          "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2607210001215"
+        }
+      ],
+      "year": "2026",
+      "note": "직군·학력 편차 큼. 대졸 사무·연구직 기준 추정 4,600~5,070만원.",
+      "masterRecognition": false,
+      "masterRecognitionNote": "확인 안 됨(석사 가산 미반영)"
+    },
+    "masterSalaryUpdated": "2026-12-28",
+    "estimatedStartingSalaryRange": [
+      4600,
+      5070
+    ]
   }
 }
