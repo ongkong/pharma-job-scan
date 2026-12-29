@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "unreachable": [
     {
       "company": "셀트리온",
-      "note": "recruit.celltrion.com 도메인 접속 불가(DNS 확인 실패·브라우저 ERR_TUNNEL_CONNECTION_FAILED, 8일째). 구 도메인 폐기 추정 — 셀트리온 공식 홈페이지(celltrion.com/ko-kr/careers)도 이제 celltrion.recruiter.co.kr/career/home만 링크. celltrion.recruiter.co.kr는 직접 확인 성공(진행 중 0건)."
+      "note": "recruit.celltrion.com 도메인 접속 불가(DNS 확인 실패·브라우저 ERR_TUNNEL_CONNECTION_FAILED, 9일째). 구 도메인 폐기 추정 — 셀트리온 공식 홈페이지(celltrion.com/ko-kr/careers)도 이제 celltrion.recruiter.co.kr/career/home만 링크. celltrion.recruiter.co.kr는 직접 확인 성공(2026-12-30 진행 중 2건: 신입 계약직 137857·137848)."
     },
     {
       "company": "삼성바이오에피스(자체)",
@@ -11,11 +11,11 @@
     },
     {
       "company": "롯데바이오로직스(인턴)",
-      "note": "기존 lottebiologics.career.greetinghr.com 404(주소 바뀜). 새 채용 페이지 https://www.lottebiologics.com/en/careers 확인 → 국내 지원은 그룹 채용사이트(recruit.lotte.co.kr)로 연결(바이오로직스 공고 0건)."
+      "note": "기존 lottebiologics.career.greetinghr.com 404(주소 바뀜). 새 채용 페이지 https://www.lottebiologics.com/en/careers 확인 → 국내 지원은 그룹 채용사이트(recruit.lotte.co.kr)로 연결(2026-12-30 롯데바이오로직스 경력사원·계약직 3건 진행 중, 모두 경력 요건)."
     },
     {
       "company": "인스타그램(the_pharma_recruit, bio_jungsuk)",
-      "note": "로그인·차단으로 직접 확인 못 함(8일째). gmpai 채용달력(bio_jungsuk 공식 달력)으로 대체 확인."
+      "note": "로그인·차단으로 직접 확인 못 함(9일째). gmpai 채용달력(bio_jungsuk 공식 달력)으로 대체 확인."
     }
   ],
   "postings": [
@@ -7165,12 +7165,12 @@
       "preferredQualifications": "산제포장기·캡슐충전기 운용 경력, 완제 공정 설비 운용 경력, 의약품·건강기능식품 GMP 경험",
       "jobDescription": "건강기능식품 및 의약품 완제 제조, 완제 설비(캡슐충전기·산제포장기·병포장기) 운용, 완제품 포장 업무, GMP 설비 운용 및 문서 작성. 정규직(신입 수습 3개월, 기본급 90%), 08:30~17:30.",
       "postedDate": "2026-12-17",
-      "deadline": "2026-12-28 23:59",
+      "deadline": "2027-01-04 23:59",
       "processSchedule": null,
       "source": "official",
       "sourceLabel": "종근당바이오 공식 채용사이트(사람인 상세 교차확인)",
-      "status": "closed_or_missing",
-      "note": "2026-12-18 신규 확인. 사람인 상세(rec_idx=55866934)에서 접수기간(2026-12-17~12-28), 경력무관·정규직, 학력·업무 확인. [2026-12-29] 마감일(2026-12-28 23:59) 경과로 마감 처리.",
+      "status": "confirmed",
+      "note": "2026-12-18 신규 확인. 사람인 상세(rec_idx=55866934)에서 접수기간(2026-12-17~12-28), 경력무관·정규직, 학력·업무 확인. [2026-12-29] 마감일(2026-12-28 23:59) 경과로 마감 처리. [2026-12-30] 종근당바이오 공식 채용사이트(ckdbio.careers.team)에서 접수기간이 2026.12.17~2027.1.4로 연장된 것을 확인 → 마감 해제·진행 중 복원.",
       "firstSeen": "2026-12-18",
       "isNew": false
     },
@@ -8046,8 +8046,8 @@
       "processSchedule": null,
       "source": "secondary",
       "sourceLabel": "사람인",
-      "status": "confirmed",
-      "note": "2026-12-21 신규 확인. 사람인 공고(rec_idx=55841566, D-8).",
+      "status": "closed_or_missing",
+      "note": "2026-12-21 신규 확인. 사람인 공고(rec_idx=55841566, D-8). [2026-12-30] 마감일(2026-12-29 23:59) 경과로 마감 처리.",
       "firstSeen": "2026-12-21",
       "isNew": false,
       "addedBy": "claude"
@@ -9117,7 +9117,7 @@
       "status": "confirmed",
       "note": "2026-12-29 신규 확인. SK Careers 공식 상세(R262784)에서 접수기간(2026-12-28~2027-01-10 23:59), 계약직 6개월·평가 후 정규직 전환, 안동분획센터, 학력 '초대졸 이하(4년제 대학 졸업자는 지원자격 없음)' 확인 → 학사·석사 지원 불가(associate-only). SK 계열 다른 회사 전형 진행 중이면 지원 불가.",
       "firstSeen": "2026-12-29",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude",
       "excluded": "associate-only"
     },
@@ -9140,7 +9140,7 @@
       "status": "confirmed",
       "note": "2026-12-29 신규 확인. 공식 상세(64bc8f59…) 및 Workday 공식 목록에서 접수기간(2026-12-28~2027-01-11), 계약직 1년, 오송공장, 전문학사 이상·주/야 교대근무 확인 → 현장 생산(교대) 계약직으로 제외.",
       "firstSeen": "2026-12-29",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -9162,7 +9162,7 @@
       "status": "confirmed",
       "note": "2026-12-29 신규 확인(12-2 마감분의 재공고, 새 공고 ID). 공식 상세(7afe920d…)에서 접수기간(2026-12-23~2027-01-11), 자격 '전문학사 학위 보유자(학사 학위 이상 지원 불가)', 향남공장, 신입 3개월 인턴 후 정규직 전환 평가 확인 → 학사·석사 지원 불가로 제외.",
       "firstSeen": "2026-12-29",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -9184,7 +9184,7 @@
       "status": "confirmed",
       "note": "2026-12-29 신규 확인. 공식 상세(138498)에서 접수기간(2026-12-28~2027-01-10 23:59), 영업지원·계약직 6개월·서울 확인 → 영업지원(비연구) 직무로 제외.",
       "firstSeen": "2026-12-29",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -9206,7 +9206,7 @@
       "status": "confirmed",
       "note": "2026-12-29 신규 확인. 공식 상세(138502)에서 접수기간(2026-12-28~2027-01-10 23:59), 색채 연구 지원(샘플 제작·포장 지원, 계약직 6개월), 학력 '학사 이하'(석사는 학력 상한 초과) 확인 → 화장품 연구 지원·단기 비전환 보조로 후순위(low), 추천 아님.",
       "firstSeen": "2026-12-29",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -9229,7 +9229,7 @@
       "annualSalaryManwon": 3240,
       "note": "2026-12-29 신규 확인. 공식 상세(138503)에서 접수기간(2026-12-28~2027-01-10 23:59), 고졸 이상·2조 2교대·생산 보조·월 270만원 이상(연 3,240만원) 확인 → 현장 생산 보조(고졸·교대·기본급 4천 미만) 제외.",
       "firstSeen": "2026-12-29",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -9251,7 +9251,7 @@
       "status": "confirmed",
       "note": "2026-12-29 gmpai 채용달력 신규 행에서 확인 후 Sartorius Workday 공식 상세(R43710) 판독. 'Posted 5 Days Ago'(약 2026-12-24 등재), Songdo, Full time, 학력 고교 졸업 이상(전문학사 이상 우대)·교대근무 유연 대응 → 클린룸 현장 생산 오퍼레이터로 제외.",
       "firstSeen": "2026-12-29",
-      "isNew": true,
+      "isNew": false,
       "addedBy": "claude"
     },
     {
@@ -9274,6 +9274,162 @@
       "annualSalaryManwon": 3204,
       "note": "2026-12-29 사람인 종근당 천안공장 기업페이지에서 신규 확인. 접수 시작 2026-11-13, 채용시 마감, 학력무관·계약직 1년·2교대/3교대·월 267만원 이상(연 3,204만원) → 현장 생산직(학력무관·교대·기본급 4천 미만) 제외.",
       "firstSeen": "2026-12-29",
+      "isNew": false,
+      "addedBy": "claude"
+    },
+    {
+      "id": "celltrion-137857",
+      "company": "셀트리온",
+      "title": "사내 복리후생 및 총무 운영지원 분야 신입 채용 (계약직)",
+      "url": "https://celltrion.recruiter.co.kr/career/jobs/137857",
+      "jobFunction": "총무·복리후생 운영지원 — 복리후생 제도·사내 편의시설 운영, 임직원 복지 서비스, 사내외 행사·의전, 총무 행정",
+      "employmentType": "신입 / 계약직(1년, 정규직 전환 불가 · 회사 사정에 따라 1년 연장 가능)",
+      "location": "인천 송도",
+      "requiredQualifications": "전문학사 학위 소지자 (2027년 2월 졸업예정자 포함) / 현장 업무 수행 및 유관부서 커뮤니케이션 역량 / 책임감·성실함",
+      "preferredQualifications": "임직원 복리후생·의전·행사 관련 업무 경험, SAP·MS Office 활용 능력, 현장 요청에 신속·유연한 대응",
+      "jobDescription": "사내 복리후생 및 행사 운영지원 — 복리후생 제도·사내 편의시설 운영·관리, 임직원 복지 서비스 지원, 대내외 주요 행사 준비·의전 지원, 총무 관련 행정업무 지원. 계약직 1년(정규직 전환 불가), 인천 송도. 전형: 서류전형/역량검사 → 면접전형 → 채용검진 → 최종합격.",
+      "postedDate": "2026-12-29",
+      "deadline": "2027-01-10 23:59",
+      "processSchedule": "서류전형/역량검사 → 면접전형 → 채용검진 → 최종합격",
+      "source": "official",
+      "sourceLabel": "셀트리온 공식 채용사이트(celltrion.recruiter.co.kr)",
+      "status": "confirmed",
+      "note": "2026-12-30 신규 확인. 공식 상세(137857)에서 접수기간(2026.12.29~2027.01.10 23:59), 신입·계약직 1년(정규직 전환 불가), 인천 송도, 필수 '전문학사 학위 소지자' 확인 → 총무·복리후생 운영지원(비연구·비생산) 직무로 제외. 셀트리온 그룹 내 재직자·전형 진행자는 그룹 내 타 공고 중복 지원 불가.",
+      "firstSeen": "2026-12-30",
+      "isNew": true,
+      "addedBy": "claude",
+      "excluded": "non-science"
+    },
+    {
+      "id": "celltrion-137848",
+      "company": "셀트리온",
+      "title": "문서관리 분야 신입 채용 (계약직)",
+      "url": "https://celltrion.recruiter.co.kr/career/jobs/137848",
+      "jobFunction": "문서관리 — 문서고 관리, GMP 문서 발행·회수 관리, 품질 문서 관리",
+      "employmentType": "신입 / 계약직(1년, 정규직 전환 불가 · 회사 사정에 따라 1년 연장 가능)",
+      "location": "인천 송도",
+      "requiredQualifications": "고등학교 졸업자 또는 전문학사 학위 소지자 (2027년 2월 졸업예정자 포함) / MS Office 등 컴퓨터 프로그램 사용 가능자 — 학사·석사 지원 불가",
+      "preferredQualifications": "유관 업무 경험 보유자",
+      "jobDescription": "문서관리 — 문서고 관리, GMP 문서 발행 및 회수 관리, 품질 문서 관리. 계약직 1년(정규직 전환 불가), 인천 송도. 전형: 서류전형/역량검사 → 면접전형 → 채용검진 → 최종합격.",
+      "postedDate": "2026-12-29",
+      "deadline": "2027-01-10 23:59",
+      "processSchedule": "서류전형/역량검사 → 면접전형 → 채용검진 → 최종합격",
+      "source": "official",
+      "sourceLabel": "셀트리온 공식 채용사이트(celltrion.recruiter.co.kr)",
+      "status": "confirmed",
+      "note": "2026-12-30 신규 확인. 공식 상세(137848)에서 접수기간(2026.12.29~2027.01.10 23:59), 신입·계약직 1년(정규직 전환 불가), 필수 '고등학교 졸업자 또는 전문학사 학위 소지자(2027년 2월 졸업예정자 포함)' 확인 → 학사·석사 지원 불가(associate-only). GMP 문서 발행·회수·문서고 관리.",
+      "firstSeen": "2026-12-30",
+      "isNew": true,
+      "addedBy": "claude",
+      "excluded": "associate-only"
+    },
+    {
+      "id": "dkpharm-138680",
+      "company": "동국제약",
+      "title": "생산본부 연고팀 채용 ~ 01/03",
+      "url": "https://dkpharm.recruiter.co.kr/career/jobs/138680",
+      "jobFunction": "생산2부 연고팀 — 연고제품 포장 업무, 포장 자재 준비 및 포장 공정 보조, 포장 완료품 정리",
+      "employmentType": "신입·경력 / 계약직(1개월 또는 2개월)",
+      "location": "충북 진천공장",
+      "requiredQualifications": "신입·경력 모두 지원 가능 (학력·전공 제한 별도 명시 없음)",
+      "preferredQualifications": "근면성실한 분",
+      "jobDescription": "생산2부 연고팀 — 연고제품 포장 업무, 포장 자재 준비 및 포장 공정 보조, 포장 완료 제품의 정리 및 기타 포장 관련 업무 지원. 계약직(1개월 또는 2개월), 진천공장, 08:30~17:30. 전형: 지원서 제출 → 서류전형 → 면접전형 → 최종합격.",
+      "postedDate": "2026-12-29",
+      "deadline": "2027-01-03 23:59",
+      "processSchedule": "지원서 제출 → 서류전형 → 면접전형 → 최종합격",
+      "source": "official",
+      "sourceLabel": "동국제약 공식 채용사이트(dkpharm.recruiter.co.kr)",
+      "status": "confirmed",
+      "note": "2026-12-30 신규 확인. 동국제약 공식 채용사이트(138680) 상세 판독 — 수시·일반채용, 신입/경력, 마감 2027.01.03 23:59, 진천공장, 계약직(1개월 또는 2개월), 연고제품 포장·포장 공정 보조 업무 → 현장 포장 단기 계약직으로 제외.",
+      "firstSeen": "2026-12-30",
+      "isNew": true,
+      "addedBy": "claude"
+    },
+    {
+      "id": "official-ckdbio-ra-20261217",
+      "company": "종근당바이오",
+      "title": "QA팀 RA파트 사원 채용",
+      "url": "https://ckdbio.careers.team/job-descriptions/MG0pp7p0YO",
+      "jobFunction": "RA(인허가) — 신규 의약품 허가 전략·인허가 프로세스, 허가사항 변경·연차보고, DMF·해외제조소 등록, 규제 동향 모니터링 (안산공장 QA팀)",
+      "employmentType": "신입·경력(경력 무관) / 정규직(신입 수습 3개월)",
+      "location": "경기 안산공장 (단원구 신원로 292)",
+      "requiredQualifications": "학력: 대졸 이상 / 전공: 화학 및 생명공학 관련 전공자",
+      "preferredQualifications": "확인 못 함 (공고문에 별도 우대사항 표기 없음)",
+      "jobDescription": "QA팀 RA파트 — 신규 의약품 허가 전략 수립 및 인허가 프로세스 운영, 허가사항 변경·연차보고 등 기허가 품목 유지·관리, 국내/해외 원료의약품(DMF)·해외제조소 등록·변경 등록, 약사법·관련 규제 동향 모니터링. 정규직(신입 수습 3개월), 안산공장. 전형: 서류 검토 → 1차 면접 → 인적성 검사 → 2차 면접 → 채용 검진 → 최종 합격.",
+      "postedDate": "2026-12-17",
+      "deadline": "2027-01-04 23:59",
+      "processSchedule": "서류 검토 → 1차 면접 전형 → 인적성 검사 → 2차 면접 전형 → 채용 검진 → 최종 합격",
+      "source": "official",
+      "sourceLabel": "종근당바이오 공식 채용사이트(ckdbio.careers.team)",
+      "status": "confirmed",
+      "note": "2026-12-30 신규 확인. 종근당바이오 공식 채용사이트(MG0pp7p0YO)에서 접수기간 2026.12.17~2027.1.4, 정규직(품질관리), 대졸 이상·화학/생명공학 전공, '신입 채용 시 수습기간 3개월' 확인(직전 '경력직' 표기에서 '사원 채용'으로 변경 게시). QA팀 RA파트(인허가) 직무 — 신입 지원 가능하나 인허가(RA) 직무로 추천 대상 아님(일반 목록).",
+      "firstSeen": "2026-12-30",
+      "isNew": true,
+      "addedBy": "claude"
+    },
+    {
+      "id": "reyon-138736-usp",
+      "company": "이연제약",
+      "title": "이연제약 충주공장 바이오 생산 TF팀 제조부문2 (USP 미생물 배양) 신입",
+      "url": "https://reyon.recruiter.co.kr/career/jobs/138736",
+      "jobFunction": "바이오 의약품 생산 — USP 공정(미생물 배양) 담당",
+      "employmentType": "신입 / 정규직",
+      "location": "충북 충주공장",
+      "requiredQualifications": "학력: 전문학사 이상(학사·석사 포함) / 전공: 바이오 관련학과 / 경력: 신입 / 필수: GMP 관련 교육 이수자",
+      "preferredQualifications": "충주 인근 거주자",
+      "jobDescription": "충주공장 바이오 생산 TF팀 제조부문2 — 바이오 원료 의약품 생산 USP 공정(미생물 배양) 담당. 제조 공정 관련 밸리데이션 수행, GMP 문서 작성 및 제조 시설 관리, 제조 제반 사항 준비(문서·원자재), 제조 시설 세척 및 멸균, 배양 공정 원자재 입출고·검수. 정규직, 충주공장. 전형: 서류전형 → 면접전형 → 처우산정 → 최종합격.",
+      "postedDate": "2026-12-29",
+      "deadline": "2027-01-05 23:59",
+      "processSchedule": "서류전형 → 면접전형 → 처우산정 → 최종합격",
+      "source": "official",
+      "sourceLabel": "이연제약 공식 채용사이트(reyon.recruiter.co.kr, 138736 모집표 판독)",
+      "status": "confirmed",
+      "note": "2026-12-30 신규 확인. 이연제약 공식 채용사이트(138736 '충주_신입경력직원채용_270101', 마감 2027.01.05 23:59) 모집표 판독 — 충주공장 바이오 생산 TF팀 제조부문2는 USP 공정(미생물 배양), 전문학사 이상·바이오 관련학과·경력 '신입'·GMP 교육 이수자로 신입 지원 가능. 다만 이연제약 신입 기본급 추정 3,500~4,000만원(중앙값 3,750만원)으로 4,000만원 미만 → 제외.",
+      "firstSeen": "2026-12-30",
+      "isNew": true,
+      "addedBy": "claude"
+    },
+    {
+      "id": "reyon-138736-di",
+      "company": "이연제약",
+      "title": "이연제약 충주공장 DI부문 (데이터 인테그리티) 신입/경력",
+      "url": "https://reyon.recruiter.co.kr/career/jobs/138736",
+      "jobFunction": "DI(데이터 인테그리티) — Data Review, 시스템 권한·계정·보안 관리, 백업·복원 관리, 컴퓨터시스템 밸리데이션, DI 위험 관리",
+      "employmentType": "신입·경력(3년) / 정규직",
+      "location": "충북 충주공장",
+      "requiredQualifications": "학력: 학사 이상 / 전공: 관련학과 / 경력: 신입 또는 경력(3년)",
+      "preferredQualifications": "충주 인근 거주자, 무균 의약품 제조소 근무 경험자, 무균 의약품 국내외 규제기관 실사 경험자, QMS 프로그램 운영 경험자",
+      "jobDescription": "충주공장 DI부문 — Data Review, 시스템 권한 관리, 시스템 백업 및 복원 관리, 계정 및 보안 관리, 컴퓨터시스템 밸리데이션, DI 위험 관리. 정규직(신입 수습 3개월), 충주공장. 전형: 서류전형 → 면접전형 → 처우산정 → 최종합격.",
+      "postedDate": "2026-12-29",
+      "deadline": "2027-01-05 23:59",
+      "processSchedule": "서류전형 → 면접전형 → 처우산정 → 최종합격",
+      "source": "official",
+      "sourceLabel": "이연제약 공식 채용사이트(reyon.recruiter.co.kr, 138736 모집표 판독)",
+      "status": "confirmed",
+      "note": "2026-12-30 신규 확인. 이연제약 충주공장 모집표(138736)의 DI부문 — 학사 이상·관련학과·신입/경력(3년)·정규직으로 신입 지원 가능. 다만 이연제약 신입 기본급 추정 3,500~4,000만원(중앙값 3,750만원)으로 4,000만원 미만 → 제외.",
+      "firstSeen": "2026-12-30",
+      "isNew": true,
+      "addedBy": "claude"
+    },
+    {
+      "id": "sartorius-R43754",
+      "company": "싸토리우스코리아오퍼레이션스",
+      "title": "싸토리우스코리아오퍼레이션스 Quality specialist (Songdo, R43754)",
+      "url": "https://sartorius.wd3.myworkdayjobs.com/sartoriuscareers/job/Songdo/Quality-specialist_R43754",
+      "jobFunction": "품질(QA) — Batch Production Record 관리(BMR·BOM·Logbook·Label 발행, Event 영향평가, 반제품 출고·완제품 출하 승인, Certificate of Release, SOP)",
+      "employmentType": "정규직(Full time) · 경력 1년 이상",
+      "location": "인천 송도 (Songdo)",
+      "requiredQualifications": "학력: 이공학 관련 학사 학위 이상 / 어학: 영어 이메일 작성 및 기본 업무 커뮤니케이션 가능 / 최소 1년 이상 GMP QMS 경험",
+      "preferredQualifications": "SAP QM·MM 사용 경험, eQMS 사용 경험, AI·Power BI·Power Automate 등 활용 능력",
+      "jobDescription": "Batch Production Record Management — Master Batch record·BOM·생산 관련 양식·Logbook Label 발행 관리, Weekly representative product traceability 관리, batch 관련 Event(Deviation·NC·Change) 영향 평가, 반제품(Gamma irradiation 이전) 출고 승인, 완제품(Gamma irradiation 이후) 출하 승인, Certificate of Release 발행, 관련 SOP 작성. 협업: 생산·QA·QC. 정규직(Full time), 인천 송도.",
+      "postedDate": "2026-12-29",
+      "deadline": null,
+      "processSchedule": null,
+      "source": "official",
+      "sourceLabel": "Sartorius Workday 공식 채용사이트(R43754)",
+      "status": "confirmed",
+      "note": "2026-12-30 신규 확인. Sartorius Workday 공식 상세(R43754, Songdo, Full time, 12-29 게시) — 필수 '최소 1년 이상 GMP QMS 경험'으로 경력직 요건 → 경력직 전용으로 제외. 글로벌사 규칙상 품질(QA) 직무.",
+      "firstSeen": "2026-12-30",
       "isNew": true,
       "addedBy": "claude"
     }
