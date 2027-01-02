@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2027-01-02",
   "statuses": [
     "관심",
     "작성중",
@@ -388,7 +388,7 @@
       "id": "gcbiopharma-production-planning-intern-20261223",
       "company": "GC녹십자",
       "role": "생산기획 채용전제형 인턴 (청주 바이오플랜트)",
-      "status": "지원완료",
+      "status": "결과 대기",
       "appliedDate": "2026-12-23",
       "deadline": "2027-01-03",
       "deadlineTime": "23:59",
@@ -405,9 +405,23 @@
         }
       ],
       "postingId": "gcbiopharma-3055",
-      "memo": "서류 결과 대기, 1/3 23:59까지 지원서 수정 가능",
+      "memo": "서류 결과 대기 (2027-01-02 최종 수정본 업데이트)",
       "recordDate": "2026-12-23",
       "recordNumber": 26
+    },
+    {
+      "id": "sdbiosensor-cgms-20270102",
+      "company": "SD바이오센서",
+      "role": "CGMS 센서 & 물질 개발자 (신입/경력, 수원)",
+      "status": "결과 대기",
+      "appliedDate": "2027-01-02",
+      "deadline": "2027-01-03",
+      "deadlineTime": "23:59",
+      "nextEvents": [],
+      "postingId": "sdbiosensor-138063",
+      "memo": "서류 결과 대기",
+      "recordDate": "2027-01-02",
+      "recordNumber": 27
     }
   ]
 }
